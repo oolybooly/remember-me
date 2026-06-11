@@ -1,0 +1,7 @@
+ITEM,CONDITION,SENTENCE,LIST,TYPE,QUESTION,FRAGE,CORRECT,WRONG
+0,A,You*are*practicing*for*the*experiment,1,item,1,What was meantioned in the sentence,experiment,taco
+0,B,This*is*your*chance*to*practice,1,item,1,What was meantioned in the sentence,practice,word
+0,C,Please*remember*to*always*read*closely,1,item,1,What was meantioned in the sentence,remember,elephants
+0,D,Understanding*the*sentences*is*indeed*important,1,item,1,What was meantioned in the sentence,understanding,tigers
+1,A,Clicking*spacebar*is*so*much*fun,1,item,1,What was meantioned in the sentence,click,airplane
+1,B,You're*getting*the*hang*of*this,1,item,1,What was meantioned in the sentence,hang,not this

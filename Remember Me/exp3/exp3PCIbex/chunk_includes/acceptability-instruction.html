@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <style>
+    form{
+      width: 50em;
+      margin-left: auto;
+      margin-right: auto;
+      border: 1px solid #cacfd2;
+      padding: 0% 2% 2% 2%;
+      box-shadow: 4px 4px 2px #cacfd2;
+      border-radius: 1em;
+	  font-family: arial, sans-serif;
+    }
+    #responseTypes{
+      text-align: center;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    #responseTypes td{
+      padding-left: 0.5em;
+      padding-right: 0.5em;
+    }
+    p{
+      clear: both;
+    }
+    #header{
+      margin: 2em;
+      overflow: auto;
+    }
+	label{
+		font-weight:normal
+	}
+  </style>
+
+</head>
+
+<form>
+ 
+ <h2>How to Judge Acceptability</h2>
+ <p>
+ 	How do you know whether a sentence is acceptable?<br><br><i>Perfectly Acceptable:</i> a sentence that sounds like natural, 'grammatical' English that you might imagine a friend or colleague using.<br><br><i>Completely Unacceptable:</i> a sentence that contains a clear error that you don't think any English speaker would make either because it is ungrammatical or because it doesn't make any sense.<br><br>Some examples of an unacceptable sentences in English are <tt>"The friend who watched the movie were late to the party"</tt> or <tt>"The frog that the boy used to write the essay ran out of ink"</tt>. Conversely, sentences like <tt>"The friend who watched the movie was late to the party"</tt> or <tt>"The pen that the boy used to write the essay ran out of ink"</tt> would be the way most English speakers would form these sentences.<br><br>We are <u>not</u> interested in you asking yourself whether an English teacher or writing instructor would think the sentence is an example of good writing. We are interested in how native English speakers speak in day-to-day conversation. Essentially, we are asking: <i>Are these sentences that fluent, native English speakers could use?</i><br><br>You'll find that you have a strong, natural intuition about whether a sentence sounds OK or not, and we just want you to report that 'gut feeling' without overthinking it.<br><br>In this experiment, there are many different ways in which a sentence may be acceptable or unacceptable. In addition, <u>there are no right or wrong answers</u>. Many speakers have different intuitions about whether a sentence sounds right or wrong, and that's perfectly natural. Just play close attention throughout the experiment, and use your gut instincts.
+	
+	<center><table>
+		<td>
+		<h3>Confirm your understanding</h3>
+		<p> <b>3. What do we mean by acceptability?</b><br>
+			<input type="radio" id="eng-teach" name = "q3" value="no" class="obligatory" onchange="checkAnswer()">
+			<label for="automatic">Whether an English professor would think a sentence is acceptable.</label><br>
+			<input type="radio" id="natural" name = "q3" value="yes" class="obligatory" onchange="checkAnswer()">
+			<label for="space-bar">Whether a sentence sounds like natural, conversational English.</label><br>
+			<p id="demo1"></p>
+			<label class="error" for="q3"></label>
+		</p>
+	</td>
+	</table></center>
+ </p>
+ 
+  <script>
+	 
+ 	 function checkAnswer() {
+
+ 		 var q3 = document.querySelector("input[name='q3']:checked").value;
+ 		 if (q3 == "yes"){
+ 		 	document.getElementById("demo1").innerText="Correct";
+ 		 }
+ 		 if (q3 == "no"){
+ 		 	document.getElementById("demo1").innerText="Incorrect. Please review your answer.";
+ 			var answers = document.getElementsByName("q3");
+ 			for(var i=0;i<answers.length;i++)
+ 			    answers[i].checked = false;
+ 		 }
+ 		 
+ 	 }
+	 
+ </script>
+ 
+</form>
+
+</html>

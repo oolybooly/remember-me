@@ -1,0 +1,84 @@
+---
+title: "exp1Rearranger"
+output: html_document
+---
+
+```{r setup}
+library(tidyverse)
+library(ggpubr)
+library(ggplot2)
+library(interactions)
+library(lme4)
+library(dplyr)
+library(brms)
+library(ggdist)
+`filter` = dplyr::filter
+```
+
+```{r file}
+
+read.pcibex <- function(filepath, auto.colnames=TRUE, fun.col=function(col,cols){cols[cols==col]<-paste(col,"Ibex",sep=".");return(cols)}) {
+  n.cols <- max(count.fields(filepath,sep=",",quote=NULL),na.rm=TRUE)
+  if (auto.colnames){
+    cols <- c()
+    con <- file(filepath, "r")
+    while ( TRUE ) {
+      line <- readLines(con, n = 1, warn=FALSE)
+      if ( length(line) == 0) {
+        break
+      }
+      m <- regmatches(line,regexec("^# (\\d+)\\. (.+)\\.$",line))[[1]]
+      if (length(m) == 3) {
+        index <- as.numeric(m[2])
+        value <- m[3]
+        if (is.function(fun.col)){
+         cols <- fun.col(value,cols)
+        }
+        cols[index] <- value
+        if (index == n.cols){
+          break
+        }
+      }
+    }
+    close(con)
+    return(read.csv(filepath, comment.char="#", header=FALSE, col.names=cols))
+  }
+  else{
+    return(read.csv(filepath, comment.char="#", header=FALSE, col.names=seq(1:n.cols)))
+  }
+}
+
+results_csv <- read.pcibex("/Users/ulyssesnoe/Documents/mindTheGap/mindTheGap/input/exp3Raw.csv")
+
+#Rename
+results_csv <- results_csv %>% 
+  rename(participant = MD5.hash.of.participant.s.IP.address,
+         sentence = Parameter, 
+         answer = Value,
+         controller = PennElementName,
+         plausibility = plaus,
+         length = dis,
+         focus = foc,
+         RT = Time.taken.to.answer.)
+
+#names(results_csv)
+#results_csv
+
+
+#take only the columns we want for the pipeline
+df <- results_csv %>%
+  mutate(shift_sentence = lead(sentence, n = 5))%>%
+  select(participant,controller,item,shift_sentence,condition,plausibility,length,focus,answer,RT) %>%
+  rename(sentence = shift_sentence)
+
+#filter by experimental conditions
+target_ans <- c("Acceptable", "Unacceptable")
+target_condition <- c("a","b","c","d","e","f","g","h")
+filtered_df <- df %>%
+  filter(answer %in% target_ans) %>% 
+  filter(condition %in% target_condition)
+
+filtered_df
+write.csv(filtered_df, file = "/Users/ulyssesnoe/Documents/mindTheGap/mindTheGap/input/exp3Clean.csv", row.names = FALSE)
+
+```

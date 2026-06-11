@@ -1,0 +1,223 @@
+---
+title: "Exp. 1: Agreement Attraction - English Ditransitives - RSVP"
+author: "Matthew Kogan"
+date: "2026-01-01"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+```{r setup}
+library(tidyverse)
+library(ggpubr)
+library(ggplot2)
+library(interactions)
+library(lme4)
+library(dplyr)
+library(brms)
+library(ggdist)
+library(bayestestR)
+`filter` = dplyr::filter
+
+```
+
+```{r file}
+```
+
+
+```{r file}
+results_csv <- ("/Users/ulyssesnoe/Documents/mindTheGap/mindTheGap/input/exp3Clean.csv")
+col_names <- c("participant","controller","item","sentence","condition","plausibility","length","focus","answer","RT")
+accept_results <- read.csv(results_csv, col.names = col_names)
+
+accept_results
+```
+```{r summaries}
+
+accept_results_filt <- accept_results%>%
+  filter(answer != "NULL")
+
+accept_summary <- accept_results_filt %>%
+  mutate(choice = if_else(answer == "Acceptable", 1, 0))%>%
+  group_by(focus, plausibility, length)%>%
+  summarize(prop = sum(choice, na.rm = TRUE) / n(),
+            se = sqrt((prop*(1-prop))/n()),
+            p = prop*100,
+            se_p = se*100)
+
+accept_rt_summary <- accept_results_filt %>%
+  group_by(focus, plausibility, length, answer)%>%
+  summarize(mRT = mean(RT), sdRT = sd(RT), nRT = n(), seRT = (sdRT)/sqrt(nRT))
+
+```
+
+```{r acceptability plot}
+
+accept_plot <- accept_summary%>%
+  ggplot(aes(x=factor(plausibility), y = p, fill = factor(length, levels = c("short", "CP"))))+geom_col(position="dodge")+facet_grid(.~focus)+scale_fill_manual(values = c("#E69F00", "cornflowerblue"), limits=c("short", "CP"))+xlab("plausability")+ylab("Percent Acceptable")+labs(fill = "Dependency Length")+
+  geom_errorbar(aes(ymin = p - se_p, ymax = p + se_p),position = position_dodge(0.9), width = 0.5,size = 0.5)
+
+print(accept_plot)
+
+```
+
+```{r RT plot}
+
+accept_rt_plot <- accept_rt_summary%>%
+  ggplot(aes(x=factor(plausibility), y=mRT, color=factor(length, levels = c("short", "CP")), shape=factor(answer)))+ geom_linerange(aes(ymin = mRT-seRT, ymax = mRT+seRT))+ geom_point(size=3)+facet_grid(.~focus)+scale_color_manual(values = c("#E69F00", "cornflowerblue"), limits=c("short", "CP"))+xlab("Grammaticality")+ylab("Mean RT (ms)")+labs(color = "Dependency Length", shape = "Response")
+
+print(accept_rt_plot)
+
+print(accept_rt_plot)
+
+```
+
+```{r contrast coding}
+
+accept_results_filt$focus <- factor(accept_results_filt$focus)
+contrasts(accept_results_filt$focus) <- c(0.5, -0.5)
+contrasts(accept_results_filt$focus)
+
+accept_results_filt$length <- factor(accept_results_filt$length)
+contrasts(accept_results_filt$length) <- c(0.5, -0.5)
+contrasts(accept_results_filt$length)
+
+accept_results_filt$plausibility <- factor(accept_results_filt$plausibility)
+contrasts(accept_results_filt$plausibility) <- c(-0.5, 0.5)
+contrasts(accept_results_filt$plausibility)
+
+```
+
+```{r acceptability regression}
+
+accept_priors <- c(
+  prior(normal(0,10), class = Intercept),
+  prior(normal(0,1), class = b),
+  prior(normal(0,1), class = sd),
+  prior(lkj(2), class = "cor")
+)
+
+##### MAIN MODEL #####
+
+accept_modeling <- accept_results_filt%>%
+  mutate(accept = if_else(answer == "Acceptable", 0, 1))
+
+accept_brm <- brm(
+   formula = accept ~ focus*plausibility*length + (focus*plausibility*length|item) + (focus*plausibility*length|participant),
+   data = accept_modeling,
+   family = bernoulli(link = "logit"),
+   prior = accept_priors,
+   chains = 4,
+   iter = 3000,
+   warmup = 1000
+ )
+
+saveRDS(accept_brm, "e1_accept_judg_main_regression.rds")
+
+accept_main <- readRDS("e1_accept_judg_main_regression.rds")
+
+summary(accept_main)
+fixef(accept_main)
+
+pp_check(accept_main, ndraws = 100)
+
+plot(accept_main, pars = "^b_")
+
+p_direction(accept_main)
+
+##### NESTED MODEL #####
+
+accept_nest_brm <- brm(
+   formula = accept ~ focus*plausibility + focus*(plausibility:length) + (focus*plausibility + focus*(plausibility:length)|item) + (focus*plausibility + focus*(plausibility:length)|participant),
+   data = accept_modeling,
+   family = bernoulli(link = "logit"),
+   prior = accept_priors,
+   chains = 4,
+   iter = 3000,
+   warmup = 1000
+ )
+ 
+saveRDS(accept_nest_brm, "e1_accept_judg_nest_regression.rds")
+
+accept_nest <- readRDS("e1_accept_judg_nest_regression.rds")
+
+summary(accept_nest)
+fixef(accept_nest)
+
+pp_check(accept_nest, ndraws = 100)
+
+plot(accept_nest, pars = "^b_")
+
+p_direction(accept_nest)
+
+```
+
+```{r posterior distribution plot}
+
+##### MAIN MODEL #####
+
+df_postsamp_accept_main <- as.data.frame(accept_main)%>%
+  select(b_focus1, b_plausibility1, b_length1, `b_focus1:plausibility1`, `b_focus1:length1`, `b_plausibility1:length1`, `b_focus1:plausibility1:length1`)
+
+postsamp_accept_main <- df_postsamp_accept_main%>%
+  pivot_longer(
+    cols = everything(),
+    names_to = "effect",
+    values_to = "est"
+  )
+
+postsamp_accept_main_summary <- postsamp_accept_main%>%
+  mutate(effect = factor(effect, levels = unique(effect)))%>%
+  group_by(effect)%>%
+  summarize(
+    post_mean = round(mean(est), 3),
+    `2.5%` = round(quantile(est, p = 0.025), 3),
+    `97.5%` = round(quantile(est, p = 0.975), 3),
+    .groups = 'drop'
+  )
+
+postsamp_accept_main_plot <- ggplot(postsamp_accept_main)+
+  aes(
+    y = factor(effect, levels = c("b_focus1:plausibility1:length1", "b_plausibility1:length1", "b_focus1:length1", "b_focus1:plausibility1",  "b_length1", "b_plausibility1", "b_focus1"), labels = c("focus:plausibility:DistNum", "plausibility:DistNum", "focus:DistNum", "focus:plausibility", "DistNum", "plausibility", "focus")),
+    x = est,
+    fill = after_stat(x < 0)
+  )+
+  stat_halfeye(point_interval = "mean_hdi", .width = c(0.95), linewidth = 0.5)+
+  scale_fill_manual(values = c("lightgrey", "darkgrey"))+
+  xlab("")+ylab("")+guides(fill = FALSE)
+
+##### NESTED MODEL #####
+
+df_postsamp_accept_nest <- as.data.frame(accept_nest)%>%
+  select(b_focus1, b_plausibility1, `b_focus1:plausibility1`, `b_plausibilityplausible:length1`, `b_plausibilityimplausible:length1`)
+
+postsamp_accept_nest <- df_postsamp_accept_nest%>%
+  pivot_longer(
+    cols = everything(),
+    names_to = "effect",
+    values_to = "est"
+  )
+
+postsamp_accept_nest_summary <- postsamp_accept_nest%>%
+  mutate(effect = factor(effect, levels = unique(effect)))%>%
+  group_by(effect)%>%
+  summarize(
+    post_mean = round(mean(est), 3),
+    `2.5%` = round(quantile(est, p = 0.025), 3),
+    `97.5%` = round(quantile(est, p = 0.975), 3),
+    .groups = 'drop'
+  )
+
+postsamp_accept_nest_plot <- ggplot(postsamp_accept_nest%>%filter(effect==c("b_plausibilityplausible:length1", "b_plausibilityunplausibility:length1")))+
+  aes(
+    y = factor(effect, levels = c("b_plausibilityplausibile:length1", "b_plausibilityimplausible:length1"), labels = c("plausibilitymatical Attraction", "Unplausibilitymatical Attraction")),
+    x = est,
+    fill = after_stat(x < 0)
+  )+
+  stat_halfeye(point_interval = "mean_hdi", .width = c(0.95), linewidth = 0.5)+
+  scale_fill_manual(values = c("lightgrey", "darkgrey"))+
+  xlab("")+ylab("")+guides(fill = FALSE)
+
+```

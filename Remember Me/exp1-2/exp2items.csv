@@ -1,0 +1,97 @@
+item,condition,length,filler,sentence
+1,A,long,match,The only courier to whom the secretary recently entrusted the confidential business correspondence after some hesitation unfortunately wrecked his bike in traffic.       
+1,B,long,match,The only courier from whom the secretary recently entrusted the confidential business correspondence after some hesitation unfortunately wrecked his bike in traffic.       
+1,C,short,mismatch,The only courier to whom the secretary for the high-powered defense attorney recently entrusted the confidential business correspondence after some hesitation unfortunately wrecked his bike in traffic.  
+1,D,short,match,The only courier from whom the secretary for the high-powered defense attorney recently entrusted the confidential business correspondence after some hesitation unfortunately wrecked his bike in traffic.  
+2,A,long,match,The only banker to whom the heiress quietly entrusted her elegant diamond tiara while discussing possible investments had managed the family's accounts for years.     
+2,B,long,match,The only banker from whom the heiress quietly entrusted her elegant diamond tiara while discussing possible investments had managed the family's accounts her years.     
+2,C,short,mismatch,The only banker to whom the heiress from the old aristocratic family quietly entrusted her elegant diamond tiara while discussing possible investments had managed the family's accounts for years.
+2,D,short,match,The only banker from whom the heiress from the old aristocratic family quietly entrusted her elegant diamond tiara while discussing possible investments had managed the family's accounts for years.
+3,A,long,match,The only sailor to whom the captain begrudgingly issued a small uncomfortable cot before crossing the ocean was disgruntled at his stinginess.       
+3,B,long,match,The only sailor from whom the captain begrudgingly issued a small uncomfortable cot before crossing the ocean was disgruntled at his stinginess.       
+3,C,short,mismatch,The only sailor to whom the captain of the notorious pirate ship begrudgingly issued a small uncomfortable cot before crossing the ocean was disgruntled at his stinginess.  
+3,D,short,match,The only sailor from whom the captain of the notorious pirate ship begrudgingly issued a small uncomfortable cot before crossing the ocean was disgruntled at his stinginess.  
+4,A,long,match,The only soldier to whom the sergeant mechanically issued two pairs of boots after taking his measurements meticulously shined the new shoes.       
+4,B,long,match,The only soldier from whom the sergeant mechanically issued two pairs of boots after taking his measurements meticulously shined the new shoes.       
+4,C,short,mismatch,The only soldier to whom the sergeant in charge of new recruits mechanically issued two pairs of boots after taking his measurements meticulously shined the new shoes.  
+4,D,short,match,The only soldier from whom the sergeant in charge of new recruits mechanically issued two pairs of boots after taking his measurements meticulously shined the new shoes.  
+5,A,long,match,The only official to whom the vacationers cheerfully presented their expired tourist visas at the checkpoint returned the documents with a grunt.       
+5,B,long,match,The only official from whom the vacationers cheerfully presented their expired tourist visas at the checkpoint returned the documents with a grunt.       
+5,C,short,mismatch,The only official to whom the vacationers on the guided alpine tour cheerfully presented their expired tourist visas at the checkpoint returned the documents with a grunt.  
+5,D,short,match,The only official from whom the vacationers on the guided alpine tour cheerfully presented their expired tourist visas at the checkpoint returned the documents with a grunt.  
+6,A,long,match,The only clerk to whom the shopper optimistically presented a recently expired coupon while checking out would not apply a discount.        
+6,B,long,match,The only clerk from whom the shopper optimistically presented a recently expired coupon while checking out would not apply a discount.        
+6,C,short,mismatch,The only clerk to whom the shopper at the enormous retail chain optimistically presented a recently expired coupon while checking out refused to apply a discount.   
+6,D,short,match,The only clerk from whom the shopper at the enormous retail chain optimistically presented a recently expired coupon while checking out refused to apply a discount.   
+7,A,long,match,The only spy to whom the diplomat discreetly provided some important government secrets in a deserted hallway would shortly be discovered and arrested.      
+7,B,long,match,The only spy from whom the diplomat discreetly provided some important government secrets in a deserted hallway would shortly be discovered and arrested.      
+7,C,short,mismatch,The only spy to whom the diplomat at the fancy masked ball discreetly provided some important government secrets in a deserted hallway would shortly be discovered and arrested. 
+7,D,short,match,The only spy from whom the diplomat at the fancy masked ball discreetly provided some important government secrets in a deserted hallway would shortly be discovered and arrested. 
+8,A,long,match,The only patient to whom the nurse kindly provided a warm woolen blanket before administering a shot suffered from severe insomnia.        
+8,B,long,match,The only patient from whom the nurse kindly provided a warm woolen blanket before administering a shot suffered from severe insomnia.        
+8,C,short,mismatch,The only patient to whom the nurse on the early night shift kindly provided a warm woolen blanket before administering a shot suffered from severe insomnia.   
+8,D,short,match,The only patient from whom the nurse on the early night shift kindly provided a warm woolen blanket before administering a shot suffered from severe insomnia.   
+9,A,long,match,The only doctor to whom the laboratory reliably supplied high quality testing kits at the beginning of each week used the most recent techniques.     
+9,B,long,match,The only doctor from whom the laboratory reliably supplied high quality testing kits at the beginning of each week used the most recent techniques.     
+9,C,short,mismatch,The only doctor to whom the laboratory in the new children's hospital reliably supplied high quality testing kits at the beginning of each week used the most recent techniques.
+9,D,short,match,The only doctor from whom the laboratory in the new children's hospital reliably supplied high quality testing kits at the beginning of each week used the most recent techniques.
+10,A,long,match,The only chef to whom the baker often supplied rich and creamy pastries for the pricey restaurant usually put aside a few for himself.     
+10,B,long,match,The only chef from whom the baker often supplied rich and creamy pastries for the pricey restaurant usually put aside a few for himself.     
+10,C,short,mismatch,The only chef to whom the baker in the upscale shopping center often supplied rich and creamy pastries for the pricey restaurant usually put aside a few for himself.
+10,D,short,match,The only chef from whom the baker in the upscale shopping center often supplied rich and creamy pastries for the pricey restaurant usually put aside a few for himself.
+11,A,long,match,The only diner to whom the waiter expertly served the excellent red wine after uncorking the bottle praised him for a good choice.      
+11,B,long,match,The only diner from whom the waiter expertly served the excellent red wine after uncorking the bottle praised him for a good choice.      
+11,C,short,mismatch,The only diner to whom the waiter with several years of training expertly served the excellent red wine after uncorking the bottle praised him for a good choice. 
+11,D,short,match,The only diner from whom the waiter with several years of training expertly served the excellent red wine after uncorking the bottle praised him for a good choice. 
+12,A,long,match,The only passenger to whom the stewardess deftly served a pre-flight champagne cocktail while taking dinner orders actually fell asleep before takeoff.       
+12,B,long,match,The only passenger from whom the stewardess deftly served a pre-flight champagne cocktail while taking dinner orders actually fell asleep before takeoff.       
+12,C,short,mismatch,The only passenger to whom the stewardess in charge of the cabin deftly served a pre-flight champagne cocktail while taking dinner orders actually fell asleep before takeoff.  
+12,D,short,match,The only passenger from whom the stewardess in charge of the cabin deftly served a pre-flight champagne cocktail while taking dinner orders actually fell asleep before takeoff.  
+13,A,long,match,The only millionaire from whom the orphan unexpectedly inherited a sizable stock portfolio after an improbable friendship was renowned for his generosity.       
+13,B,long,match,The only millionaire to whom the orphan unexpectedly inherited a sizable stock portfolio after an improbable friendship was renowned for his generosity.       
+13,C,short,mismatch,The only millionaire from whom the orphan in the small mining town unexpectedly inherited a sizable stock portfolio after an improbable friendship was renowned for his generosity.  
+13,D,short,match,The only millionaire to whom the orphan in the small mining town unexpectedly inherited a sizable stock portfolio after an improbable friendship was renowned for his generosity.  
+14,A,long,match,The only great-aunt from whom the poet recently inherited a small country estate without any advance notice had always enjoyed her nephew's writing.      
+14,B,long,match,The only great-aunt to whom the poet recently inherited a small country estate without any advance notice had always enjoyed her nephew's writing.      
+14,C,short,mismatch,The only great-aunt from whom the poet on the local university faculty recently inherited a small country estate without any advance notice had always enjoyed her nephew's writing. 
+14,D,short,match,The only great-aunt to whom the poet on the local university faculty recently inherited a small country estate without any advance notice had always enjoyed her nephew's writing. 
+15,A,long,match,The only bureaucrat from whom the applicant wearily obtained a stack of forms before paying the fee rarely showed any kindness toward his clients.     
+15,B,long,match,The only bureaucrat to whom the applicant wearily obtained a stack of forms before paying the fee rarely showed any kindness toward his clients.     
+15,C,short,mismatch,The only bureaucrat from whom the applicant for the special passport extension wearily obtained a stack of forms before paying the fee rarely showed any kindness toward his clients.
+15,D,short,match,The only bureaucrat to whom the applicant for the special passport extension wearily obtained a stack of forms before paying the fee rarely showed any kindness toward his clients.
+16,A,long,match,The only waitress from whom the customer rudely obtained an extra bottle of ketchup after yelling across the room nearly broke down in tears.     
+16,B,long,match,The only waitress to whom the customer rudely obtained an extra bottle of ketchup after yelling across the room nearly broke down in tears.     
+16,C,short,mismatch,The only waitress from whom the customer at the 24-hour roadside diner rudely obtained an extra bottle of ketchup after yelling across the room nearly broke down in tears.
+16,D,short,match,The only waitress to whom the customer at the 24-hour roadside diner rudely obtained an extra bottle of ketchup after yelling across the room nearly broke down in tears.
+17,A,long,match,The only bully from whom the fifth-grader reluctantly accepted an obviously forced apology during the recess period had been threatened with suspension.       
+17,B,long,match,The only bully to whom the fifth-grader reluctantly accepted an obviously forced apology during the recess period had been threatened with suspension.       
+17,C,short,mismatch,The only bully from whom the fifth-grader with the subtle foreign accent reluctantly accepted an obviously forced apology during the recess period had been threatened with suspension.  
+17,D,short,match,The only bully to whom the fifth-grader with the subtle foreign accent reluctantly accepted an obviously forced apology during the recess period had been threatened with suspension.  
+18,A,long,match,The only stranger from whom the schoolboy warily accepted a few extra dollars after losing his lunch money turned out to be a local priest.    
+18,B,long,match,The only stranger to whom the schoolboy warily accepted a few extra dollars after losing his lunch money turned out to be a local priest.    
+18,C,short,mismatch, only stranger from whom the schoolboy at the corner bus stop warily accepted a few extra dollars after losing his lunch money turned out to be a local
+18,D,short,match, only stranger to whom the schoolboy at the corner bus stop warily accepted a few extra dollars after losing his lunch money turned out to be a local
+19,A,long,match,The only parishioner from whom the missionary gratefully collected a modest cash donation after speaking about his work was not usually a charitable person.     
+19,B,long,match,The only parishioner to whom the missionary gratefully collected a modest cash donation after speaking about his work was not usually a charitable person.     
+19,C,short,mismatch,The only parishioner from whom the missionary on the East_Coast speaking tour gratefully collected a modest cash donation after discussing his projects was not usually a charitable person. 
+19,D,short,match,The only parishioner to whom the missionary on the East_Coast speaking tour gratefully collected a modest cash donation after discussing his projects was not usually a charitable person. 
+20,A,long,match,The only traveler from whom the employee cheerfully collected the required travel documents before taking her baggage was leaving on a tropical vacation.      
+20,B,long,match,The only traveler to whom the employee cheerfully collected the required travel documents before taking her baggage was leaving on a tropical vacation.      
+20,C,short,mismatch,The only traveler from whom the employee of the small discount airline cheerfully collected the required travel documents before taking her baggage was leaving on a tropical vacation. 
+20,D,short,match,The only traveler to whom the employee of the small discount airline cheerfully collected the required travel documents before taking her baggage was leaving on a tropical vacation. 
+21,A,long,match,The only celebrity from whom the fan excitedly received a lengthy detailed letter after requesting an autograph always tried to answer correspondence personally.      
+21,B,long,match,The only celebrity to whom the fan excitedly received a lengthy detailed letter after requesting an autograph always tried to answer correspondence personally.      
+21,C,short,mismatch,The only celebrity from whom the fan in the remote midwestern village excitedly received a lengthy detailed letter after requesting an autograph always tried to answer correspondence personally. 
+21,D,short,match,The only celebrity to whom the fan in the remote midwestern village excitedly received a lengthy detailed letter after requesting an autograph always tried to answer correspondence personally. 
+22,A,long,match,The only messenger from whom the receptionist abruptly received a non-descript brown package while taking a coffee break seemed to want a tip.      
+22,B,long,match,The only messenger to whom the receptionist abruptly received a non-descript brown package while taking a coffee break seemed to want a tip.      
+22,C,short,mismatch,The only messenger from whom the receptionist of the small communications firm abruptly received a non-descript brown package while taking a coffee break seemed to want a tip. 
+22,D,short,match,The only messenger to whom the receptionist of the small communications firm abruptly received a non-descript brown package while taking a coffee break seemed to want a tip. 
+23,A,long,match,The only librarian from whom the student dutifully retrieved the reserved course materials before reviewing the lecture notes later helped him operate the photocopier.     
+23,B,long,match,The only librarian to whom the student dutifully retrieved the reserved course materials before reviewing the lecture notes later helped him operate the photocopier.     
+23,C,short,mismatch,The only librarian from whom the student in the introductory biology class dutifully retrieved the reserved course materials before reviewing the lecture notes later helped him operate the photocopier.
+23,D,short,match,The only librarian to whom the student in the introductory biology class dutifully retrieved the reserved course materials before reviewing the lecture notes later helped him operate the photocopier.
+24,A,long,match,The only analyst from whom the general gruffly retrieved the top-secret encrypted hard-drive without any warning soon lost his security clearance.        
+24,B,long,match,The only analyst to whom the general gruffly retrieved the top-secret encrypted hard-drive without any warning soon lost his security clearance.        
+24,C,short,mismatch,The only analyst from whom the general at the covert security agency gruffly retrieved the top-secret encrypted hard-drive without any warning soon lost his security clearance.   
+24,D,short,match,The only analyst to whom the general at the covert security agency gruffly retrieved the top-secret encrypted hard-drive without any warning soon lost his security clearance.   

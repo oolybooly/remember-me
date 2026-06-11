@@ -1,0 +1,385 @@
+item,group,condition,dis,plaus,foc,sentence
+1,A,a,CP,plausible,focus,It was the handkerchief which the head waiter assumed that the guest gently dabbed the bleeding minor cut with in the restaurant could not stop the finger from bleeding.
+1,B,b,CP,implausible,focus,It was the mansion which the head waiter assumed that the guest gently dabbed the bleeding minor cut with in the restaurant could not stop the finger from bleeding.
+1,C,c,short,plausible,focus,It concerned the waiter that it was the handkerchief which the guest gently dabbed the bleeding minor cut with in the restaurant could not stop the finger from bleeding.
+1,D,d,short,implausible,focus,It concerned the waiter that it was the mansion which the guest gently dabbed the bleeding minor cut with in the restaurant could not stop the finger from bleeding.
+1,E,e,CP,plausible,unfocus,The handkerchief which the head waiter assumed that the guest gently dabbed the bleeding minor cut with in the restaurant could not stop the finger from bleeding.
+1,F,f,CP,implausible,unfocus,The mansion which the head waiter assumed that the guest gently dabbed the bleeding minor cut with in the restaurant could not stop the finger from bleeding.
+1,G,g,short,plausible,unfocus,It concerned the waiter that the handkerchief which the guest gently dabbed the bleeding minor cut with in the restaurant could not stop the finger from bleeding.
+1,H,h,short,implausible,unfocus,It concerned the waiter that the mansion which the guest gently dabbed the bleeding minor cut with in the restaurant could not stop the finger from bleeding.
+2,B,a,CP,plausible,focus,It was the paintbrush which the art student described that the painter softly dabbed the large blank canvas with in the classroom made her work very vivid.
+2,C,b,CP,implausible,focus,It was the office which the art student described that the painter softly dabbed the large blank canvas with in the classroom made her work very vivid.
+2,D,c,short,plausible,focus,It surprised the student that it was the paintbrush which the painter softly dabbed the large blank canvas with in the classroom made her work very vivid.
+2,E,d,short,implausible,focus,It surprised the student that it was the office which the painter softly dabbed the large blank canvas with in the classroom made her work very vivid.
+2,F,e,CP,plausible,unfocus,The paintbrush which the art student described that the painter softly dabbed the large blank canvas with in the classroom made her work very vivid.
+2,G,f,CP,implausible,unfocus,The office which the art student described that the painter softly dabbed the large blank canvas with in the classroom made her work very vivid.
+2,H,g,short,plausible,unfocus,It surprised the student that the paintbrush which the painter softly dabbed the large blank canvas with in the classroom made her work very vivid.
+2,A,h,short,implausible,unfocus,It surprised the student that the office which the painter softly dabbed the large blank canvas with in the classroom made her work very vivid.
+3,C,a,CP,plausible,focus,It was the bullets which the experienced commander said that the policeman swiftly loaded his powerful caliber handgun with in the police station could travel very fast.
+3,D,b,CP,implausible,focus,It was the spasms which the experienced commander said that the policeman swiftly loaded his powerful caliber handgun with in the police station could travel very fast.
+3,E,c,short,plausible,focus,It reassured the commander that it was the bullets which the policeman swiftly loaded his powerful caliber handgun with in the police station could travel very fast.
+3,F,d,short,implausible,focus,It reassured the commander that it was the spasms which the policeman swiftly loaded his powerful caliber handgun with in the police station could travel very fast.
+3,G,e,CP,plausible,unfocus,The bullets which the experienced commander said that the policeman swiftly loaded his powerful caliber handgun with in the police station could travel very fast.
+3,H,f,CP,implausible,unfocus,The spasms which the experienced commander said that the policeman swiftly loaded his powerful caliber handgun with in the police station could travel very fast.
+3,A,g,short,plausible,unfocus,It reassured the commander that the bullets which the policeman swiftly loaded his powerful caliber handgun with in the police station could travel very fast.
+3,B,h,short,implausible,unfocus,It reassured the commander that the spasms which the policeman swiftly loaded his powerful caliber handgun with in the police station could travel very fast.
+4,D,a,CP,plausible,focus,It was the crates which the conscientious manager thought that the worker adeptly loaded the medium size truck with in front of the supermarket were all accurately measured.
+4,E,b,CP,implausible,focus,It was the snowstorms which the conscientious manager thought that the worker adeptly loaded the medium size truck with in front of the supermarket were all accurately measured.
+4,F,c,short,plausible,focus,It pleased the manager that it was the crates which the worker adeptly loaded the medium size truck with in front of the supermarket were all accurately measured.
+4,G,d,short,implausible,focus,It pleased the manager that it was the snowstorms which the worker adeptly loaded the medium size truck with in front of the supermarket were all accurately measured.
+4,H,e,CP,plausible,unfocus,The crates which the conscientious manager thought that the worker adeptly loaded the medium size truck with in front of the supermarket were all accurately measured.
+4,A,f,CP,implausible,unfocus,The snowstorms which the conscientious manager thought that the worker adeptly loaded the medium size truck with in front of the supermarket were all accurately measured.
+4,B,g,short,plausible,unfocus,It pleased the manager that the crates which the worker adeptly loaded the medium size truck with in front of the supermarket were all accurately measured.
+4,C,h,short,implausible,unfocus,It pleased the manager that the snowstorms which the worker adeptly loaded the medium size truck with in front of the supermarket were all accurately measured.
+5,E,a,CP,plausible,focus,It was the mixture which the friendly hostess described that the builder skillfully plastered the cracked basement wall with after the safety inspection repaired the cracks effectively.
+5,F,b,CP,implausible,focus,It was the stream which the friendly hostess described that the builder skillfully plastered the cracked basement wall with after the safety inspection repaired the cracks effectively.
+5,G,c,short,plausible,focus,It surprised the hostess that it was the mixture which the builder skillfully plastered the cracked basement wall with after the safety inspection repaired the cracks effectively.
+5,H,d,short,implausible,focus,It surprised the hostess that it was the stream which the builder skillfully plastered the cracked basement wall with after the safety inspection repaired the cracks effectively.
+5,A,e,CP,plausible,unfocus,The mixture which the friendly hostess described that the builder skillfully plastered the cracked basement wall with after the safety inspection repaired the cracks effectively.
+5,B,f,CP,implausible,unfocus,The stream which the friendly hostess described that the builder skillfully plastered the cracked basement wall with after the safety inspection repaired the cracks effectively.
+5,C,g,short,plausible,unfocus,It surprised the hostess that the mixture which the builder skillfully plastered the cracked basement wall with after the safety inspection repaired the cracks effectively.
+5,D,h,short,implausible,unfocus,It surprised the hostess that the stream which the builder skillfully plastered the cracked basement wall with after the safety inspection repaired the cracks effectively.
+6,F,a,CP,plausible,focus,It was the posters which the energetic teenager said that the campaigner tirelessly plastered the big bulletin board with in the city centre were designed by an artist.
+6,G,b,CP,implausible,focus,It was the smiles which the energetic teenager said that the campaigner tirelessly plastered the big bulletin board with in the city centre were designed by an artist.
+6,H,c,short,plausible,focus,It excited the teenager that it was the posters which the campaigner tirelessly plastered the big bulletin board with in the city centre were designed by an artist.
+6,A,d,short,implausible,focus,It excited the teenager that it was the smiles which the campaigner tirelessly plastered the big bulletin board with in the city centre were designed by an artist.
+6,B,e,CP,plausible,unfocus,The posters which the energetic teenager said that the campaigner tirelessly plastered the big bulletin board with in the city centre were designed by an artist.
+6,C,f,CP,implausible,unfocus,The smiles which the energetic teenager said that the campaigner tirelessly plastered the big bulletin board with in the city centre were designed by an artist.
+6,D,g,short,plausible,unfocus,It excited the teenager that the posters which the campaigner tirelessly plastered the big bulletin board with in the city centre were designed by an artist.
+6,E,h,short,implausible,unfocus,It excited the teenager that the smiles which the campaigner tirelessly plastered the big bulletin board with in the city centre were designed by an artist.
+7,G,a,CP,plausible,focus,It was the cosmetics which the strict boss assumed that the beautician slowly slathered the middle-aged woman's face with in the beauty salon would cause acne on her skin.
+7,H,b,CP,implausible,focus,It was the air which the strict boss assumed that the beautician slowly slathered the middle-aged woman's face with in the beauty salon would cause acne in her skin.
+7,A,c,short,plausible,focus,It worried the boss that it was the cosmetics which the beautician slowly slathered the middle-aged woman's face with in the beauty salon would cause acne in her skin.
+7,B,d,short,implausible,focus,It worried the boss that it was the air which the beautician slowly slathered the middle-aged woman's face with in the beauty salon would cause acne in her skin.
+7,C,e,CP,plausible,unfocus,The cosmetics which the strict boss assumed that the beautician slowly slathered the middle-aged woman's face with in the beauty salon would cause acne on her skin.
+7,D,f,CP,implausible,unfocus,The air which the strict boss assumed that the beautician slowly slathered the middle-aged woman's face with in the beauty salon would cause acne in her skin.
+7,E,g,short,plausible,unfocus,It worried the boss that the cosmetics which the beautician slowly slathered the middle-aged woman's face with in the beauty salon would cause acne in her skin.
+7,F,h,short,implausible,unfocus,It worried the boss that the air which the beautician slowly slathered the middle-aged woman's face with in the beauty salon would cause acne in her skin.
+8,H,a,CP,plausible,focus,It was the butter which the young waitress complained that the customer carelessly slathered the whole wheat bread with at breakfast left many stains on the carpet.
+8,A,b,CP,implausible,focus,It was the fog which the young waitress complained that the customer carelessly slathered the whole wheat bread with at breakfast left many stains on the carpet.
+8,B,c,short,plausible,focus,It upset the waitress that it was the butter which the customer carelessly slathered the whole wheat bread with at breakfast left many stains on the carpet.
+8,C,d,short,implausible,focus,It upset the waitress that it was the fog which the customer carelessly slathered the whole wheat bread with at breakfast left many stains on the carpet.
+8,D,e,CP,plausible,unfocus,The butter which the young waitress complained that the customer carelessly slathered the whole wheat bread with at breakfast left many stains on the carpet.
+8,E,f,CP,implausible,unfocus,The fog which the young waitress complained that the customer carelessly slathered the whole wheat bread with at breakfast left many stains on the carpet.
+8,F,g,short,plausible,unfocus,It upset the waitress that the butter which the customer carelessly slathered the whole wheat bread with at breakfast left many stains on the carpet.
+8,G,h,short,implausible,unfocus,It upset the waitress that the fog which the customer carelessly slathered the whole wheat bread with at breakfast left many stains on the carpet.
+9,A,a,CP,plausible,focus,It was the trash which the young supervisor described that the labourer slowly heaped the waste collection vehicle with in the landfill site was non-recyclable.
+9,B,b,CP,implausible,focus,It was the infirmary which the young supervisor described that the labourer slowly heaped the waste collection vehicle with in the landfill site was non-recyclable.
+9,C,c,short,plausible,focus,It surprised the supervisor that it was the trash which the labourer slowly heaped the waste collection vehicle with in the landfill site was non-recyclable.
+9,D,d,short,implausible,focus,It surprised the supervisor that it was the infirmary which the labourer slowly heaped the waste collection vehicle with in the landfill site was non-recyclable.
+9,E,e,CP,plausible,unfocus,The trash which the young supervisor described that the labourer slowly heaped the waste collection vehicle with in the landfill site was non-recyclable.
+9,F,f,CP,implausible,unfocus,The infirmary which the young supervisor described that the labourer slowly heaped the waste collection vehicle with in the landfill site was non-recyclable.
+9,G,g,short,plausible,unfocus,It surprised the supervisor that the trash which the labourer slowly heaped the waste collection vehicle with in the landfill site was non-recyclable.
+9,H,h,short,implausible,unfocus,It surprised the supervisor that the infirmary which the labourer slowly heaped the waste collection vehicle with in the landfill site was non-recyclable.
+10,B,a,CP,plausible,focus,It was the bacon which the hard-working governor said that the refugee gratefully heaped his dirty paper plate with in the refugee camp could prevent him from being starving.
+10,C,b,CP,implausible,focus,It was the gym which the hard-working governor said that the refugee gratefully heaped his dirty paper plate with in the refugee camp could prevent him from being starving.
+10,D,c,short,plausible,focus,It pleased the governor that it was the bacon which the refugee gratefully heaped his dirty paper plate with in the refugee camp could prevent him from being starving.
+10,E,d,short,implausible,focus,It pleased the governor that it was the gym which the refugee gratefully heaped his dirty paper plate with in the refugee camp could prevent him from being starving.
+10,F,e,CP,plausible,unfocus,The bacon which the hard-working governor said that the refugee gratefully heaped his dirty paper plate with in the refugee camp could prevent him from being starving.
+10,G,f,CP,implausible,unfocus,The gym which the hard-working governor said that the refugee gratefully heaped his dirty paper plate with in the refugee camp could prevent him from being starving.
+10,H,g,short,plausible,unfocus,It pleased the governor that the bacon which the refugee gratefully heaped his dirty paper plate with in the refugee camp could prevent him from being starving.
+10,A,h,short,implausible,unfocus,It pleased the governor that the gym which the refugee gratefully heaped his dirty paper plate with in the refugee camp could prevent him from being starving.
+11,C,a,CP,plausible,focus,It was the sand which the overworked babysitter supposed that the boy playfully mounded the plastic sifting tray with on the beach might scratch his hands.
+11,D,b,CP,implausible,focus,It was the sea which the overworked babysitter supposed that the boy playfully mounded the plastic sifting tray with on the beach might scratch his hands.
+11,E,c,short,plausible,focus,It annoyed the babysitter that it was the sand which the boy playfully mounded the plastic sifting tray with on the beach might scratch his hands.
+11,F,d,short,implausible,focus,It annoyed the babysitter that it was the sea which the boy playfully mounded the plastic sifting tray with on the beach might scratch his hands.
+11,G,e,CP,plausible,unfocus,The sand which the overworked babysitter supposed that the boy playfully mounded the plastic sifting tray with on the beach might scratch his hands.
+11,H,f,CP,implausible,unfocus,The sea which the overworked babysitter supposed that the boy playfully mounded the plastic sifting tray with on the beach might scratch his hands.
+11,A,g,short,plausible,unfocus,It annoyed the babysitter that the sand which the boy playfully mounded the plastic sifting tray with on the beach might scratch his hands.
+11,B,h,short,implausible,unfocus,It annoyed the babysitter that the sea which the boy playfully mounded the plastic sifting tray with on the beach might scratch his hands.
+12,D,a,CP,plausible,focus,It was the soil which the knowledgeable horticulturist said that the labourer adeptly mounded the large vegetable patch with in the botanical garden was very fertile.
+12,E,b,CP,implausible,focus,It was the church which the knowledgeable horticulturist said that the labourer adeptly mounded the large vegetable patch with in the botanical garden was very fertile.
+12,F,c,short,plausible,focus,It pleased the horticulturist that it was the soil which the labourer adeptly mounded the large vegetable patch with in the botanical garden was very fertile.
+12,G,d,short,implausible,focus,It pleased the horticulturist that it was the church which the labourer adeptly mounded the large vegetable patch with in the botanical garden was very fertile.
+12,H,e,CP,plausible,unfocus,The soil which the knowledgeable horticulturist said that the labourer adeptly mounded the large vegetable patch with in the botanical garden was very fertile.
+12,A,f,CP,implausible,unfocus,The church which the knowledgeable horticulturist said that the labourer adeptly mounded the large vegetable patch with in the botanical garden was very fertile.
+12,B,g,short,plausible,unfocus,It pleased the horticulturist that the soil which the labourer adeptly mounded the large vegetable patch with in the botanical garden was very fertile.
+12,C,h,short,implausible,unfocus,It pleased the horticulturist that the church which the labourer adeptly mounded the large vegetable patch with in the botanical garden was very fertile.
+13,E,a,CP,plausible,focus,It was the socks which the middle-aged mother described that the teenager carelessly piled his plastic office chair with in his room had not been washed for months.
+13,F,b,CP,implausible,focus,It was the picnics which the middle-aged mother described that the teenager carelessly piled his plastic office chair with in his room had not been washed for months.
+13,G,c,short,plausible,focus,It annoyed the mother that it was the socks which the teenager carelessly piled his plastic office chair with in his room had not been washed for months.
+13,H,d,short,implausible,focus,It annoyed the mother that it was the picnics which the teenager carelessly piled his plastic office chair with in his room had not been washed for months.
+13,A,e,CP,plausible,unfocus,The socks which the middle-aged mother described that the teenager carelessly piled his plastic office chair with in his room had not been washed for months.
+13,B,f,CP,implausible,unfocus,The picnics which the middle-aged mother described that the teenager carelessly piled his plastic office chair with in his room had not been washed for months.
+13,C,g,short,plausible,unfocus,It annoyed the mother that the socks which the teenager carelessly piled his plastic office chair with in his room had not been washed for months.
+13,D,h,short,implausible,unfocus,It annoyed the mother that the picnics which the teenager carelessly piled his plastic office chair with in his room had not been washed for months.
+14,F,a,CP,plausible,focus,It was the documents which the strict boss figured that the secretary diligently piled her wooden office desk with in the morning were all neatly bound.
+14,G,b,CP,implausible,focus,It was the libraries which the strict boss figured that the secretary diligently piled her wooden office desk with in the morning were all neatly bound.
+14,H,c,short,plausible,focus,It consoled the boss that it was the documents which the secretary diligently piled her wooden office desk with in the morning were all neatly bound.
+14,A,d,short,implausible,focus,It consoled the housekeeper that it was the libraries which the secretary diligently piled her wooden office desk with in the morning were all neatly bound.
+14,B,e,CP,plausible,unfocus,The documents which the strict boss figured that the secretary diligently piled her wooden office desk with in the morning were all neatly bound.
+14,C,f,CP,implausible,unfocus,The libraries which the strict boss figured that the secretary diligently piled her wooden office desk with in the morning were all neatly bound.
+14,D,g,short,plausible,unfocus,It consoled the boss that the documents which the secretary diligently piled her wooden office desk with in the morning were all neatly bound.
+14,E,h,short,implausible,unfocus,It consoled the housekeeper that the libraries which the secretary diligently piled her wooden office desk with in the morning were all neatly bound.
+15,G,a,CP,plausible,focus,It was the cards which the rich man supposed that the gambler neatly stacked the large velvet table with at the casino might have been rigged.
+15,H,b,CP,implausible,focus,It was the museums which the rich man supposed that the gambler neatly stacked the large velvet table with at the casino might have been rigged.
+15,A,c,short,plausible,focus,It worried the man that it was the cards which the gambler neatly stacked the large velvet table with at the casino might have been rigged.
+15,B,d,short,implausible,focus,It worried the man that it was the museums which the gambler neatly stacked the large velvet table with at the casino might have been rigged.
+15,C,e,CP,plausible,unfocus,The cards which the rich man supposed that the gambler neatly stacked the large velvet table with at the casino might have been rigged.
+15,D,f,CP,implausible,unfocus,The museums which the rich man supposed that the gambler neatly stacked the large velvet table with at the casino might have been rigged.
+15,E,g,short,plausible,unfocus,It worried the man that the cards which the gambler neatly stacked the large velvet table with at the casino might have been rigged.
+15,F,h,short,implausible,unfocus,It worried the man that the museums which the gambler neatly stacked the large velvet table with at the casino might have been rigged.
+16,H,a,CP,plausible,focus,It was the timber which the stern supervisor said that the lumberjack diligently stacked the hard wooden pallet with in front of the cargo all had the same length.
+16,A,b,CP,implausible,focus,It was the ocean which the stern supervisor said that the lumberjack diligently stacked the hard wooden pallet with in front of the cargo all had the same length.
+16,B,c,short,plausible,focus,It amused the supervisor that it was the timber which the lumberjack diligently stacked the hard wooden pallet with in front of the cargo all had the same length.
+16,C,d,short,implausible,focus,It amused the supervisor that it was the ocean which the lumberjack diligently stacked the hard wooden pallet with in front of the cargo all had the same length.
+16,D,e,CP,plausible,unfocus,The timber which the stern supervisor said that the lumberjack diligently stacked the hard wooden pallet with in front of the cargo all had the same length.
+16,E,f,CP,implausible,unfocus,The ocean which the stern supervisor said that the lumberjack diligently stacked the hard wooden pallet with in front of the cargo all had the same length.
+16,F,g,short,plausible,unfocus,It amused the supervisor that the timber which the lumberjack diligently stacked the hard wooden pallet with in front of the cargo all had the same length.
+16,G,h,short,implausible,unfocus,It amused the supervisor that the ocean which the lumberjack diligently stacked the hard wooden pallet with in front of the cargo all had the same length.
+17,A,a,CP,plausible,focus,It was the food which the responsible president assumed that the governor carefully stocked the underground bomb shelter with before the war was not enough to feed every citizen.
+17,B,b,CP,implausible,focus,It was the cloud which the responsible president assumed that the governor carefully stocked the underground bomb shelter with before the war was not enough to feed every citizen.
+17,C,c,short,plausible,focus,It concerned the president that it was the food which the governor carefully stocked the underground bomb shelter with before the war was not enough to feed every citizen.
+17,D,d,short,implausible,focus,It concerned the president that it was the cloud which the governor carefully stocked the underground bomb shelter with before the war was not enough to feed every citizen.
+17,E,e,CP,plausible,unfocus,The food which the responsible president assumed that the governor carefully stocked the underground bomb shelter with before the war was not enough to feed every citizen.
+17,F,f,CP,implausible,unfocus,The cloud which the responsible president assumed that the governor carefully stocked the underground bomb shelter with before the war was not enough to feed every citizen.
+17,G,g,short,plausible,unfocus,It concerned the president that the food which the governor carefully stocked the underground bomb shelter with before the war was not enough to feed every citizen.
+17,H,h,short,implausible,unfocus,It concerned the president that the cloud which the governor carefully stocked the underground bomb shelter with before the war was not enough to feed every citizen.
+18,B,a,CP,plausible,focus,It was the goods which the young manager described that the shopkeeper lethargically stocked the new warehouse shelves with in the supermarket would sell very well.
+18,C,b,CP,implausible,focus,It was the flood which the young manager described that the shopkeeper lethargically stocked the new warehouse shelves with in the supermarket would sell very well.
+18,D,c,short,plausible,focus,It encouraged the manager that it was the goods which the shopkeeper lethargically stocked the new warehouse shelves with in the supermarket would sell very well.
+18,E,d,short,implausible,focus,It encouraged the manager that it was the flood which the shopkeeper lethargically stocked the new warehouse shelves with in the supermarket would sell very well.
+18,F,e,CP,plausible,unfocus,The goods which the young manager described that the shopkeeper lethargically stocked the new warehouse shelves with in the supermarket would sell very well.
+18,G,f,CP,implausible,unfocus,The flood which the young manager described that the shopkeeper lethargically stocked the new warehouse shelves with in the supermarket would sell very well.
+18,H,g,short,plausible,unfocus,It encouraged the manager that the goods which the shopkeeper lethargically stocked the new warehouse shelves with in the supermarket would sell very well.
+18,A,h,short,implausible,unfocus,It encouraged the manager that the flood which the shopkeeper lethargically stocked the new warehouse shelves with in the supermarket would sell very well.
+19,C,a,CP,plausible,focus,It was the clothes which the friendly flatmate described that the girl frantically jammed her 4-wheel black suitcase with in the room were all torn.
+19,D,b,CP,implausible,focus,It was the lengths which the friendly flatmate described that the girl frantically jammed her 4-wheel black suitcase with in the room were all torn.
+19,E,c,short,plausible,focus,It shocked the flatmate that it was the clothes which the girl frantically jammed her 4-wheel black suitcase with in the room were all torn.
+19,F,d,short,implausible,focus,It shocked the flatmate that it was the lengths which the girl frantically jammed her 4-wheel black suitcase with in the room were all torn.
+19,G,e,CP,plausible,unfocus,The clothes which the friendly flatmate described that the girl frantically jammed her 4-wheel black suitcase with in the room were all torn.
+19,H,f,CP,implausible,unfocus,The lengths which the friendly flatmate described that the girl frantically jammed her 4-wheel black suitcase with in the room were all torn.
+19,A,g,short,plausible,unfocus,It shocked the flatmate that the clothes which the girl frantically jammed her 4-wheel black suitcase with in the room were all torn.
+19,B,h,short,implausible,unfocus,It shocked the flatmate that the lengths which the girl frantically jammed her 4-wheel black suitcase with in the room were all torn.
+20,D,a,CP,plausible,focus,It was the finger which the skinny girl speculated that the boy carelessly jammed the wooden front door with at home needed immediate treatment.
+20,E,b,CP,implausible,focus,It was the lightning which the skinny girl speculated that the boy carelessly jammed the wooden front door with at home needed immediate treatment.
+20,F,c,short,plausible,focus,It flustered the girl that it was the finger which the boy carelessly jammed the wooden front door with at home needed immediate treatment.
+20,G,d,short,implausible,focus,It flustered the girl that it was the lightning which the boy carelessly jammed the wooden front door with at home needed immediate treatment.
+20,H,e,CP,plausible,unfocus,The finger which the skinny girl speculated that the boy carelessly jammed the wooden front door with at home needed immediate treatment.
+20,A,f,CP,implausible,unfocus,The lightning which the skinny girl speculated that the boy carelessly jammed the wooden front door with at home needed immediate treatment.
+20,B,g,short,plausible,unfocus,It flustered the girl that the finger which the boy carelessly jammed the wooden front door with at home needed immediate treatment.
+20,C,h,short,implausible,unfocus,It flustered the girl that the lightning which the boy carelessly jammed the wooden front door with at home needed immediate treatment.
+21,E,a,CP,plausible,focus,It was the litter which the young librarian assumed that the student unconcernedly strewed the polished concrete floors with in the museum might be hard to clean.
+21,F,b,CP,implausible,focus,It was the wardrobe which the young librarian assumed that the student unconcernedly strewed the polished concrete floors with in the museum might be hard to clean.
+21,G,c,short,plausible,focus,It irritated the manager that it was the litter which the student unconcernedly strewed the polished concrete floors with in the museum might be hard to clean.
+21,H,d,short,implausible,focus,It irritated the manager that it was the wardrobe which the student unconcernedly strewed the polished concrete floors with in the museum might be hard to clean.
+21,A,e,CP,plausible,unfocus,The litter which the young librarian assumed that the student unconcernedly strewed the polished concrete floors with in the museum might be hard to clean.
+21,B,f,CP,implausible,unfocus,The wardrobe which the young librarian assumed that the student unconcernedly strewed the polished concrete floors with in the museum might be hard to clean.
+21,C,g,short,plausible,unfocus,It irritated the manager that the litter which the student unconcernedly strewed the polished concrete floors with in the museum might be hard to clean.
+21,D,h,short,implausible,unfocus,It irritated the manager that the wardrobe which the student unconcernedly strewed the polished concrete floors with in the museum might be hard to clean.
+22,F,a,CP,plausible,focus,It was the articles which the hardworking classmate described that the student randomly strewed the large wooden table with in the library might be helpful.
+22,G,b,CP,implausible,focus,It was the wall which the hardworking classmate described that the student randomly strewed the large wooden table with in the library might be helpful.
+22,H,c,short,plausible,focus,It reassured the classmate that it was the articles which the student randomly strewed the large wooden table with in the library might be helpful.
+22,A,d,short,implausible,focus,It reassured the classmate that it was the wall which the student randomly strewed the large wooden table with in the library might be helpful.
+22,B,e,CP,plausible,unfocus,The articles which the hardworking classmate described that the student randomly strewed the large wooden table with in the library might be helpful.
+22,C,f,CP,implausible,unfocus,The wall which the hardworking classmate described that the student randomly strewed the large wooden table with in the library might be helpful.
+22,D,g,short,plausible,unfocus,It reassured the classmate that the articles which the student randomly strewed the large wooden table with in the library might be helpful.
+22,E,h,short,implausible,unfocus,It reassured the classmate that the wall which the student randomly strewed the large wooden table with in the library might be helpful.
+23,G,a,CP,plausible,focus,It was the sauce which the tall friend speculated that the party-goer hastily squirted the double cheeseburger with in a local fast food restaurant might stain his clothes.
+23,H,b,CP,implausible,focus,It was the thunder which the tall friend speculated that the party-goer hastily squirted the double cheeseburger with in a local fast food restaurant might stain his clothes.
+23,A,c,short,plausible,focus,It concerned the friend that it was the sauce which the party-goer hastily squirted the double cheeseburger with in a local fast food restaurant might stain his clothes.
+23,B,d,short,implausible,focus,It concerned the friend that it was the thunder which the party-goer hastily squirted the double cheeseburger with in a local fast food restaurant might stain his clothes.
+23,C,e,CP,plausible,unfocus,The sauce which the tall friend speculated that the party-goer hastily squirted the double cheeseburger with in a local fast food restaurant might stain his clothes.
+23,D,f,CP,implausible,unfocus,The thunder which the tall friend speculated that the party-goer hastily squirted the double cheeseburger with in a local fast food restaurant might stain his clothes.
+23,E,g,short,plausible,unfocus,It concerned the friend that the sauce which the party-goer hastily squirted the double cheeseburger with in a local fast food restaurant might stain his clothes.
+23,F,h,short,implausible,unfocus,It concerned the friend that the thunder which the party-goer hastily squirted the double cheeseburger with in a local fast food restaurant might stain his clothes.
+24,H,a,CP,plausible,focus,It was the soda which the kindergarten teacher said that the kid deliberately squirted the sliding sash window with during the break made the classroom very messy.
+24,A,b,CP,implausible,focus,It was the sunshine which the kindergarten teacher said that the kid deliberately squirted the sliding sash window with during the break made the classroom very messy.
+24,B,c,short,plausible,focus,It irritated the teacher that it was the soda which the kid deliberately squirted the sliding sash window with during the break made the classroom very messy.
+24,C,d,short,implausible,focus,It irritated the teacher that it was the sunshine which the kid deliberately squirted the sliding sash window with during the break made the classroom very messy.
+24,D,e,CP,plausible,unfocus,The soda which the kindergarten teacher said that the kid deliberately squirted the sliding sash window with during the break made the classroom very messy.
+24,E,f,CP,implausible,unfocus,The sunshine which the kindergarten teacher said that the kid deliberately squirted the sliding sash window with during the break made the classroom very messy.
+24,F,g,short,plausible,unfocus,It irritated the teacher that the soda which the kid deliberately squirted the sliding sash window with during the break made the classroom very messy.
+24,G,h,short,implausible,unfocus,It irritated the teacher that the sunshine which the kid deliberately squirted the sliding sash window with during the break made the classroom very messy.
+25,A,a,CP,plausible,focus,It was the acorns which the experienced naturalist concluded that the squirrels quickly crammed their small puffy cheeks with before scurrying out of the park had fallen from a sickly oak.
+25,B,b,CP,implausible,focus,It was the cats which the experienced naturalist concluded that the squirrels quickly crammed their small puffy cheeks with before scurrying out of the park were basking in the sun.
+25,C,c,short,plausible,focus,It surprised the naturalist that it was the acorns which the squirrels quickly crammed their small puffy cheeks with before scurrying out of the park had fallen from a sickly oak.
+25,D,d,short,implausible,focus,It surprised the naturalist that it was the cats which the squirrels quickly crammed their small puffy cheeks with before scurrying out of the park were basking in the sun.
+25,E,e,CP,plausible,unfocus,The acorns which the experienced naturalist concluded that the squirrels quickly crammed their small puffy cheeks with before scurrying out of the park had fallen from a sickly oak.
+25,F,f,CP,implausible,unfocus,The cats which the experienced naturalist concluded that the squirrels quickly crammed their small puffy cheeks with before scurrying out of the park were basking in the sun.
+25,G,g,short,plausible,unfocus,It surprised the naturalist that the acorns which the squirrels quickly crammed their small puffy cheeks with before scurrying out of the park had fallen from a sickly oak.
+25,H,h,short,implausible,unfocus,It surprised the naturalist that the cats which the squirrels quickly crammed their small puffy cheeks with before scurrying out of the park were basking in the sun.
+26,B,a,CP,plausible,focus,It was the vaccine which the government inspector determined that the scientist carefully injected the white lab rat with after making some calculations could cure millions.
+26,C,b,CP,implausible,focus,It was the notebook which the government inspector determined that the scientist carefully injected the white lab rat with after making some calculations was covered in formulas.
+26,D,c,short,plausible,focus,It encouraged the inspector that it was the vaccine which the scientist carefully injected the white lab rat with after making some calculations could cure millions.
+26,E,d,short,implausible,focus,It encouraged the inspector that it was the notebook which the scientist carefully injected the white lab rat with after making some calculations was covered in formulas.
+26,F,e,CP,plausible,unfocus,The vaccine which the government inspector determined that the scientist carefully injected the white lab rat with after making some calculations could cure millions.
+26,G,f,CP,implausible,unfocus,The notebook which the government inspector determined that the scientist carefully injected the white lab rat with after making some calculations was covered in formulas.
+26,H,g,short,plausible,unfocus,It encouraged the inspector that the vaccine which the scientist carefully injected the white lab rat with after making some calculations could cure millions.
+26,A,h,short,implausible,unfocus,It encouraged the inspector that the notebook which the scientist carefully injected the white lab rat with after making some calculations was covered in formulas.
+27,C,a,CP,plausible,focus,It was the weedkiller which the maintenance supervisor realised that the gardener cautiously sprayed the heavily overgrown crabgrass with before mowing the lawn contained toxic chemicals.
+27,D,b,CP,implausible,focus,It was the instructions which the maintenance supervisor realised that the gardener cautiously sprayed the heavily overgrown crabgrass with before mowing the lawn called for toxic chemicals.
+27,E,c,short,plausible,focus,It worried the supervisor that it was the weedkiller which the gardener cautiously sprayed the heavily overgrown crabgrass with before mowing the lawn contained toxic chemicals.
+27,F,d,short,implausible,focus,It worried the supervisor that it was the instructions which the gardener cautiously sprayed the heavily overgrown crabgrass with before mowing the lawn called for toxic chemicals.
+27,G,e,CP,plausible,unfocus,The weedkiller which the maintenance supervisor realised that the gardener cautiously sprayed the heavily overgrown crabgrass with before mowing the lawn contained toxic chemicals.
+27,H,f,CP,implausible,unfocus,The instructions which the maintenance supervisor realised that the gardener cautiously sprayed the heavily overgrown crabgrass with before mowing the lawn called for toxic chemicals.
+27,A,g,short,plausible,unfocus,It worried the supervisor that the weedkiller which the gardener cautiously sprayed the heavily overgrown crabgrass with before mowing the lawn contained toxic chemicals.
+27,B,h,short,implausible,unfocus,It worried the supervisor that the instructions which the gardener cautiously sprayed the heavily overgrown crabgrass with before mowing the lawn called for toxic chemicals.
+28,D,a,CP,plausible,focus,It was the sugar which the head chef supposed that the baker lightly sprinkled the freshly baked cake with in the small kitchen made a mess on the counter.
+28,E,b,CP,implausible,focus,It was the cookbook which the head chef supposed that the baker lightly sprinkled the freshly baked cake with in the small kitchen barely fit on the counter.
+28,F,c,short,plausible,focus,It irritated the chef that it was the sugar which the baker lightly sprinkled the freshly baked cake with in the small kitchen made a mess on the counter.
+28,G,d,short,implausible,focus,It irritated the chef that it was the cookbook which the baker lightly sprinkled the freshly baked cake with in the small kitchen barely fit on the counter.
+28,H,e,CP,plausible,unfocus,The sugar which the head chef supposed that the baker lightly sprinkled the freshly baked cake with in the small kitchen made a mess on the counter.
+28,A,f,CP,implausible,unfocus,The cookbook which the head chef supposed that the baker lightly sprinkled the freshly baked cake with in the small kitchen barely fit on the counter.
+28,B,g,short,plausible,unfocus,It irritated the chef that the sugar which the baker lightly sprinkled the freshly baked cake with in the small kitchen made a mess on the counter.
+28,C,h,short,implausible,unfocus,It irritated the chef that the cookbook which the baker lightly sprinkled the freshly baked cake with in the small kitchen barely fit on the counter.
+29,E,a,CP,plausible,focus,It was the ointment which the helpful nurse said that the doctor gently brushed the little girl's wound with after she scraped her knee made her wince.
+29,F,b,CP,implausible,focus,It was the cookbook which the helpful nurse said that the doctor gently brushed the little girl's wound with after she scraped her knee made her wince.
+29,G,c,short,plausible,focus,It upset the nurse that it was the ointment which the doctor gently brushed the little girl's wound with after she scraped her knee made her wince.
+29,H,d,short,implausible,focus,It upset the nurse that it was the advice which the doctor gently brushed the little girl's wound with after she scraped her knee made her wince.
+29,A,e,CP,plausible,unfocus,The ointment which the helpful nurse said that the doctor gently brushed the little girl's wound with after she scraped her knee made her wince.
+29,B,f,CP,implausible,unfocus,The cookbook which the helpful nurse said that the doctor gently brushed the little girl's wound with after she scraped her knee made her wince.
+29,C,g,short,plausible,unfocus,It upset the nurse that the ointment which the doctor gently brushed the little girl's wound with after she scraped her knee made her wince.
+29,D,h,short,implausible,unfocus,It upset the nurse that the advice which the doctor gently brushed the little girl's wound with after she scraped her knee made her wince.
+30,F,a,CP,plausible,focus,It was the silverware which the restaurant manager assumed that the chef loosely packed a special padded drawer with in his private office was used only for visiting dignitaries.
+30,G,b,CP,implausible,focus,It was the waiters which the restaurant manager assumed that the chef loosely packed a special padded drawer with in his private office served the guests skillfully.
+30,H,c,short,plausible,focus,It reassured the manager that it was the silverware which the chef loosely packed a special padded drawer with in his private office was used only for visiting dignitaries.
+30,A,d,short,implausible,focus,It reassured the manager that it was the waiters which the chef loosely packed a special padded drawer with in his private office served the guests skillfully.
+30,B,e,CP,plausible,unfocus,The silverware which the restaurant manager assumed that the chef loosely packed a special padded drawer with in his private office was used only for visiting dignitaries.
+30,C,f,CP,implausible,unfocus,The waiters which the restaurant manager assumed that the chef loosely packed a special padded drawer with in his private office served the guests skillfully.
+30,D,g,short,plausible,unfocus,It reassured the manager that the silverware which the chef loosely packed a special padded drawer with in his private office was used only for visiting dignitaries.
+30,E,h,short,implausible,unfocus,It reassured the manager that the waiters which the chef loosely packed a special padded drawer with in his private office served the guests skillfully.
+31,G,a,CP,plausible,focus,It was the blankets which the hospital administrator remarked that the nurses delicately wrapped the vulnerable sick patients with during the night were made from soft wool.
+31,H,b,CP,implausible,focus,It was the jokes which the hospital administrator remarked that the nurses delicately wrapped the vulnerable sick patients with during the night often cheered up the children.
+31,A,c,short,plausible,focus,It pleased the administrator that it was the blankets which the nurses delicately wrapped the vulnerable sick patients with during the night were made from soft wool.
+31,B,d,short,implausible,focus,It pleased the administrator that it was the jokes which the nurses delicately wrapped the vulnerable sick patients with during the night often cheered up the children.
+31,C,e,CP,plausible,unfocus,The blankets which the hospital administrator remarked that the nurses delicately wrapped the vulnerable sick patients with during the night were made from soft wool.
+31,D,f,CP,implausible,unfocus,The jokes which the hospital administrator remarked that the nurses delicately wrapped the vulnerable sick patients with during the night often cheered up the children.
+31,E,g,short,plausible,unfocus,It pleased the administrator that the blankets which the nurses delicately wrapped the vulnerable sick patients with during the night were made from soft wool.
+31,F,h,short,implausible,unfocus,It pleased the administrator that the jokes which the nurses delicately wrapped the vulnerable sick patients with during the night often cheered up the children.
+32,H,a,CP,plausible,focus,It was the syrup which the overworked babysitter figured that the toddler angrily smeared the recently painted wall with before running outside was nearly impossible to clean off.
+32,A,b,CP,implausible,focus,It was the scolding which the overworked babysitter figured that the toddler angrily smeared the recently painted wall with before running outside seemed harsh and unfair.
+32,B,c,short,plausible,focus,It annoyed the babysitter that it was the syrup which the toddler angrily smeared the recently painted wall with before running outside was nearly impossible to clean off.
+32,C,d,short,implausible,focus,It annoyed the babysitter that it was the scolding which the toddler angrily smeared the recently painted wall with before running outside seemed harsh and unfair.
+32,D,e,CP,plausible,unfocus,The syrup which the overworked babysitter figured that the toddler angrily smeared the recently painted wall with before running outside was nearly impossible to clean off.
+32,E,f,CP,implausible,unfocus,The scolding which the overworked babysitter figured that the toddler angrily smeared the recently painted wall with before running outside seemed harsh and unfair.
+32,F,g,short,plausible,unfocus,It annoyed the babysitter that the syrup which the toddler angrily smeared the recently painted wall with before running outside was nearly impossible to clean off.
+32,G,h,short,implausible,unfocus,It annoyed the babysitter that the scolding which the toddler angrily smeared the recently painted wall with before running outside seemed harsh and unfair.
+33,A,a,CP,plausible,focus,It was the lotion which the personal trainer thought that the gymnast gingerly rubbed her throbbing injured shoulder with after she returned home allowed her to sleep comfortably.
+33,B,b,CP,implausible,focus,It was the pills which the personal trainer thought that the gymnast gingerly rubbed her throbbing injured shoulder with after she returned home allowed her to sleep comfortably.
+33,C,c,short,plausible,focus,It consoled the trainer that it was the lotion which the gymnast gingerly rubbed her throbbing injured shoulder with after she returned home allowed her to sleep comfortably.
+33,D,d,short,implausible,focus,It consoled the trainer that it was the pills which the gymnast gingerly rubbed her throbbing injured shoulder with after she returned home allowed her to sleep comfortably.
+33,E,e,CP,plausible,unfocus,The lotion which the personal trainer thought that the gymnast gingerly rubbed her throbbing injured shoulder with after she returned home allowed her to sleep comfortably.
+33,F,f,CP,implausible,unfocus,The pills which the personal trainer thought that the gymnast gingerly rubbed her throbbing injured shoulder with after she returned home allowed her to sleep comfortably.
+33,G,g,short,plausible,unfocus,It consoled the trainer that the lotion which the gymnast gingerly rubbed her throbbing injured shoulder with after she returned home allowed her to sleep comfortably.
+33,H,h,short,implausible,unfocus,It consoled the trainer that the pills which the gymnast gingerly rubbed her throbbing injured shoulder with after she returned home allowed her to sleep comfortably.
+34,B,a,CP,plausible,focus,It was the juice which the shy kindergartner confessed that his mother accidentally splashed the unfortunate young boy with at the breakfast table left a sticky spot on his shirt.
+34,C,b,CP,implausible,focus,It was the lecture which the shy kindergartner confessed that his mother accidentally splashed the unfortunate young boy with at the breakfast table made him late for the bus.
+34,D,c,short,plausible,focus,It embarrassed the kindergartner that it was the juice which his mother accidentally splashed the unfortunate young boy with at the breakfast table left a sticky spot on his shirt.
+34,E,d,short,implausible,focus,It embarrassed the kindergartner that it was the lecture which his mother accidentally splashed the unfortunate young boy with at the breakfast table made him late for the bus.
+34,F,e,CP,plausible,unfocus,The juice which the shy kindergartner confessed that his mother accidentally splashed the unfortunate young boy with at the breakfast table left a sticky spot on his shirt.
+34,G,f,CP,implausible,unfocus,The lecture which the shy kindergartner confessed that his mother accidentally splashed the unfortunate young boy with at the breakfast table made him late for the bus.
+34,H,g,short,plausible,unfocus,It embarrassed the kindergartner that the juice which his mother accidentally splashed the unfortunate young boy with at the breakfast table left a sticky spot on his shirt.
+34,A,h,short,implausible,unfocus,It embarrassed the kindergartner that the lecture which his mother accidentally splashed the unfortunate young boy with at the breakfast table made him late for the bus.
+35,C,a,CP,plausible,focus,It was the paints which the respected critic speculated that the artist violently smeared the large white canvas with before covering it in photographs made the finished work vivid and compelling.
+35,D,b,CP,implausible,focus,It was the concepts which the respected critic speculated that the artist violently smeared the large white canvas with before covering it in photographs made the finished work vivid and compelling.
+35,E,c,short,plausible,focus,It inspired the critic that it was the paints which the artist violently smeared the large white canvas with before covering it in photographs made the finished work vivid and compelling.
+35,F,d,short,implausible,focus,It inspired the critic that it was the concepts which the artist violently smeared the large white canvas with before covering it in photographs made the finished work vivid and compelling.
+35,G,e,CP,plausible,unfocus,The paints which the respected critic speculated that the artist violently smeared the large white canvas with before covering it in photographs made the finished work vivid and compelling.
+35,H,f,CP,implausible,unfocus,The concepts which the respected critic speculated that the artist violently smeared the large white canvas with before covering it in photographs made the finished work vivid and compelling.
+35,A,g,short,plausible,unfocus,It inspired the critic that the paints which the artist violently smeared the large white canvas with before covering it in photographs made the finished work vivid and compelling.
+35,B,h,short,implausible,unfocus,It inspired the critic that the concepts which the artist violently smeared the large white canvas with before covering it in photographs made the finished work vivid and compelling.
+36,D,a,CP,plausible,focus,It was the foil which the uptight roommate complained that the freshman partially wrapped the broken tv antenna with before tuning in the basketball finals was taken without asking.
+36,E,b,CP,implausible,focus,It was the incident which the uptight roommate complained that the freshman partially wrapped the broken tv antenna with before tuning in the basketball finals quickly became campus gossip.
+36,F,c,short,plausible,focus,It annoyed the roommate that it was the foil which the freshman partially wrapped the broken tv antenna with before tuning in the basketball finals was taken without asking.
+36,G,d,short,implausible,focus,It annoyed the roommate that it was the incident which the freshman partially wrapped the broken tv antenna with before tuning in the basketball finals quickly became campus gossip.
+36,H,e,CP,plausible,unfocus,The foil which the uptight roommate complained that the freshman partially wrapped the broken tv antenna with before tuning in the basketball finals was taken without asking.
+36,A,f,CP,implausible,unfocus,The incident which the uptight roommate complained that the freshman partially wrapped the broken tv antenna with before tuning in the basketball finals quickly became campus gossip.
+36,B,g,short,plausible,unfocus,It annoyed the roommate that the foil which the freshman partially wrapped the broken tv antenna with before tuning in the basketball finals was taken without asking.
+36,C,h,short,implausible,unfocus,It annoyed the roommate that the incident which the freshman partially wrapped the broken tv antenna with before tuning in the basketball finals quickly became campus gossip.
+37,E,a,CP,plausible,focus,It was the cinnamon which the surprised coroner speculated that the man unwittingly sprinkled the freshly made coffee with while preparing breakfast had been poisoned.
+37,F,b,CP,implausible,focus,It was the plug which the surprised coroner speculated that the man unwittingly sprinkled the freshly made coffee with while preparing breakfast electrocuted him as he grasped it.
+37,G,c,short,plausible,focus,It surprised the coroner that it was the cinnamon which the man unwittingly sprinkled the freshly made coffee with while preparing breakfast had been poisoned.
+37,H,d,short,implausible,focus,It surprised the coroner that it was the plug which the man unwittingly sprinkled the freshly made coffee with while preparing breakfast electrocuted him as he grasped it.
+37,A,e,CP,plausible,unfocus,The cinnamon which the surprised coroner speculated that the man unwittingly sprinkled the freshly made coffee with while preparing breakfast had been poisoned.
+37,B,f,CP,implausible,unfocus,The plug which the surprised coroner speculated that the man unwittingly sprinkled the freshly made coffee with while preparing breakfast electrocuted him as he grasped it.
+37,C,g,short,plausible,unfocus,It surprised the coroner that the cinnamon which the man unwittingly sprinkled the freshly made coffee with while preparing breakfast had been poisoned.
+37,D,h,short,implausible,unfocus,It surprised the coroner that the plug which the man unwittingly sprinkled the freshly made coffee with while preparing breakfast electrocuted him as he grasped it.
+38,F,a,CP,plausible,focus,It was the glue which the art teacher realised that the preschooler unevenly brushed the colourful paper shapes with before affixing some cotton balls left sticky spots on her desk.
+38,G,b,CP,implausible,focus,It was the warning which the art teacher realised that the preschooler unevenly brushed the colourful paper shapes with before affixing some cotton balls nearly brought the child to tears.
+38,H,c,short,plausible,focus,It upset the teacher that it was the glue which the preschooler unevenly brushed the colourful paper shapes with before affixing some cotton balls left sticky spots on her desk.
+38,A,d,short,implausible,focus,It upset the teacher that it was the warning which the preschooler unevenly brushed the colourful paper shapes with before affixing some cotton balls nearly brought the child to tears.
+38,B,e,CP,plausible,unfocus,The glue which the art teacher realised that the preschooler unevenly brushed the colourful paper shapes with before affixing some cotton balls left sticky spots on her desk.
+38,C,f,CP,implausible,unfocus,The warning which the art teacher realised that the preschooler unevenly brushed the colourful paper shapes with before affixing some cotton balls nearly brought the child to tears.
+38,D,g,short,plausible,unfocus,It upset the teacher that the glue which the preschooler unevenly brushed the colourful paper shapes with before affixing some cotton balls left sticky spots on her desk.
+38,E,h,short,implausible,unfocus,It upset the teacher that the warning which the preschooler unevenly brushed the colourful paper shapes with before affixing some cotton balls nearly brought the child to tears.
+39,G,a,CP,plausible,focus,It was the antibiotics which the senior senator assumed that the inspector cautiously injected the brave clinical volunteers with before composing his report were ultimately banned from the market.
+39,H,b,CP,implausible,focus,It was the spreadsheets which the senior senator assumed that the inspector cautiously injected the brave clinical volunteers with before composing his report were ultimately submitted and approved.
+39,A,c,short,plausible,focus,It distressed the senator that it was the antibiotics which the inspector cautiously injected the brave clinical volunteers with before composing his report were ultimately banned from the market.
+39,B,d,short,implausible,focus,It distressed the senator that it was the spreadsheets which the inspector cautiously injected the brave clinical volunteers with before composing his report were ultimately submitted and approved.
+39,C,e,CP,plausible,unfocus,The antibiotics which the senior senator assumed that the inspector cautiously injected the brave clinical volunteers with before composing his report were ultimately banned from the market.
+39,D,f,CP,implausible,unfocus,The spreadsheets which the senior senator assumed that the inspector cautiously injected the brave clinical volunteers with before composing his report were ultimately submitted and approved.
+39,E,g,short,plausible,unfocus,It distressed the senator that the antibiotics which the inspector cautiously injected the brave clinical volunteers with before composing his report were ultimately banned from the market.
+39,F,h,short,implausible,unfocus,It distressed the senator that the spreadsheets which the inspector cautiously injected the brave clinical volunteers with before composing his report were ultimately submitted and approved.
+40,H,a,CP,plausible,focus,It was the valuables which the clever detective figured that the burglar hurriedly crammed his bulging coat pockets with before setting off the alarm brought in little cash at the pawn shop.
+40,A,b,CP,implausible,focus,It was the children which the clever detective figured that the burglar hurriedly crammed his bulging coat pockets with before setting off the alarm were woken up by the loud siren.
+40,B,c,short,plausible,focus,It amused the detective that it was the valuables which the burglar hurriedly crammed his bulging coat pockets with before setting off the alarm brought in little cash at the pawn shop.
+40,C,d,short,implausible,focus,It amused the detective that it was the children which the burglar hurriedly crammed his bulging coat pockets with before setting off the alarm were woken up by the loud siren.
+40,D,e,CP,plausible,unfocus,The valuables which the clever detective figured that the burglar hurriedly crammed his bulging coat pockets with before setting off the alarm brought in little cash at the pawn shop.
+40,E,f,CP,implausible,unfocus,The children which the clever detective figured that the burglar hurriedly crammed his bulging coat pockets with before setting off the alarm were woken up by the loud siren.
+40,F,g,short,plausible,unfocus,It amused the detective that the valuables which the burglar hurriedly crammed his bulging coat pockets with before setting off the alarm brought in little cash at the pawn shop.
+40,G,h,short,implausible,unfocus,It amused the detective that the children which the burglar hurriedly crammed his bulging coat pockets with before setting off the alarm were woken up by the loud siren.
+41,A,a,CP,plausible,focus,It was the coating which the impressed analyst said that the engineer methodically sprayed the special test surfaces with in his new laboratory could make the company lots of money.
+41,B,b,CP,implausible,focus,It was the program which the impressed analyst said that the engineer methodically sprayed the special test surfaces with in his new laboratory could make the company lots of money.
+41,C,c,short,plausible,focus,It pleased the analyst that it was the coating which the engineer methodically sprayed the special test surfaces with in his new laboratory could make the company lots of money.
+41,D,d,short,implausible,focus,It pleased the analyst that it was the program which the engineer methodically sprayed the special test surfaces with in his new laboratory could make the company lots of money.
+41,E,e,CP,plausible,unfocus,The coating which the impressed analyst said that the engineer methodically sprayed the special test surfaces with in his new laboratory could make the company lots of money.
+41,F,f,CP,implausible,unfocus,The program which the impressed analyst said that the engineer methodically sprayed the special test surfaces with in his new laboratory could make the company lots of money.
+41,G,g,short,plausible,unfocus,It pleased the analyst that the coating which the engineer methodically sprayed the special test surfaces with in his new laboratory could make the company lots of money.
+41,H,h,short,implausible,unfocus,It pleased the analyst that the program which the engineer methodically sprayed the special test surfaces with in his new laboratory could make the company lots of money.
+42,B,a,CP,plausible,focus,It was the plaster which the hard-working contractor thought that the handyman skillfully rubbed the crumbling old ceiling with before applying a coat of paint was supposed to resist mold for years.
+42,C,b,CP,implausible,focus,It was the calculations which the hard-working contractor thought that the handyman skillfully rubbed the crumbling old ceiling with before applying a coat of paint were made easy by a rule of thumb.
+42,D,c,short,plausible,focus,It encouraged the contractor that it was the plaster which the handyman skillfully rubbed the crumbling old ceiling with before applying a coat of paint was supposed to resist mold for years.
+42,E,d,short,implausible,focus,It encouraged the contractor that it was the calculations which the handyman skillfully rubbed the crumbling old ceiling with before applying a coat of paint were made easy by a rule of.
+42,F,e,CP,plausible,unfocus,The plaster which the hard-working contractor thought that the handyman skillfully rubbed the crumbling old ceiling with before applying a coat of paint was supposed to resist mold for years.
+42,G,f,CP,implausible,unfocus,The calculations which the hard-working contractor thought that the handyman skillfully rubbed the crumbling old ceiling with before applying a coat of paint were made easy by a rule of thumb.
+42,H,g,short,plausible,unfocus,It encouraged the contractor that the plaster which the handyman skillfully rubbed the crumbling old ceiling with before applying a coat of paint was supposed to resist mold for years.
+42,A,h,short,implausible,unfocus,It encouraged the contractor that the calculations which the handyman skillfully rubbed the crumbling old ceiling with before applying a coat of paint were made easy by a rule of thumb.
+43,C,a,CP,plausible,focus,It was the coffee which the graduate student remarked that the professor accidentally splashed an unfortunate old man with in the cluttered lecture hall soaked his tattered jacket.
+43,D,b,CP,implausible,focus,It was the seminar which the graduate student remarked that the professor accidentally splashed an unfortunate old man with in the cluttered lecture hall covered several complex topics.
+43,E,c,short,plausible,focus,It concerned the student that it was the coffee which the professor accidentally splashed an unfortunate old man with in the cluttered lecture hall soaked his tattered jacket.
+43,F,d,short,implausible,focus,It concerned the student that it was the seminar which the professor accidentally splashed an unfortunate old man with in the cluttered lecture hall covered several complex topics.
+43,G,e,CP,plausible,unfocus,The coffee which the graduate student remarked that the professor accidentally splashed an unfortunate old man with in the cluttered lecture hall soaked his tattered jacket.
+43,H,f,CP,implausible,unfocus,The seminar which the graduate student remarked that the professor accidentally splashed an unfortunate old man with in the cluttered lecture hall covered several complex topics.
+43,A,g,short,plausible,unfocus,It concerned the student that the coffee which the professor accidentally splashed an unfortunate old man with in the cluttered lecture hall soaked his tattered jacket.
+43,B,h,short,implausible,unfocus,It concerned the student that the seminar which the professor accidentally splashed an unfortunate old man with in the cluttered lecture hall covered several complex topics.
+44,D,a,CP,plausible,focus,It was the fabric which the frustrated homeowners complained that the decorator unnecessarily draped the dining room table with after newly upholstering the chairs was not suited for young children.
+44,E,b,CP,implausible,focus,It was the painters which the frustrated homeowners complained that the decorator unnecessarily draped the dining room table with after newly upholstering the chairs were unable to provide a reasonable estimate.
+44,F,c,short,plausible,focus,It annoyed the homeowners that it was the fabric which the decorator unnecessarily draped the dining room table with after newly upholstering the chairs was not suited for young children.
+44,G,d,short,implausible,focus,It annoyed the homeowners that it was the painters which the decorator unnecessarily draped the dining room table with after newly upholstering the chairs were unable to provide a reasonable estimate.
+44,H,e,CP,plausible,unfocus,The fabric which the frustrated homeowners complained that the decorator unnecessarily draped the dining room table with after newly upholstering the chairs was not suited for young children.
+44,A,f,CP,implausible,unfocus,The painters which the frustrated homeowners complained that the decorator unnecessarily draped the dining room table with after newly upholstering the chairs were unable to provide a reasonable estimate.
+44,B,g,short,plausible,unfocus,It annoyed the homeowners that the fabric which the decorator unnecessarily draped the dining room table with after newly upholstering the chairs was not suited for young children.
+44,C,h,short,implausible,unfocus,It annoyed the homeowners that the painters which the decorator unnecessarily draped the dining room table with after newly upholstering the chairs were unable to provide a reasonable estimate.
+45,E,a,CP,plausible,focus,It was the quilt which the observant butler supposed that the housekeeper thoughtfully draped the soundly napping girl with before going out on errands was old and tattered.
+45,F,b,CP,implausible,focus,It was the encounter which the observant butler supposed that the housekeeper thoughtfully draped the soundly napping girl with before going out on errands was soon discussed throughout the neighbourhood.
+45,G,c,short,plausible,focus,It embarrassed the butler that it was the quilt which the housekeeper thoughtfully draped the soundly napping girl with before going out on errands was old and tattered.
+45,H,d,short,implausible,focus,It embarrassed the butler that it was the encounter which the housekeeper thoughtfully draped the soundly napping girl with before going out on errands was soon discussed throughout the neighbourhood.
+45,A,e,CP,plausible,unfocus,The quilt which the observant butler supposed that the housekeeper thoughtfully draped the soundly napping girl with before going out on errands was old and tattered.
+45,B,f,CP,implausible,unfocus,The encounter which the observant butler supposed that the housekeeper thoughtfully draped the soundly napping girl with before going out on errands was soon discussed throughout the neighbourhood.
+45,C,g,short,plausible,unfocus,It embarrassed the butler that the quilt which the housekeeper thoughtfully draped the soundly napping girl with before going out on errands was old and tattered.
+45,D,h,short,implausible,unfocus,It embarrassed the butler that the encounter which the housekeeper thoughtfully draped the soundly napping girl with before going out on errands was soon discussed throughout the neighbourhood.
+46,F,a,CP,plausible,focus,It was the supplies which the local guide determined that the climber carefully packed the light durable rucksack with taking inventory of his rations might not suffice in sub-zero conditions.
+46,G,b,CP,implausible,focus,It was the mountains which the local guide determined that the climber carefully packed the light durable rucksack with after taking inventory of his rations required special permits to climb.
+46,H,c,short,plausible,focus,It concerned the guide that it was the supplies which the climber carefully packed the light durable rucksack with taking inventory of his rations might not suffice in sub-zero conditions.
+46,A,d,short,implausible,focus,It concerned the guide that it was the mountains which the climber carefully packed the light durable rucksack with after taking inventory of his rations required special permits to climb.
+46,B,e,CP,plausible,unfocus,The supplies which the local guide determined that the climber carefully packed the light durable rucksack with taking inventory of his rations might not suffice in sub-zero conditions.
+46,C,f,CP,implausible,unfocus,The mountains which the local guide determined that the climber carefully packed the light durable rucksack with after taking inventory of his rations required special permits to climb.
+46,D,g,short,plausible,unfocus,It concerned the guide that the supplies which the climber carefully packed the light durable rucksack with taking inventory of his rations might not suffice in sub-zero conditions.
+46,E,h,short,implausible,unfocus,It concerned the guide that the mountains which the climber carefully packed the light durable rucksack with after taking inventory of his rations required special permits to climb.
+47,G,a,CP,plausible,focus,It was the cash which the embarrassed child confessed that the teenager secretly stuffed a hidden coat pocket with while cleaning the room turned up in the wash later.
+47,H,b,CP,implausible,focus,It was the puppy which the embarrassed child confessed that the teenager secretly stuffed a hidden coat pocket with while cleaning the room was awakened by the noise of the vacuum.
+47,A,c,short,plausible,focus,It worried the child that it was the cash which the teenager secretly stuffed a hidden coat pocket with while cleaning the room turned up in the wash later.
+47,B,d,short,implausible,focus,It worried the child that it was the puppy which the teenager secretly stuffed a hidden coat pocket with while cleaning the room was awakened by the noise of the vacuum.
+47,C,e,CP,plausible,unfocus,The cash which the embarrassed child confessed that the teenager secretly stuffed a hidden coat pocket with while cleaning the room turned up in the wash later.
+47,D,f,CP,implausible,unfocus,The puppy which the embarrassed child confessed that the teenager secretly stuffed a hidden coat pocket with while cleaning the room was awakened by the noise of the vacuum.
+47,E,g,short,plausible,unfocus,It worried the child that the cash which the teenager secretly stuffed a hidden coat pocket with while cleaning the room turned up in the wash later.
+47,F,h,short,implausible,unfocus,It worried the child that the puppy which the teenager secretly stuffed a hidden coat pocket with while cleaning the room was awakened by the noise of the vacuum.
+48,H,d,short,implausible,focus,It was the letters which the dedicated organisers said that the volunteers swiftly stuffed the recognisable yellow envelopes with after enclosing a glossy pamphlet were part of an emergency fund drive.
+48,A,e,CP,plausible,unfocus,It was the ceos which the dedicated organisers said that the volunteers swiftly stuffed the recognisable yellow envelopes with after enclosing a glossy pamphlet were targeted in an emergency fund drive.
+48,B,f,CP,implausible,unfocus,It distressed the organisers that it was the letters which the volunteers swiftly stuffed the recognisable yellow envelopes with after enclosing a glossy pamphlet were part of an emergency fund drive.
+48,C,g,short,plausible,unfocus,It distressed the organisers that it was the ceos which the volunteers swiftly stuffed the recognisable yellow envelopes with after enclosing a glossy pamphlet were targeted in an emergency fund drive.
+48,D,h,short,implausible,unfocus,The letters which the dedicated organisers said that the volunteers swiftly stuffed the recognisable yellow envelopes with after enclosing a glossy pamphlet were part of an emergency fund drive.
+48,E,d,short,implausible,focus,The ceos which the dedicated organisers said that the volunteers swiftly stuffed the recognisable yellow envelopes with after enclosing a glossy pamphlet were targeted in an emergency fund drive.
+48,F,e,CP,plausible,unfocus,It distressed the organisers that the letters which the volunteers swiftly stuffed the recognisable yellow envelopes with after enclosing a glossy pamphlet were part of an emergency fund drive.
+48,G,f,CP,implausible,unfocus,It distressed the organisers that the ceos which the volunteers swiftly stuffed the recognisable yellow envelopes with after enclosing a glossy pamphlet were targeted in an emergency fund drive.

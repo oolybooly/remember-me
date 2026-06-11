@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <style>
+    form{
+      border: 1px solid #cacfd2;
+      padding: 0% 2% 2% 2%;
+      box-shadow: 4px 4px 2px #cacfd2;
+      border-radius: 1em;
+	  font-family: arial, sans-serif;
+    }
+    #responseTypes{
+      text-align: center;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    #responseTypes td{
+      padding-left: 0.5em;
+      padding-right: 0.5em;
+    }
+    p{
+      clear: both;
+    }
+    #header{
+      margin: 2em;
+      overflow: auto;
+    }
+	label{
+		font-weight:normal
+	}
+  </style>
+</head>
+
+<body>
+<form>
+ 
+ <h2>How to Read (in this experiment)</h2>
+ <p>
+ 	In this experiment, you'll be reading English sentences one word at a time. <br><br> At the start of each trial, you will see a series of dashes. To begin reading each sentence, press <em>SPACEBAR</em> bar to reveal each word one at a time. Try to read at a natural pace and don't rush. This will seem a bit confusing at first, but you should get familiar with the task fairly quickly.<br><br>
+	<div class='fancy'><p>--- ----- ----- --- --- ------</p></div>
+
+<p>To see each subsequent word of the sentence, press <em>SPACEBAR</em>. For example, press space once, and you will see:</p>
+
+    <div class='fancy'><p>The cat ----- --- --- ------</p></div>
+
+    <p>As soon as you press <em>SPACEBAR</em>, the next word will appear and the preceeding word will disappear.</p>
+    <div class='fancy'><p>--- ----- sits --- --- ------</p>
+    
+<p>Press <em>SPACEBAR</em> once more and you will see:</p>
+    
+    </div><div class='fancy'><p>--- ----- ----- on the covers.</p></div>
+
+    <p>Read the sentences at your own, normal pace so that you understand the content. Please always keep a finger on <em>SPACEBAR</em>. Only press <em>SPACEBAR</em>, after you have read the preceeding word.</p>
+
+    <p>After certain sentences you will be given an untimed multiple choice comprehension question. You will press <em>1</em> or <em>2</em> to select an answer.</p>
+
+    <p>Once you have given an answer you cannot change it. In case you make a mistake, simply proceed to the next sentence.
+    
+    <p>You will get to practice before moving onto the main experiment. There will be a pause between the practice and the main experiment. If you have any questions, please ask the session leader. </p>
+    
+</html>
+	<table>
+		<td>
+		<h3>Confirm your understanding</h3>
+		<p> <b>1. How fast should you read?</b><br>
+			<input type="radio" id="fast" name = "q1" value="no" class="obligatory" onchange="checkAnswer()">
+			<label for="fast">As fast as you can!</label><br>
+			<input type="radio" id="natural" name = "q1" value="yes" class="obligatory" onchange="checkAnswer()">
+			<label for="natural">At a natural and comfortable pace</label><br>
+			<p id="demo1"></p>
+			<label class="error" for="q1"></label>
+		</p>
+		<p> <b>2. How do you start a sentence?</b><br>
+			<input type="radio" id="automatic" name = "q2" value = "no" class="obligatory" onchange="checkAnswer()">
+			<label for="automatic">It will start automatically</label><br>
+			<input type="radio" id="space-bar" name = "q2" value = "yes" class="obligatory" onchange="checkAnswer()">
+			<label for="space-bar">Press the space bar</label><br>
+			<p id="demo2"></p>
+			<label class="error" for="q2"></label>
+		</p>
+	</td>
+	</table>
+ </p>
+ 
+ <script>
+	 
+	 function checkAnswer() {
+
+		 var q1 = document.querySelector("input[name='q1']:checked").value;
+		 if (q1 == "yes"){
+		 	document.getElementById("demo1").innerText="Correct";
+		 }
+		 if (q1 == "no"){
+		 	document.getElementById("demo1").innerText="Incorrect. Please review your answer.";
+			var answers = document.getElementsByName("q1");
+			for(var i=0;i<answers.length;i++)
+			    answers[i].checked = false;
+		 }
+		 var q2 = document.querySelector("input[name='q2']:checked").value;
+		 if (q2 == "yes"){
+		 	document.getElementById("demo2").innerText="Correct";
+		 }
+		 if (q2 == "no"){
+		 	document.getElementById("demo2").innerText="Incorrect. Please review your answer.";
+			var answers = document.getElementsByName("q2");
+			for(var i=0;i<answers.length;i++)
+			    answers[i].checked = false;
+		 }
+
+	 	
+	 }
+	 
+</script>
+</form>
+</body>
+</html>

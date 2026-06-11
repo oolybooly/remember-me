@@ -1,0 +1,97 @@
+item,condition,length,filler,sentence
+1,A,short,NP,The supervisor was worried that the only pillars which the crew hastily erected the steel girders for after finishing the foundation would support the new auditorium.
+1,B,short,PP,The supervisor was worried that the only pillars for which the crew hastily erected the steel girders after finishing the foundation would support the new auditorium.
+1,E,CP,NP,The only pillars which the construction supervisor figured that the crew hastily erected the steel girders for after finishing the foundation will support the new auditorium.
+1,F,CP,PP,The only pillars for which the construction supervisor figured that the crew hastily erected the steel girders after finishing the foundation will support the new auditorium.
+2,A,short,NP,The critic was comforted that the only orchestra which the composer skillfully conducted the new composition for during the festival was renowned for its skill. 
+2,B,short,PP,The critic was comforted that the only orchestra for which the composer skillfully conducted the new composition during the festival was renowned for its skill. 
+2,E,CP,NP,The only orchestra which the music critic remarked that the composer skillfully conducted the new composition for during the festival was renowned for its skill. 
+2,F,CP,PP,The only orchestra for which the music critic remarked that the composer skillfully conducted the new composition during the festival was renowned for its skill. 
+3,A,short,NP,The host was upset that the only cocktails which the bartender expertly mixed the expensive liquor for before adding the olives were barely touched. 
+3,B,short,PP,The host was upset that the only cocktails for which the bartender expertly mixed the expensive liquor before adding the olives were barely touched. 
+3,E,CP,NP,The only cocktails which the party host assumed that the bartender expertly mixed the expensive liquor for before adding the olives were barely touched. 
+3,F,CP,PP,The only cocktails for which the party host assumed that the bartender expertly mixed the expensive liquor before adding the olives were barely touched. 
+4,A,short,NP,The biologist was distressed that the only chemicals which the technician carefully prepared the clean tubes for while wearing a mask could still become contaminated. 
+4,B,short,PP,The biologist was distressed that the only chemicals for which the technician carefully prepared the clean tubes while wearing a mask could still become contaminated. 
+4,E,CP,NP,The only chemicals which the young biologist said that the technician carefully prepared the clean tubes for while wearing a mask might still become contaminated. 
+4,F,CP,PP,The only chemicals for which the young biologist said that the technician carefully prepared the clean tubes while wearing a mask might still become contaminated. 
+5,A,short,NP,The visitor was surprised that the only gate which the handyman carefully repaired the broken latch for before oiling the hinges was installed two centuries ago.
+5,B,short,PP,The visitor was surprised that the only gate for which the handyman carefully repaired the broken latch before oiling the hinges was installed two centuries ago.
+5,E,CP,NP,The only gate which the maintenance superintendent assumed that the handyman carefully repaired the broken latch for before oiling the hinges was installed two centuries ago.
+5,F,CP,PP,The only gate for which the maintenance superintendent assumed that the handyman carefully repaired the broken latch before oiling the hinges was installed two centuries ago.
+6,A,short,NP,The manager was worried that the only watch which the jeweler adeptly adjusted the intricate springs for after removing the casing might be a family heirloom.
+6,B,short,PP,The manager was worried that the only watch for which the jeweler adeptly adjusted the intricate springs after removing the casing might be a family heirloom.
+6,E,CP,NP,The only watch which the experienced auctioneer supposed that the jeweler adeptly adjusted the intricate springs for after removing the casing was a family heirloom. 
+6,F,CP,PP,The only watch for which the experienced auctioneer supposed that the jeweler adeptly adjusted the intricate springs after removing the casing was a family heirloom. 
+7,A,short,NP,The customer was angry that the only coffee which the waitress unhurriedly fetched the insulated lid for during the morning rush spilled on his pants. 
+7,B,short,PP,The customer was angry that the only coffee for which the waitress unhurriedly fetched the insulated lid during the morning rush spilled on his pants. 
+7,E,CP,NP,The only coffee which the angry customer remarked that the waitress unhurriedly fetched the insulated lid for during the morning rush spilled on his pants. 
+7,F,CP,PP,The only coffee for which the angry customer remarked that the waitress unhurriedly fetched the insulated lid during the morning rush spilled on his pants. 
+8,A,short,NP,The owner was pleased that the only pies which the chef personally prepared the rich filling for before baking the crusts were the restaurant's best-selling dish.
+8,B,short,PP,The owner was pleased that the only pies for which the chef personally prepared the rich filling before baking the crusts were the restaurant's best-selling dish.
+8,E,CP,NP,The only pies which the cafe owner determined that the chef personally prepared the rich filling for before baking the crusts were the restaurant's best-selling dish.
+8,F,CP,PP,The only pies for which the cafe owner determined that the chef personally prepared the rich filling before baking the crusts were the restaurant's best-selling dish.
+9,A,short,NP,The fans were excited that the only album which the rapper reportedly recorded the new tracks for while touring the country was sure to go platinum.
+9,B,short,PP,The fans were excited that the only album for which the rapper reported recorded the new tracks while touring the country was sure to go platinum.
+9,E,CP,NP,The only album which the excited fans said that the rapper reportedly recorded the new tracks for while touring the country was sure to go platinum.
+9,F,CP,PP,The only album for which the excited fans said that the rapper reportedly recorded the new tracks while touring the country was sure to go platinum.
+10,A,short,NP,The repairman was annoyed that the only camera which the photographer recently bought the faulty lens for after breaking the original had been recalled. 
+10,B,short,PP,The repairman was annoyed that the only camera for which the photographer recently bought the faulty lens after breaking the original had been recalled. 
+10,E,CP,NP,The only camera which the skilled repairman supposed that the photographer recently bought the faulty lens for after breaking the original had been recalled. 
+10,F,CP,PP,The only camera for which the skilled repairman supposed that the photographer recently bought the faulty lens after breaking the original had been recalled. 
+11,A,short,NP,The instructor was proud that the only software which the teenager masterfully programmed the complex code for while chatting online had broken records for efficiency. 
+11,B,short,PP,The instructor was proud that the only software for which the teenager masterfully programmed the complex code while chatting online had broken records for efficiency. 
+11,E,CP,NP,The only software which the proud instructor speculated that the teenager masterfully programmed the complex code for while chatting online had broken records for efficiency. 
+11,F,CP,PP,The only software for which the proud instructor speculated that the teenager masterfully programmed the complex code while chatting online had broken records for efficiency. 
+12,A,short,NP,The guest was surprised that the only broccoli which the lady slowly prepared the buttery sauce for before adding garlic tasted delicious.  
+12,B,short,PP,The guest was surprised that the only broccoli for which the lady slowly prepared the buttery sauce before adding garlic tasted delicious.  
+12,E,CP,NP,The only broccoli which the house guest thought that the lady slowly prepared the buttery sauce for before adding garlic tasted delicious.  
+12,F,CP,PP,The only broccoli for which the house guest thought that the lady slowly prepared the buttery sauce before adding garlic tasted delicious.  
+13,A,short,NP,The contractor was annoyed that the only shutters which the store widely advertised the special hardware for during the storm preparations quickly ran out of stock.
+13,B,short,PP,The contractor was annoyed that the only shutters for which the store widely advertised the special hardware during the storm preparations quickly ran out of stock.
+13,E,CP,NP,The only shutters which the local contractor complained that the store widely advertised the special hardware for during the storm preparations quickly ran out of stock.
+13,F,CP,PP,The only shutters for which local contractor complained that the store widely advertised the special hardware during the storm preparations quickly ran out of stock. 
+14,A,short,NP,The archaeologist was concerned that the only equipment which the assistant carefully tidied the excavation site for before starting the generator might malfunction in the heat.
+14,B,short,PP,The archaeologist was concerned that the only equipment for which the assistant carefully tidied the excavation site before starting the generator might malfunction in the heat.
+14,E,CP,NP,The only equipment which the distinguished archaeologist thought that the assistant carefully tidied the excavation site for before starting the generator sometimes malfunctioned in the heat.
+14,F,CP,PP,The only equipment for which the distinguished archaeologist thought that the assistant carefully tidied the excavation site before starting the generator sometimes malfunctioned in the heat.
+15,A,short,NP,The apprentice was inspired that the only toys which the carpenter secretly carved the wooden chests for in his spare time were distributed to the orphans.
+15,B,short,PP,The apprentice was inspired that the only toys for which the carpenter secretly carved the wooden chests in his spare time were distributed to the orphans.
+15,E,CP,NP,The only toys which the astonished apprentice concluded that the carpenter secretly carved the wooden chests for in his spare time were distributed to the orphans.
+15,F,CP,PP,The only toys for which the astonished apprentice concluded that the carpenter secretly carved the wooden chests in his spare time were distributed to the orphans.
+16,A,short,NP,The traveler was worried that the only expedition which the guide capably organized the orientation session for before collecting release forms crossed dangerous terrain. 
+16,B,short,PP,The traveler was worried that the only expedition for which the guide capably organized the orientation session before collecting release forms crossed dangerous terrain. 
+16,E,CP,NP,The only expedition which the adventurous traveler thought that the guide capably organized the orientation session for before collecting release forms crossed dangerous terrain. 
+16,F,CP,PP,The only expedition for which the adventurous traveler thought that the guide capably organized the orientation session before collecting release forms crossed dangerous terrain. 
+17,A,short,NP,The CEO was worried that the only website which the blogger recently designed the flashy graphics for after user demand grew would soon be obsolete. 
+17,B,short,PP,The CEO was worried that the only website for which the blogger recently designed the flashy graphics after user demand grew would soon be obsolete. 
+17,E,CP,NP,The only website which the company CEO said that the blogger recently designed the flashy graphics for after user demand grew would soon be obsolete. 
+17,F,CP,PP,The only website for which the company CEO said that the blogger recently designed the flashy graphics after user demand grew would soon be obsolete. 
+18,A,short,NP,The boy was excited that the only milkshake which the server generously blended the candy toppings for before drizzling the fudge was filled with M&Ms. 
+18,B,short,PP,The boy was excited that the only milkshake for which the server generously blended the candy toppings before drizzling the fudge was filled with M&Ms. 
+18,E,CP,NP,The only milkshake which the hungry boy figured that the server generously blended the candy toppings for before drizzling the fudge was filled with M&Ms. 
+18,F,CP,PP,The only milkshake for which the hungry boy figured that the server generously blended the candy toppings before drizzling the fudge was filled with M&Ms. 
+19,A,short,NP,The technician was relieved that the only computer which the student completely updated the configuration files for before reconnecting to the network finally loaded successfully. 
+19,B,short,PP,The technician was relieved that the only computer for which the student completely updated the configuration files before reconnecting to the network finally loaded successfully. 
+19,E,CP,NP,The only computer which the support technician speculated that the student completely updated the configuration files for before reconnecting to the network finally loaded successfully. 
+19,F,CP,PP,The only computer for which the support technician speculated that the student completely updated the configuration files before reconnecting to the network finally loaded successfully. 
+20,A,short,NP,The principal was pleased that the only classes which the teacher strongly recommended the honors students for at the faculty meeting would likely prove challenging. 
+20,B,short,PP,The principal was pleased that the only classes for which the teacher strongly recommended the honors students at the faculty meeting would likely prove challenging. 
+20,E,CP,NP,The only classes which the school principal said that the teacher strongly recommended the honors students for at the faculty meeting will likely prove challenging. 
+20,F,CP,PP,The only classes for which the school principal said that the teacher strongly recommended the honors students at the faculty meeting will likely prove challenging. 
+21,A,short,NP,The secretary was distressed that the only packages which the courier recently brought the shipping invoices for while completing his route required additional freight costs. 
+21,B,short,PP,The secretary was distressed that the only packages for which the courier recently brought the shipping invoices while completing his route required additional freight costs. 
+21,E,CP,NP,The only packages which the observant secretary thought that the courier recently brought the shipping invoices for while completing his route required additional freight costs. 
+21,F,CP,PP,The only packages for which the observant secretary thought that the courier recently brought the shipping invoices while completing his route required additional freight costs. 
+22,A,short,NP,The teacher was impressed that the only lunches which the volunteers happily assembled the tasty sandwiches for before the buses left were devoured by the hungry
+22,B,short,PP,The teacher was impressed that the only lunches for which the volunteers happily assembled the tasty sandwiches before the buses left were devoured by the hungry
+22,E,CP,NP,The only lunches which the kindergarten teacher said that the volunteers happily assembled the tasty sandwiches for before the buses left were devoured by the hungry
+22,F,CP,PP,The only lunches for which the kindergarten teacher said that the volunteers happily assembled the tasty sandwiches before the buses left were devoured by the hungry
+23,A,short,NP,The sergeant was satisfied that the only rifles which the cadet thoroughly cleaned the new barrels for during his free time were oiled and polished. 
+23,B,short,PP,The sergeant was satisfied that the only rifles for which the cadet thoroughly cleaned the new barrels during his free time were oiled and polished. 
+23,E,CP,NP,The only rifles which the strict sergeant determined that the cadet thoroughly cleaned the new barrels for during his free time were oiled and polished. 
+23,F,CP,PP,The only rifles for which the strict sergeant determined that the cadet thoroughly cleaned the new barrels during his free time were oiled and polished. 
+24,A,short,NP,The neighbor was upset that the only fountain which the millionaire hastily built the ugly pavilion for during the summer months violated the neighborhood council's rules.
+24,B,short,PP,The neighbor was upset that the only fountain for which the millionaire hastily built the ugly pavilion during the summer months violated the neighborhood council's rules.
+24,E,CP,NP,The only fountain which the uptight neighbor complained that the millionaire hastily built the ugly pavilion for during the summer months violated the neighborhood council's rules.
+24,F,CP,PP,The only fountain for which the uptight neighbor complained that the millionaire hastily built the ugly pavilion during the summer months violated the neighborhood council's rules.
