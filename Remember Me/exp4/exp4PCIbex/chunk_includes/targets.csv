@@ -1,0 +1,769 @@
+item,group,condition,dis,plaus,foc,sentence
+1,A,a,CP,plausible,focus,Yasmin noticed the handkerchief which the head waiter assumed the guest gently dabbed the bleeding minor cut with.
+1,B,b,CP,implausible,focus,Yasmin noticed the mansion which the head waiter assumed the guest gently dabbed the bleeding minor cut with.
+1,C,c,short,plausible,focus,Yasmin noticed the handkerchief which the guest gently dabbed the bleeding cut with.
+1,D,d,short,implausible,focus,Yasmin noticed the mansion which the guest gently dabbed the bleeding cut with.
+1,E,e,CP,plausible,unfocus,Yasmin noticed it was the handkerchief which the head waiter assumed the guest gently dabbed the bleeding minor cut with.
+1,F,f,CP,implausible,unfocus,Yasmin noticed it was the mansion which the head waiter assumed the guest gently dabbed the bleeding minor cut with.
+1,G,g,short,plausible,unfocus,Yasmin noticed it was the handkerchief which the guest gently dabbed the bleeding cut with.
+1,H,h,short,implausible,unfocus,Yasmin noticed it was the mansion which the guest gently dabbed the bleeding cut with.
+2,B,a,CP,plausible,focus,Joaquin mentioned the paintbrush which the art student described that the painter softly dabbed the large blank canvas with.
+2,C,b,CP,implausible,focus,Joaquin mentioned the office which the art student described that the painter softly dabbed the large blank canvas with.
+2,D,c,short,plausible,focus,Joaquin mentioned the paintbrush which the painter softly dabbed the large blank canvas with.
+2,E,d,short,implausible,focus,Joaquin mentioned the office which the painter softly dabbed the large blank canvas with.
+2,F,e,CP,plausible,unfocus,Joaquin mentioned it was the paintbrush which the art student described that the painter softly dabbed the large blank canvas with.
+2,G,f,CP,implausible,unfocus,Joaquin mentioned it was the office which the art student described that the painter softly dabbed the large blank canvas with.
+2,H,g,short,plausible,unfocus,Joaquin mentioned it was the paintbrush which the painter softly dabbed the large blank canvas with.
+2,A,h,short,implausible,unfocus,Joaquin mentioned it was the office which the painter softly dabbed the large blank canvas with.
+3,C,a,CP,plausible,focus,Gustavo recognized the bullets which the experienced commander said that the policeman swiftly loaded his powerful caliber handgun with.
+3,D,b,CP,implausible,focus,Gustavo recognized the spasms which the experienced commander said that the policeman swiftly loaded his powerful caliber handgun with.
+3,E,c,short,plausible,focus,Gustavo recognized the bullets which the policeman swiftly loaded his powerful caliber handgun with.
+3,F,d,short,implausible,focus,Gustavo recognized the spasms which the policeman swiftly loaded his powerful caliber handgun with.
+3,G,e,CP,plausible,unfocus,Gustavo recognized it was the bullets which the experienced commander said that the policeman swiftly loaded his powerful caliber handgun with.
+3,H,f,CP,implausible,unfocus,Gustavo recognized it was the spasms which the experienced commander said that the policeman swiftly loaded his powerful caliber handgun with.
+3,A,g,short,plausible,unfocus,Gustavo recognized it was the bullets which the policeman swiftly loaded his powerful caliber handgun with.
+3,B,h,short,implausible,unfocus,Gustavo recognized it was the spasms which the policeman swiftly loaded his powerful caliber handgun with.
+4,D,a,CP,plausible,focus,Roman noted the crates which the conscientious manager thought that the worker adeptly loaded the medium size truck with.
+4,E,b,CP,implausible,focus,Roman noted the snowstorms which the conscientious manager thought that the worker adeptly loaded the medium size truck with.
+4,F,c,short,plausible,focus,Roman noted the crates which the worker adeptly loaded the medium size truck with.
+4,G,d,short,implausible,focus,Roman noted the crates which the worker adeptly loaded the medium size truck with.
+4,H,e,CP,plausible,unfocus,Roman noted it was the crates which the conscientious manager thought that the worker adeptly loaded the medium size truck with.
+4,A,f,CP,implausible,unfocus,Roman noted it was the snowstorms which the conscientious manager thought that the worker adeptly loaded the medium size truck with.
+4,B,g,short,plausible,unfocus,Roman noted it was the crates which the worker adeptly loaded the medium size truck with.
+4,C,h,short,implausible,unfocus,Roman noted it was the crates which the worker adeptly loaded the medium size truck with.
+5,E,a,CP,plausible,focus,Pedro saw the mixture which the friendly hostess described that the builder skillfully plastered the cracked basement wall with.
+5,F,b,CP,implausible,focus,Pedro saw the stream which the friendly hostess described that the builder skillfully plastered the cracked basement wall with.
+5,G,c,short,plausible,focus,Pedro saw the mixture which the builder skillfully plastered the cracked basement wall with.
+5,H,d,short,implausible,focus,"Pedro saw the stream which the builder skillfully plastered the cracked basement wall with,"
+5,A,e,CP,plausible,unfocus,Pedro saw that it was the mixture which the friendly hostess described that the builder skillfully plastered the cracked basement wall with.
+5,B,f,CP,implausible,unfocus,Pedro saw that it was the stream which the friendly hostess described that the builder skillfully plastered the cracked basement wall with.
+5,C,g,short,plausible,unfocus,Pedro saw that it was the mixture which the builder skillfully plastered the cracked basement wall with.
+5,D,h,short,implausible,unfocus,"Pedro saw that it was the stream which the builder skillfully plastered the cracked basement wall with,"
+6,F,a,CP,plausible,focus,Maria noticed the posters which the energetic teenager said that the campaigner tirelessly plastered the big bulletin board with.
+6,G,b,CP,implausible,focus,Maria noticed the smiles which the energetic teenager said that the campaigner tirelessly plastered the big bulletin board with.
+6,H,c,short,plausible,focus,Maria noticed the posters which the campaigner tirelessly plastered the big bulletin board with.
+6,A,d,short,implausible,focus,Maria noticed the smiles which the campaigner tirelessly plastered the big bulletin board wit.
+6,B,e,CP,plausible,unfocus,Maria noticed it was the posters which the energetic teenager said that the campaigner tirelessly plastered the big bulletin board with.
+6,C,f,CP,implausible,unfocus,Maria noticed it was the smiles which the energetic teenager said that the campaigner tirelessly plastered the big bulletin board with.
+6,D,g,short,plausible,unfocus,Maria noticed it was the posters which the campaigner tirelessly plastered the big bulletin board with.
+6,E,h,short,implausible,unfocus,Maria noticed it was the smiles which the campaigner tirelessly plastered the big bulletin board wit.
+7,G,a,CP,plausible,focus,Kyleigh forgot the cosmetics which the strict boss assumed that the beautician slowly slathered the middle-aged woman's face with.
+7,H,b,CP,implausible,focus,Kyleigh forgot the air which the strict boss assumed that the beautician slowly slathered the middle-aged woman's face with.
+7,A,c,short,plausible,focus,Kyleigh forgot the cosmetics which the beautician slowly slathered the middle-aged woman's face with.
+7,B,d,short,implausible,focus,Kyleigh forgot the air which the beautician slowly slathered the middle-aged woman's face with.
+7,C,e,CP,plausible,unfocus,Kyleigh forgot it was the cosmetics which the strict boss assumed that the beautician slowly slathered the middle-aged woman's face with.
+7,D,f,CP,implausible,unfocus,Kyleigh forgot it was the air which the strict boss assumed that the beautician slowly slathered the middle-aged woman's face with.
+7,E,g,short,plausible,unfocus,Kyleigh forgot it was the cosmetics which the beautician slowly slathered the middle-aged woman's face with.
+7,F,h,short,implausible,unfocus,Kyleigh forgot it was the air which the beautician slowly slathered the middle-aged woman's face with.
+8,H,a,CP,plausible,focus,Fernanda mentioned the butter which the young waitress complained that the customer carelessly slathered the whole wheat bread with.
+8,A,b,CP,implausible,focus,Fernanda mentioned the fog which the young waitress complained that the customer carelessly slathered the whole wheat bread with.
+8,B,c,short,plausible,focus,Fernanda mentioned the butter which the customer carelessly slathered the whole wheat bread with.
+8,C,d,short,implausible,focus,Fernanda mentioned the fog which the customer carelessly slathered the whole wheat bread with.
+8,D,e,CP,plausible,unfocus,Fernanda mentioned it was the butter which the young waitress complained that the customer carelessly slathered the whole wheat bread with.
+8,E,f,CP,implausible,unfocus,Fernanda mentioned it was the fog which the young waitress complained that the customer carelessly slathered the whole wheat bread with.
+8,F,g,short,plausible,unfocus,Fernanda mentioned it was the butter which the customer carelessly slathered the whole wheat bread with.
+8,G,h,short,implausible,unfocus,Fernanda mentioned it was the fog which the customer carelessly slathered the whole wheat bread with.
+9,A,a,CP,plausible,focus,Connor recognized the trash which the young supervisor described that the laborer slowly heaped the waste collection vehicle with.
+9,B,b,CP,implausible,focus,Connor recognized the infirmary which the young supervisor described that the laborer slowly heaped the waste collection vehicle with.
+9,C,c,short,plausible,focus,Conner recognized the trash which the laborer slowly heaped the waste collection vehicle with.
+9,D,d,short,implausible,focus,Conner recognized the infirmary which the laborer slowly heaped the waste collection vehicle with.
+9,E,e,CP,plausible,unfocus,Connor recognized it was the trash which the young supervisor described that the laborer slowly heaped the waste collection vehicle with.
+9,F,f,CP,implausible,unfocus,Connor recognized it was the infirmary which the young supervisor described that the laborer slowly heaped the waste collection vehicle with.
+9,G,g,short,plausible,unfocus,Connor recognized it was the trash which the laborer slowly heaped the waste collection vehicle with.
+9,H,h,short,implausible,unfocus,Connor recognized it was the infirmary which the laborer slowly heaped the waste collection vehicle with.
+10,B,a,CP,plausible,focus,Marlene recalled the bacon which the hard-working governor said that the refugee gratefully heaped his paper dirty plate with.
+10,C,b,CP,implausible,focus,Marlene recalled the gym which the hard-working governor said that the refugee gratefully heaped his dirty paper plate with.
+10,D,c,short,plausible,focus,Marlene recalled the bacon which the refugee gratefully heaped his dirty paper plate with.
+10,E,d,short,implausible,focus,Marlene recalled the gym which the refugee gratefully heaped his dirty paper plate with.
+10,F,e,CP,plausible,unfocus,Marlene recalled it was the bacon which the hard-working governor said that the refugee gratefully heaped his paper dirty plate with.
+10,G,f,CP,implausible,unfocus,Marlene recalled it was the bacon the gym which the hard-working governor said that the refugee gratefully heaped his dirty paper plate with.
+10,H,g,short,plausible,unfocus,Marlene recalled it was the bacon which the refugee gratefully heaped his dirty paper plate with.
+10,A,h,short,implausible,unfocus,Marlene recalled it was the bacon the gym which the refugee gratefully heaped his dirty paper plate with.
+11,C,a,CP,plausible,focus,Demetrius remembered the sand which the overworked babysitter supposed that the boy playfully mounded the plastic sifting tray with.
+11,D,b,CP,implausible,focus,Demetrius remembered the sea which the overworked babysitter supposed that the boy playfully mounded the plastic sifting tray with.
+11,E,c,short,plausible,focus,Demetrius remembered the sand which the boy playfully mounded the plastic sifting tray with.
+11,F,d,short,implausible,focus,Demetrius remembered the sea which the boy playfully mounded the plastic sifting tray with.
+11,G,e,CP,plausible,unfocus,Demetrius remembered it was the sand which the overworked babysitter supposed that the boy playfully mounded the plastic sifting tray with.
+11,H,f,CP,implausible,unfocus,Demetrius remembered it was the sea which the overworked babysitter supposed that the boy playfully mounded the plastic sifting tray with.
+11,A,g,short,plausible,unfocus,Demetrius remembered it was the sand which the boy playfully mounded the plastic sifting tray with.
+11,B,h,short,implausible,unfocus,Demetrius remembered it was the sea which the boy playfully mounded the plastic sifting tray with.
+12,D,a,CP,plausible,focus,Lana saw the soil which the knowledgeable horticulturist said the laborer adeptly mounded the large vegetable patch with.
+12,E,b,CP,implausible,focus,Lana saw the church which the knowledgeable horticulturist said the laborer adeptly mounded the large vegetable patch with.
+12,F,c,short,plausible,focus,Lana saw the soil which the laborer adeptly mounded the large vegetable patch with.
+12,G,d,short,implausible,focus,Lana saw the church which the laborer adeptly mounded the large vegetable patch with.
+12,H,e,CP,plausible,unfocus,Lana saw it was the soil which the knowledgeable horticulturist said the laborer adeptly mounded the large vegetable patch with.
+12,A,f,CP,implausible,unfocus,Lana saw it was the church which the knowledgeable horticulturist said the laborer adeptly mounded the large vegetable patch with.
+12,B,g,short,plausible,unfocus,Lana saw it was the soil which the laborer adeptly mounded the large vegetable patch with.
+12,C,h,short,implausible,unfocus,Lana saw it was the church which the laborer adeptly mounded the large vegetable patch with.
+13,E,a,CP,plausible,focus,Jaquan noticed the socks which the middle-aged mother described that the teenager carelessly piled his plastic office chair with.
+13,F,b,CP,implausible,focus,Jaquan noticed the picnics which the middle-aged mother described that the teenager carelessly piled his plastic office chair with.
+13,G,c,short,plausible,focus,Jaquan noticed the socks which the teenager carelessly piled his plastic office chair with.
+13,H,d,short,implausible,focus,Jaquan noticed the picnics which the teenager carelessly piled his plastic office chair with.
+13,A,e,CP,plausible,unfocus,Jaquan noticed it was the socks which the middle-aged mother described that the teenager carelessly piled his plastic office chair with.
+13,B,f,CP,implausible,unfocus,Jaquan noticed it was the picnics which the middle-aged mother described that the teenager carelessly piled his plastic office chair with.
+13,C,g,short,plausible,unfocus,Jaquan noticed it was the socks which the teenager carelessly piled his plastic office chair with.
+13,D,h,short,implausible,unfocus,Jaquan noticed it was the picnics which the teenager carelessly piled his plastic office chair with.
+14,F,a,CP,plausible,focus,Marvin found the documents which the strict boss figured the secretary diligently piled her wood office desk with.
+14,G,b,CP,implausible,focus,Marvin found the libraries which the strict boss figured the secretary diligently piled her wood office desk with.
+14,H,c,short,plausible,focus,Marvin found the documents which the secretary diligently piled her wooden office desk with.
+14,A,d,short,implausible,focus,Marvin found the libraries which the secretary diligently piled her wooden office desk with.
+14,B,e,CP,plausible,unfocus,Marvin found it was the documents which the strict boss figured the secretary diligently piled her wood office desk with.
+14,C,f,CP,implausible,unfocus,Marvin found it was the libraries which the strict boss figured the secretary diligently piled her wood office desk with.
+14,D,g,short,plausible,unfocus,Marvin found it was the documents which the secretary diligently piled her wooden office desk with.
+14,E,h,short,implausible,unfocus,Marvin found it was the libraries which the secretary diligently piled her wooden office desk with.
+15,G,a,CP,plausible,focus,Tony knew the cards which the rich man supposed that the gambler neatly stacked the large velvet table with.
+15,H,b,CP,implausible,focus,Tony knew the museums which the rich man supposed that the gambler neatly stacked the large velvet table with.
+15,A,c,short,plausible,focus,Tony knew the cards which the gambler neatly stacked the large velvet table with.
+15,B,d,short,implausible,focus,Tony knew the museums which the gambler neatly stacked the large velvet table with.
+15,C,e,CP,plausible,unfocus,Tony knew it was the cards which the rich man supposed that the gambler neatly stacked the large velvet table with.
+15,D,f,CP,implausible,unfocus,Tony knew it was the museums which the rich man supposed that the gambler neatly stacked the large velvet table with.
+15,E,g,short,plausible,unfocus,Tony knew it was the cards which the gambler neatly stacked the large velvet table with.
+15,F,h,short,implausible,unfocus,Tony knew it was the museums which the gambler neatly stacked the large velvet table with.
+16,H,a,CP,plausible,focus,Charlotte saw the timber which the stern supervisor said that the lumberjack diligently stacked the hard wooden pallet with.
+16,A,b,CP,implausible,focus,Charlotte saw the ocean which the stern supervisor said that the lumberjack diligently stacked the hard wooden pallet with.
+16,B,c,short,plausible,focus,Charlotte saw the timber which the lumberjack diligently stacked the hard wooden pallet with.
+16,C,d,short,implausible,focus,Charlotte saw the ocean which the lumberjack diligently stacked the hard wooden pallet with.
+16,D,e,CP,plausible,unfocus,Charlotte saw it was the timber which the stern supervisor said that the lumberjack diligently stacked the hard wooden pallet with.
+16,E,f,CP,implausible,unfocus,Charlotte saw it was the ocean which the stern supervisor said that the lumberjack diligently stacked the hard wooden pallet with.
+16,F,g,short,plausible,unfocus,Charlotte saw it was the timber which the lumberjack diligently stacked the hard wooden pallet with.
+16,G,h,short,implausible,unfocus,Charlotte saw it was the ocean which the lumberjack diligently stacked the hard wooden pallet with.
+17,A,a,CP,plausible,focus,Leo saw the food which the responsible president assumed that the governor carefully stocked the underground bomb shelter with.
+17,B,b,CP,implausible,focus,Leo saw the cloud which the responsible president assumed that the governor carefully stocked the underground bomb shelter with.
+17,C,c,short,plausible,focus,Leo saw the food which the governor carefully stocked the underground bomb shelter with.
+17,D,d,short,implausible,focus,Leo saw the cloud which the governor carefully stocked the underground bomb shelter with.
+17,E,e,CP,plausible,unfocus,Leo saw it was the food which the responsible president assumed that the governor carefully stocked the underground bomb shelter with.
+17,F,f,CP,implausible,unfocus,Leo saw it was the cloud which the responsible president assumed that the governor carefully stocked the underground bomb shelter with.
+17,G,g,short,plausible,unfocus,Leo saw it was the food which the governor carefully stocked the underground bomb shelter with.
+17,H,h,short,implausible,unfocus,Leo saw it was the cloud which the governor carefully stocked the underground bomb shelter with.
+18,B,a,CP,plausible,focus,Paulina found the goods which the young manager described that the shopkeeper lethargically stocked the new warehouse shelves with.
+18,C,b,CP,implausible,focus,Paulina found the flood which the young manager described that the shopkeeper lethargically stocked the new warehouse shelves with.
+18,D,c,short,plausible,focus,Paulina found the goods which the shopkeeper lethargically stocked the new warehouse shelves with.
+18,E,d,short,implausible,focus,Paulina found the flood which the shopkeeper lethargically stocked the new warehouse shelves with.
+18,F,e,CP,plausible,unfocus,Paulina found it was the goods which the young manager described that the shopkeeper lethargically stocked the new warehouse shelves with.
+18,G,f,CP,implausible,unfocus,Paulina found it was the flood which the young manager described that the shopkeeper lethargically stocked the new warehouse shelves with.
+18,H,g,short,plausible,unfocus,Paulina found it was the goods which the shopkeeper lethargically stocked the new warehouse shelves with.
+18,A,h,short,implausible,unfocus,Paulina found it was the flood which the shopkeeper lethargically stocked the new warehouse shelves with.
+19,C,a,CP,plausible,focus,Ezra mentioned the clothes which the friendly flatmate described that the girl frantically jammed her 4-wheel black suitcase with.
+19,D,b,CP,implausible,focus,Ezra mentioned the lengths which the friendly flatmate described that the girl frantically jammed her 4-wheel black suitcase with.
+19,E,c,short,plausible,focus,Ezra mentioned the clothes which the girl frantically jammed her 4-wheel black suitcase with.
+19,F,d,short,implausible,focus,Ezra mentioned the lengths which the girl frantically jammed her 4-wheel black suitcase with.
+19,G,e,CP,plausible,unfocus,Ezra mentioned it was the clothes which the friendly flatmate described that the girl frantically jammed her 4-wheel black suitcase with.
+19,H,f,CP,implausible,unfocus,Ezra mentioned it was the lengths which the friendly flatmate described that the girl frantically jammed her 4-wheel black suitcase with.
+19,A,g,short,plausible,unfocus,Ezra mentioned it was the clothes which the girl frantically jammed her 4-wheel black suitcase with.
+19,B,h,short,implausible,unfocus,Ezra mentioned it was the lengths which the girl frantically jammed her 4-wheel black suitcase with.
+20,D,a,CP,plausible,focus,Nina recalled the wedge which the girl speculated that the boy cleverely jammed the wooden front door with.
+20,E,b,CP,implausible,focus,Nina recalled the lightning which the girl speculated that the boy cleverely jammed the wooden front door with.
+20,F,c,short,plausible,focus,Nina recalled the wedge which the boy cleverely jammed the wooden front door with.
+20,G,d,short,implausible,focus,Nina recalled the lightning the finger which the boy cleverely jammed the wooden front door with.
+20,H,e,CP,plausible,unfocus,Nina recalled it was the wedge which the girl speculated that the boy cleverely jammed the wooden front door with.
+20,A,f,CP,implausible,unfocus,Nina recalled it was the lightning which the girl speculated that the boy cleverely jammed the wooden front door with.
+20,B,g,short,plausible,unfocus,Nina recalled it was the wedge which the boy cleverely jammed the wooden front door with.
+20,C,h,short,implausible,unfocus,Nina recalled it was the finger which the boy cleverely jammed the wooden front door with.
+21,E,a,CP,plausible,focus,Arthur saw the litter which the young librarian assumed that the student unconcernedly strewed the polished concrete floors with.
+21,F,b,CP,implausible,focus,Arthur saw the wardrobe which the young librarian assumed that the student unconcernedly strewed the polished concrete floors with.
+21,G,c,short,plausible,focus,Arthur saw the litter which the student unconcernedly strewed the polished floors with.
+21,H,d,short,implausible,focus,Arthur saw the wardrobe which the student unconcernedly strewed the polished floors with.
+21,A,e,CP,plausible,unfocus,Arthur saw it was the litter which the young librarian assumed that the student unconcernedly strewed the polished concrete floors with.
+21,B,f,CP,implausible,unfocus,Arthur saw it was the wardrobe which the young librarian assumed that the student unconcernedly strewed the polished concrete floors with.
+21,C,g,short,plausible,unfocus,Arthur saw it was the litter which the student unconcernedly strewed the polished floors with.
+21,D,h,short,implausible,unfocus,Arthur saw it was the wardrobe which the student unconcernedly strewed the polished floors with.
+22,F,a,CP,plausible,focus,Hector noticed the articles which the hardworking classmate described that the student randomly strewed the large wooden table with.
+22,G,b,CP,implausible,focus,Hector noticed the wall which the hardworking classmate described that the student randomly strewed the large wooden table with.
+22,H,c,short,plausible,focus,Hector noticed the articles which the student randomly strewed the large wooden table with.
+22,A,d,short,implausible,focus,Hector noticed the wall which the student randomly strewed the large wooden table with.
+22,B,e,CP,plausible,unfocus,Hector noticed it was the articles which the hardworking classmate described that the student randomly strewed the large wooden table with.
+22,C,f,CP,implausible,unfocus,Hector noticed it was the wall which the hardworking classmate described that the student randomly strewed the large wooden table with.
+22,D,g,short,plausible,unfocus,Hector noticed it was the articles which the student randomly strewed the large wooden table with.
+22,E,h,short,implausible,unfocus,Hector noticed it was the wall which the student randomly strewed the large wooden table with.
+23,G,a,CP,plausible,focus,Kathleen mentioned the sauce which the tall friend speculated that the party-goer hastily squirted the double cheeseburger with.
+23,H,b,CP,implausible,focus,Kathleen mentioned the thunder which the tall friend speculated that the party-goer hastily squirted the double cheeseburger with.
+23,A,c,short,plausible,focus,Kathleen mentioned the sauce which the party-goer hastily squirted the double cheeseburger with.
+23,B,d,short,implausible,focus,Kathleen mentioned the thunder which the party-goer hastily squirted the double cheeseburger with.
+23,C,e,CP,plausible,unfocus,Kathleen mentioned it was the sauce which the tall friend speculated that the party-goer hastily squirted the double cheeseburger with.
+23,D,f,CP,implausible,unfocus,Kathleen mentioned it was the thunder which the tall friend speculated that the party-goer hastily squirted the double cheeseburger with.
+23,E,g,short,plausible,unfocus,Kathleen mentioned it was the sauce which the party-goer hastily squirted the double cheeseburger with.
+23,F,h,short,implausible,unfocus,Kathleen mentioned it was the thunder which the party-goer hastily squirted the double cheeseburger with.
+24,H,a,CP,plausible,focus,Bennet recalled the soda which the kindergarten teacher said that the kid deliberately squired the sliding sash window with.
+24,A,b,CP,implausible,focus,Bennet recalled the sunshine which the kindergarten teacher said that the kid deliberately squired the sliding sash window with.
+24,B,c,short,plausible,focus,Bennet recalled the soda which the kid deliberately squirted the sliding sash window with.
+24,C,d,short,implausible,focus,Bennet recalled the sunshine which the kid deliberately squirted the sliding sash window with.
+24,D,e,CP,plausible,unfocus,Bennet recalled it was the soda which the kindergarten teacher said that the kid deliberately squired the sliding sash window with.
+24,E,f,CP,implausible,unfocus,Bennet recalled it was the sunshine which the kindergarten teacher said that the kid deliberately squired the sliding sash window with.
+24,F,g,short,plausible,unfocus,Bennet recalled it was the soda which the kid deliberately squirted the sliding sash window with.
+24,G,h,short,implausible,unfocus,Bennet recalled it was the sunshine which the kid deliberately squirted the sliding sash window with.
+25,A,a,CP,plausible,focus,Macie remembered the acorns which the experienced naturalist concluded that the squirrels quickly crammed their small puffy cheeks with.
+25,B,b,CP,implausible,focus,Macie remembered the cats which the experienced naturalist concluded that the squirrels quickly crammed their small puffy cheeks with.
+25,C,c,short,plausible,focus,Macie remembered the acorns which the squirrels quickly crammed their small puffy cheeks with.
+25,D,d,short,implausible,focus,Macie remembered the cats which the squirrels quickly crammed their small puffy cheeks with.
+25,E,e,CP,plausible,unfocus,Macie remembered it was the acorns which the experienced naturalist concluded that the squirrels quickly crammed their small puffy cheeks with.
+25,F,f,CP,implausible,unfocus,Macie remembered it was the cats which the experienced naturalist concluded that the squirrels quickly crammed their small puffy cheeks with.
+25,G,g,short,plausible,unfocus,Macie remembered it was the acorns which the squirrels quickly crammed their small puffy cheeks with.
+25,H,h,short,implausible,unfocus,Macie remembered it was the cats which the squirrels quickly crammed their small puffy cheeks with.
+26,B,a,CP,plausible,focus,Jared mentioned the vaccine which the government inspector determined that the scientist carefully injected the white lab rat with.
+26,C,b,CP,implausible,focus,Jared mentioned the notebook which the government inspector determined that the scientist carefully injected the white lab rat with.
+26,D,c,short,plausible,focus,Jared mentioned the vaccine which the scientist carefully injected the white lab rat with.
+26,E,d,short,implausible,focus,Jared mentioned the notebook which the scientist carefully injected the white lab rat with.
+26,F,e,CP,plausible,unfocus,Jared mentioned it was the vaccine which the government inspector determined that the scientist carefully injected the white lab rat with.
+26,G,f,CP,implausible,unfocus,Jared mentioned it was the notebook which the government inspector determined that the scientist carefully injected the white lab rat with.
+26,H,g,short,plausible,unfocus,Jared mentioned it was the vaccine which the scientist carefully injected the white lab rat with.
+26,A,h,short,implausible,unfocus,Jared mentioned it was the notebook which the scientist carefully injected the white lab rat with.
+27,C,a,CP,plausible,focus,Tatiana recognized the weedkiller which the maintenance supervisor realized that the gardener cautiously sprayed the heavily overgrown crabgrass with.
+27,D,b,CP,implausible,focus,Tatiana recognized the instructions which the maintenance supervisor realized that the gardener cautiously sprayed the heavily overgrown crabgrass with.
+27,E,c,short,plausible,focus,Tatiana recognized the weedkiller which the gardener cautiously sprayed the heavily overgrown crabgrass with.
+27,F,d,short,implausible,focus,Tatiana recognized the instructions which the gardener cautiously sprayed the heavily overgrown crabgrass with.
+27,G,e,CP,plausible,unfocus,Tatiana recognized it was the weedkiller which the maintenance supervisor realized that the gardener cautiously sprayed the heavily overgrown crabgrass with.
+27,H,f,CP,implausible,unfocus,Tatiana recognized it was the instructions which the maintenance supervisor realized that the gardener cautiously sprayed the heavily overgrown crabgrass with.
+27,A,g,short,plausible,unfocus,Tatiana recognized it was the weedkiller which the gardener cautiously sprayed the heavily overgrown crabgrass with.
+27,B,h,short,implausible,unfocus,Tatiana recognized it was the instructions which the gardener cautiously sprayed the heavily overgrown crabgrass with.
+28,D,a,CP,plausible,focus,Raymond recognized the sugar which the head chef supposed that the baker lightly sprinkled the freshly baked cake with.
+28,E,b,CP,implausible,focus,Raymond recognized cookbook the sugar which the head chef supposed that the baker lightly sprinkled the freshly baked cake with.
+28,F,c,short,plausible,focus,Raymond recognized the sugar which the baker lightly sprinkled the freshly baked cake with.
+28,G,d,short,implausible,focus,Raymond recognized the cookbook which the baker lightly sprinkled the freshly baked cake with.
+28,H,e,CP,plausible,unfocus,Raymond recognized it was the sugar which the head chef supposed that the baker lightly sprinkled the freshly baked cake with.
+28,A,f,CP,implausible,unfocus,Raymond recognized it was cookbook the sugar which the head chef supposed that the baker lightly sprinkled the freshly baked cake with.
+28,B,g,short,plausible,unfocus,Raymond recognized it was the sugar which the baker lightly sprinkled the freshly baked cake with.
+28,C,h,short,implausible,unfocus,Raymond recognized it was the cookbook which the baker lightly sprinkled the freshly baked cake with.
+29,E,a,CP,plausible,focus,Nia mentioned the ointment which the helpful nurse said that the doctor gently brushed the little girl's wound with.
+29,F,b,CP,implausible,focus,Nia mentioned the cookbook which the helpful nurse said that the doctor gently brushed the little girl's wound with.
+29,G,c,short,plausible,focus,Nia mentioned the ointment which the doctor gently brushed the little girl's wound with.
+29,H,d,short,implausible,focus,Nia mentioned the cookbook which the doctor gently brushed the little girl's wound with.
+29,A,e,CP,plausible,unfocus,Nia mentioned it was the ointment which the helpful nurse said that the doctor gently brushed the little girl's wound with.
+29,B,f,CP,implausible,unfocus,Nia mentioned it was the cookbook which the helpful nurse said that the doctor gently brushed the little girl's wound with.
+29,C,g,short,plausible,unfocus,Nia mentioned the ointment which the doctor gently brushed the little girl's wound with.
+29,D,h,short,implausible,unfocus,Nia mentioned it was the cookbook which the doctor gently brushed the little girl's wound with.
+30,F,a,CP,plausible,focus,Alfredo noticed the silverware which the restaurant manager assumed that the chef loosely packed a special padded drawer with.
+30,G,b,CP,implausible,focus,Alfredo noticed the waiters which the restaurant manager assumed that the chef loosely packed a special padded drawer with.
+30,H,c,short,plausible,focus,Alfredo noticed the silverware which the chef loosely packed a special padded drawer with.
+30,A,d,short,implausible,focus,Alfredo noticed the waiters which the chef loosely packed a special padded drawer with.
+30,B,e,CP,plausible,unfocus,Alfredo noticed it was the silverware which the restaurant manager assumed that the chef loosely packed a special padded drawer with.
+30,C,f,CP,implausible,unfocus,Alfredo noticed it was the waiters which the restaurant manager assumed that the chef loosely packed a special padded drawer with.
+30,D,g,short,plausible,unfocus,Alfredo noticed it was the silverware which the chef loosely packed a special padded drawer with.
+30,E,h,short,implausible,unfocus,Alfredo noticed it was the waiters which the chef loosely packed a special padded drawer with.
+31,G,a,CP,plausible,focus,Tania recognized the blankets which the hospital administrator remarked that the nurses delicately wrapped the vulnerable sick patients with.
+31,H,b,CP,implausible,focus,Tania recognized the jokes which the hospital administrator remarked that the nurses delicately wrapped the vulnerable sick patients with.
+31,A,c,short,plausible,focus,Tania recognized the blankets which the nurses delicately wrapped the vulnerable sick patients with.
+31,B,d,short,implausible,focus,Tania recognized the jokes which the nurses delicately wrapped the vulnerable sick patients with.
+31,C,e,CP,plausible,unfocus,Tania recognized it was the blankets which the hospital administrator remarked that the nurses delicately wrapped the vulnerable sick patients with.
+31,D,f,CP,implausible,unfocus,Tania recognized it was the jokes which the hospital administrator remarked that the nurses delicately wrapped the vulnerable sick patients with.
+31,E,g,short,plausible,unfocus,Tania recognized it was the blankets which the nurses delicately wrapped the vulnerable sick patients with.
+31,F,h,short,implausible,unfocus,Tania recognized it was the jokes which the nurses delicately wrapped the vulnerable sick patients with.
+32,H,a,CP,plausible,focus,Dean saw the syrup which the overworked babysitter figured that the toddler angrily smeared the recently painted wall with.
+32,A,b,CP,implausible,focus,Dean saw the scolding which the overworked babysitter figured that the toddler angrily smeared the recently painted wall with.
+32,B,c,short,plausible,focus,Dean saw the syrup which the toddler angrily smeared the recently painted wall with.
+32,C,d,short,implausible,focus,Dean saw the scolding which the toddler angrily smeared the recently painted wall with.
+32,D,e,CP,plausible,unfocus,Dean saw it was the syrup which the overworked babysitter figured that the toddler angrily smeared the recently painted wall with.
+32,E,f,CP,implausible,unfocus,Dean saw it was the scolding which the overworked babysitter figured that the toddler angrily smeared the recently painted wall with.
+32,F,g,short,plausible,unfocus,Dean saw it was the syrup which the toddler angrily smeared the recently painted wall with.
+32,G,h,short,implausible,unfocus,Dean saw it was the scolding which the toddler angrily smeared the recently painted wall with.
+33,A,a,CP,plausible,focus,Holly recalled the lotion which the personal trainer thought that the gymnast gingerly rubbed her throbbing injured shoulder with.
+33,B,b,CP,implausible,focus,Holly recalled the pills which the personal trainer thought that the gymnast gingerly rubbed her throbbing injured shoulder with.
+33,C,c,short,plausible,focus,Holly recalled the lotion which the gymnast gingerly rubbed her throbbing injured shoulder with.
+33,D,d,short,implausible,focus,Holly recalled the pills which the gymnast gingerly rubbed her throbbing injured shoulder with.
+33,E,e,CP,plausible,unfocus,Holly recalled it was the lotion which the personal trainer thought that the gymnast gingerly rubbed her throbbing injured shoulder with.
+33,F,f,CP,implausible,unfocus,Holly recalled it was the pills which the personal trainer thought that the gymnast gingerly rubbed her throbbing injured shoulder with.
+33,G,g,short,plausible,unfocus,Holly recalled it was the lotion which the gymnast gingerly rubbed her throbbing injured shoulder with.
+33,H,h,short,implausible,unfocus,Holly recalled it was the pills which the gymnast gingerly rubbed her throbbing injured shoulder with.
+34,B,a,CP,plausible,focus,Jaydon remembered the juice which the shy kindergartner confessed that his mother accidentally splashed the unfortunate young boy with.
+34,C,b,CP,implausible,focus,Jaydon remembered the lecture which the shy kindergartner confessed that his mother accidentally splashed the unfortunate young boy with.
+34,D,c,short,plausible,focus,Jaydon remembered the juice which the young mother accidentally splashed the unfortunate young boy with.
+34,E,d,short,implausible,focus,Jaydon remembered the lecture which the young mother accidentally splashed the unfortunate young boy with.
+34,F,e,CP,plausible,unfocus,Jaydon remembered it was the juice which the shy kindergartner confessed that his mother accidentally splashed the unfortunate young boy with.
+34,G,f,CP,implausible,unfocus,Jaydon remembered it was the lecture which the shy kindergartner confessed that his mother accidentally splashed the unfortunate young boy with.
+34,H,g,short,plausible,unfocus,Jaydon remembered it was the juice which the young mother accidentally splashed the unfortunate young boy with.
+34,A,h,short,implausible,unfocus,Jaydon remembered it was the lecture which the young mother accidentally splashed the unfortunate young boy with.
+35,C,a,CP,plausible,focus,Valentina mentioned the paints which the respected critic speculated the artist violently smeared the large white canvas with.
+35,D,b,CP,implausible,focus,Valentina mentioned the concepts which the respected critic speculated the artist violently smeared the large white canvas with.
+35,E,c,short,plausible,focus,Valentina mentioned the paints which the artists violently smeared the large white canvas with.
+35,F,d,short,implausible,focus,Valentina mentioned the concepts which the artists violently smeared the large white canvas with.
+35,G,e,CP,plausible,unfocus,Valentina mentioned it was the paints which the respected critic speculated the artist violently smeared the large white canvas with.
+35,H,f,CP,implausible,unfocus,Valentina mentioned it was the concepts which the respected critic speculated the artist violently smeared the large white canvas with.
+35,A,g,short,plausible,unfocus,Valentina mentioned it was the paints which the artists violently smeared the large white canvas with.
+35,B,h,short,implausible,unfocus,Valentina mentioned it was the concepts which the artists violently smeared the large white canvas with.
+36,D,a,CP,plausible,focus,Felipe noticed the foil which the uptight roommate complained that the freshman partially wrapped the broken TV antenna with.
+36,E,b,CP,implausible,focus,Felipe noticed the incident which the uptight roommate complained that the freshman partially wrapped the broken TV antenna with.
+36,F,c,short,plausible,focus,Felipe noticed the foil which the freshman partially wrapped the broken TV antenna with.
+36,G,d,short,implausible,focus,Felipe noticed the incident which the freshman partially wrapped the broken TV antenna with.
+36,H,e,CP,plausible,unfocus,Felipe noticed it was the foil which the uptight roommate complained that the freshman partially wrapped the broken TV antenna with.
+36,A,f,CP,implausible,unfocus,Felipe noticed it was the incident which the uptight roommate complained that the freshman partially wrapped the broken TV antenna with.
+36,B,g,short,plausible,unfocus,Felipe noticed it was the foil which the freshman partially wrapped the broken TV antenna with.
+36,C,h,short,implausible,unfocus,Felipe noticed it was the incident which the freshman partially wrapped the broken TV antenna with.
+37,E,a,CP,plausible,focus,Raquel remembered the cinnamon which the surprised coroner speculated that the man unwittingly sprinkled the freshly made coffee with.
+37,F,b,CP,implausible,focus,Raquel remembered the plug which the surprised coroner speculated that the man unwittingly sprinkled the freshly made coffee with.
+37,G,c,short,plausible,focus,Raquel remembered the cinnamon that the man unwittingly sprinkled the freshly made coffee with.
+37,H,d,short,implausible,focus,Raquel remembered the plug that the man unwittingly sprinkled the freshly made coffee with.
+37,A,e,CP,plausible,unfocus,Raquel remembered it was the cinnamon which the surprised coroner speculated that the man unwittingly sprinkled the freshly made coffee with.
+37,B,f,CP,implausible,unfocus,Raquel remembered it was the plug which the surprised coroner speculated that the man unwittingly sprinkled the freshly made coffee with.
+37,C,g,short,plausible,unfocus,Raquel remembered it was the cinnamon that the man unwittingly sprinkled the freshly made coffee with.
+37,D,h,short,implausible,unfocus,Raquel remembered it was the plug that the man unwittingly sprinkled the freshly made coffee with.
+38,F,a,CP,plausible,focus,Max noted the glue which the art teacher realized the preschooler unevenly brushed the colorful paper shapes with.
+38,G,b,CP,implausible,focus,Max noted the warning which the art teacher realized the preschooler unevenly brushed the colorful paper shapes with.
+38,H,c,short,plausible,focus,Max noted the glue which the preschooler unevenly brushed the colorful paper shapes with.
+38,A,d,short,implausible,focus,Max noted the warning which the preschooler unevenly brushed the colorful paper shapes with.
+38,B,e,CP,plausible,unfocus,Max noted it was the glue which the art teacher realized the preschooler unevenly brushed the colorful paper shapes with.
+38,C,f,CP,implausible,unfocus,Max noted it was the warning which the art teacher realized the preschooler unevenly brushed the colorful paper shapes with.
+38,D,g,short,plausible,unfocus,Max noted it was the glue which the preschooler unevenly brushed the colorful paper shapes with.
+38,E,h,short,implausible,unfocus,Max noted it was the warning which the preschooler unevenly brushed the colorful paper shapes with.
+39,G,a,CP,plausible,focus,Kira saw the antibiotics which the senior senator assumed that the inspector cautiously injected the brave clinical volunteer with.
+39,H,b,CP,implausible,focus,Kira saw the spreadsheets which the senior senator assumed that the inspector cautiously injected the brave clinical volunteer with.
+39,A,c,short,plausible,focus,Kira saw the antibiotics which the inspector cautiously injected the brave clinical volunteers with.
+39,B,d,short,implausible,focus,Kira saw the spreadsheets which the inspector cautiously injected the brave clinical volunteers with.
+39,C,e,CP,plausible,unfocus,Kira saw it was the antibiotics which the senior senator assumed that the inspector cautiously injected the brave clinical volunteer with.
+39,D,f,CP,implausible,unfocus,Kira saw it was the spreadsheets which the senior senator assumed that the inspector cautiously injected the brave clinical volunteer with.
+39,E,g,short,plausible,unfocus,Kira saw it was the antibiotics which the inspector cautiously injected the brave clinical volunteers with.
+39,F,h,short,implausible,unfocus,Kira saw it was the spreadsheets which the inspector cautiously injected the brave clinical volunteers with.
+40,H,a,CP,plausible,focus,Kiara recalled the valuables which the clever detective figured that the burglar hurriedly crammed his bulging coat pockets with. 
+40,A,b,CP,implausible,focus,Kiara recalled the children which the clever detective figured that the burglar hurriedly crammed his bulging coat pockets with. 
+40,B,c,short,plausible,focus,Kiara recalled the valuables which the burglar hurriedly crammed his bulging coat pockets with.
+40,C,d,short,implausible,focus,Kiara recalled the children which the burglar hurriedly crammed his bulging coat pockets with.
+40,D,e,CP,plausible,unfocus,Kiara recalled it was the valuables which the clever detective figured that the burglar hurriedly crammed his bulging coat pockets with. 
+40,E,f,CP,implausible,unfocus,Kiara recalled it was the children which the clever detective figured that the burglar hurriedly crammed his bulging coat pockets with. 
+40,F,g,short,plausible,unfocus,Kiara recalled it was the valuables which the burglar hurriedly crammed his bulging coat pockets with.
+40,G,h,short,implausible,unfocus,Kiara recalled it was the children which the burglar hurriedly crammed his bulging coat pockets with.
+41,A,a,CP,plausible,focus,Roger remembered the coating which the impressed analyst said the engineer methodically sprayed the special test surfaces with.
+41,B,b,CP,implausible,focus,Roger remembered the program which the impressed analyst said the engineer methodically sprayed the special test surfaces with.
+41,C,c,short,plausible,focus,Roger remembered the coating which the engineer methodically sprayed the special test surfaces with.
+41,D,d,short,implausible,focus,Roger remembered the program which the engineer methodically sprayed the special test surfaces with.
+41,E,e,CP,plausible,unfocus,Roger remembered it was the coating which the impressed analyst said the engineer methodically sprayed the special test surfaces with.
+41,F,f,CP,implausible,unfocus,Roger remembered it was the program which the impressed analyst said the engineer methodically sprayed the special test surfaces with.
+41,G,g,short,plausible,unfocus,Roger remembered it was the coating which the engineer methodically sprayed the special test surfaces with.
+41,H,h,short,implausible,unfocus,Roger remembered it was the program which the engineer methodically sprayed the special test surfaces with.
+42,B,a,CP,plausible,focus,Jon mentioned the plaster which the hard-working contractor thought that the handyman skillfully rubbed the crumbing old ceiling with.
+42,C,b,CP,implausible,focus,Jon mentioned the calculations which the hard-working contractor thought that the handyman skillfully rubbed the crumbling old ceiling with.
+42,D,c,short,plausible,focus,Jon mentioned the plaster which the handyman skillfully rubbed the crumbling old ceiling with.
+42,E,d,short,implausible,focus,Jon mentioned the calculations which the handyman skillfully rubbed the crumbling old ceiling with.
+42,F,e,CP,plausible,unfocus,Jon mentioned it was the plaster which the hard-working contractor thought that the handyman skillfully rubbed the crumbling old ceiling with.
+42,G,f,CP,implausible,unfocus,Jon mentioned it was the calculations which the hard-working contractor thought that the handyman skillfully rubbed the crumbling old ceiling with.
+42,H,g,short,plausible,unfocus,Jon mentioned it was the plaster which the handyman skillfully rubbed the crumbling old ceiling with.
+42,A,h,short,implausible,unfocus,Jon mentioned it was the calculations which the handyman skillfully rubbed the crumbling old ceiling with.
+43,C,a,CP,plausible,focus,Christina noticed the coffee which the graduate student remarked that the professor accidentally splashed an unfortunate old man with.
+43,D,b,CP,implausible,focus,Christina noticed the seminar which the graduate student remarked that the professor accidentally splashed an unfortunate old man with.
+43,E,c,short,plausible,focus,Christina noticed the coffee which the professor accidentally splashed an unfortunate old man with.
+43,F,d,short,implausible,focus,Christina noticed the seminar which the professor accidentally splashed an unfortunate old man with.
+43,G,e,CP,plausible,unfocus,Christina noticed it was the coffee which the graduate student remarked that the professor accidentally splashed an unfortunate old man with.
+43,H,f,CP,implausible,unfocus,Christina noticed it was the seminar which the graduate student remarked that the professor accidentally splashed an unfortunate old man with.
+43,A,g,short,plausible,unfocus,Christina noticed it was the coffee which the professor accidentally splashed an unfortunate old man with.
+43,B,h,short,implausible,unfocus,Christina noticed it was the seminar which the professor accidentally splashed an unfortunate old man with.
+44,D,a,CP,plausible,focus,Kaden noted the fabric which the frustrated homeowners complained that the decorator unnecessarily draped the dining room table with.
+44,E,b,CP,implausible,focus,Kaden noted the painters which the frustrated homeowners complained that the decorator unnecessarily draped the dining room table with.
+44,F,c,short,plausible,focus,Kaden noted the fabric which the decorator unnecessarily draped the dining room table with.
+44,G,d,short,implausible,focus,Kaden noted the painters which the decorator unnecessarily draped the dining room table with.
+44,H,e,CP,plausible,unfocus,Kaden noted it was the fabric which the frustrated homeowners complained that the decorator unnecessarily draped the dining room table with.
+44,A,f,CP,implausible,unfocus,Kaden noted it was the painters which the frustrated homeowners complained that the decorator unnecessarily draped the dining room table with.
+44,B,g,short,plausible,unfocus,Kaden noted it was the fabric which the decorator unnecessarily draped the dining room table with.
+44,C,h,short,implausible,unfocus,Kaden noted it was the painters which the decorator unnecessarily draped the dining room table with.
+45,E,a,CP,plausible,focus,Ryder saw the quilt which the observant butler supposed that the housekeeper thoughtfully draped the soundly napping girl with.
+45,F,b,CP,implausible,focus,Ryder saw the encounter which the observant butler supposed that the housekeeper thoughtfully draped the soundly napping girl with.
+45,G,c,short,plausible,focus,Ryder saw the quilt which the housekeeper thoughtfully draped the soundly napping girl with.
+45,H,d,short,implausible,focus,Ryder saw the encounter which the housekeeper thoughtfully draped the soundly napping girl with.
+45,A,e,CP,plausible,unfocus,Ryder saw it was the quilt which the observant butler supposed that the housekeeper thoughtfully draped the soundly napping girl with.
+45,B,f,CP,implausible,unfocus,Ryder saw it was the encounter which the observant butler supposed that the housekeeper thoughtfully draped the soundly napping girl with.
+45,C,g,short,plausible,unfocus,Ryder saw it was the quilt which the housekeeper thoughtfully draped the soundly napping girl with.
+45,D,h,short,implausible,unfocus,Ryder saw it was the encounter which the housekeeper thoughtfully draped the soundly napping girl with.
+46,F,a,CP,plausible,focus,Lexi recognized the supplies which the local guide determined that the climber carefully packed the durable rucksack with.
+46,G,b,CP,implausible,focus,Lexi recognized the mountains which the local guide determined that the climber carefully packed the durable rucksack with.
+46,H,c,short,plausible,focus,Lexi recognized the supplies which the climber carefully packed the durable rucksack with.
+46,A,d,short,implausible,focus,Lexi recognized the mountains which the climber carefully packed the durable rucksack with.
+46,B,e,CP,plausible,unfocus,Lexi recognized it was the supplies which the local guide determined that the climber carefully packed the durable rucksack with.
+46,C,f,CP,implausible,unfocus,Lexi recognized it was the mountains which the local guide determined that the climber carefully packed the durable rucksack with.
+46,D,g,short,plausible,unfocus,Lexi recognized it was the supplies which the climber carefully packed the durable rucksack with.
+46,E,h,short,implausible,unfocus,Lexi recognized it was the mountains which the climber carefully packed the durable rucksack with.
+47,G,a,CP,plausible,focus,Harrison mentioned the cash which the embarrassed child confessed that the teenager secretly stuffed a hidden coat pocket with.
+47,H,b,CP,implausible,focus,Harrison mentioned the Great Dane which the embarrassed child confessed that the teenager secretly stuffed a hidden coat pocket with.
+47,A,c,short,plausible,focus,Harrison mentioned the cash which the teenager secretly stuffed a hidden coat pocket with.
+47,B,d,short,implausible,focus,Harrison mentioned the Great Dane which the teenager secretly stuffed a hidden coat pocket with.
+47,C,e,CP,plausible,unfocus,Harrison mentioned it was the cash which the embarrassed child confessed that the teenager secretly stuffed a hidden coat pocket with.
+47,D,f,CP,implausible,unfocus,Harrison mentioned it was the Great Dane which the embarrassed child confessed that the teenager secretly stuffed a hidden coat pocket with.
+47,E,g,short,plausible,unfocus,Harrison mentioned it was the cash which the teenager secretly stuffed a hidden coat pocket with.
+47,F,h,short,implausible,unfocus,Harrison mentioned it was the Great Dane which the teenager secretly stuffed a hidden coat pocket with.
+48,H,d,short,implausible,focus,Lily noticed the letters which the dedicated organizers said that the volunteers swiftly stuffed the recognizable yellow envelopes with.
+48,A,e,CP,plausible,unfocus,Lily noticed the CEO's which the dedicated organizers said that the volunteers swiftly stuffed the recognizable yellow envelopes with.
+48,B,f,CP,implausible,unfocus,Lily noticed the letters which the volunteers swiftly stuffed the recognizable yellow envelopes with.
+48,C,g,short,plausible,unfocus,Lily noticed the CEOs which the volunteers swiftly stuffed the recognizable yellow envelopes with.
+48,D,h,short,implausible,unfocus,Lily noticed it was the letters which the dedicated organizers said that the volunteers swiftly stuffed the recognizable yellow envelopes with.
+48,E,d,short,implausible,focus,Lily noticed it was the CEO's which the dedicated organizers said that the volunteers swiftly stuffed the recognizable yellow envelopes with.
+48,F,e,CP,plausible,unfocus,Lily noticed it was the letters which the volunteers swiftly stuffed the recognizable yellow envelopes with.
+48,G,f,CP,implausible,unfocus,Lily noticed it was the CEOs which the volunteers swiftly stuffed the recognizable yellow envelopes with.
+49,A,x,FillerAdv,DPx,clashx,Kate implied it was for sure her tablet not Ronald's that got hacked last month.
+49,B,x,FillerAdv,DPx,lapsex,Kate implied it was surely her tablet not Ronald's that got hacked last month.
+49,C,x,FillerAdv,NPx,clashx,Kate implied it was for sure her tablet not laptop that got hacked last month.
+49,D,x,FillerAdv,NPx,lapsex,Kate implied it was surely her tablet not laptop that got hacked last month.
+49,E,x,FillerAdv,DPx,clashx,Isaiah said it was for sure his wallet not India's that was stolen last month.
+49,F,x,FillerAdv,DPx,lapsex,Isaiah said it was surely his wallet not India's that was stolen last month.
+49,G,x,FillerAdv,NPx,clashx,Isaiah said it was for sure his wallet not phone that was stolen last month.
+49,H,x,FillerAdv,NPx,lapsex,Isaiah said it was surely his wallet not phone that was stolen last month.
+50,B,x,FillerAdv,DPx,clashx,Cory thought it was for sure his jacket not Rachael's that got lost at the bar.
+50,C,x,FillerAdv,DPx,lapsex,Cory thought it was surely his jacket not Rachael's that got lost at the bar.
+50,D,x,FillerAdv,NPx,clashx,Cory thought it was for sure his jacket not hat that got lost at the bar.
+50,E,x,FillerAdv,NPx,lapsex,Cory thought it was surely his jacket not hat that got lost at the bar.
+50,F,x,FillerAdv,DPx,clashx,Damion believed it was for sure his table not Philip's that was damaged at the bar.
+50,G,x,FillerAdv,DPx,lapsex,Damion believed it was surely his table not Philip's that was damaged at the bar.
+50,H,x,FillerAdv,NPx,clashx,Damion believed it was for sure his table not chair that was damaged at the bar.
+50,A,x,FillerAdv,NPx,lapsex,Damion believed it was surely his table not chair that was damaged at the bar.
+51,C,x,FillerAdv,DPx,clashx,Davion argued it was for sure his parrot not Renee's that was being noisy late at night.
+51,D,x,FillerAdv,DPx,lapsex,Davion argued it was surely his parrot not Renee's that was being noisy late at night.
+51,E,x,FillerAdv,NPx,clashx,Davion argued it was for sure his parrot not dog that was being noisy late at night.
+51,F,x,FillerAdv,NPx,lapsex,Davion argued it was surely his parrot not dog that was being noisy late at night.
+51,G,x,FillerAdv,DPx,clashx,Darius maintained it was for sure his record not Collin's that was played late at night.
+51,H,x,FillerAdv,DPx,lapsex,Darius maintained it was surely his record not Collin's that was played late at night.
+51,A,x,FillerAdv,NPx,clashx,Darius maintained it was for sure his record not tape that was played late at night.
+51,B,x,FillerAdv,NPx,lapsex,Darius maintained it was surely his record not tape that was played late at night.
+52,D,x,FillerAdv,DPx,clashx,Zackary surmised it was for sure his iPhone not Ezekiel's that was cracked by the hard fall.
+52,E,x,FillerAdv,DPx,lapsex,Zackary surmised it was surely his iPhone not Ezekiel's that was cracked by the hard fall.
+52,F,x,FillerAdv,NPx,clashx,Zackary surmised it was for sure his iPhone not Samsung that was cracked by the hard fall.
+52,G,x,FillerAdv,NPx,lapsex,Zackary surmised it was surely his iPhone not Samsung that was cracked by the hard fall.
+52,H,x,FillerAdv,DPx,clashx,Aliyah knew it was for sure her totebag not Sabrina's that was ripped by the sharp knife.
+52,A,x,FillerAdv,DPx,lapsex,Aliyah knew it was surely her totebag not Sabrina's that was ripped by the sharp knife.
+52,B,x,FillerAdv,NPx,clashx,Aliyah knew it was for sure her totebag not purse that was ripped by the sharp knife.
+52,C,x,FillerAdv,NPx,lapsex,Aliyah knew it was surely her totebag not purse that was ripped by the sharp knife.
+53,E,x,FillerAdv,DPx,clashx,Arturo uttered it was for sure his transcript not Reed's that was printed with the broken printer.
+53,F,x,FillerAdv,DPx,lapsex,Arturo uttered it was surely his transcript not Reed's that was printed with the broken printer.
+53,G,x,FillerAdv,NPx,clashx,Arturo uttered it was for sure his transcript not resume that was printed with the broken printer.
+53,H,x,FillerAdv,NPx,lapsex,Arturo uttered it was surely his transcript not resume that was printed with the broken printer.
+53,A,x,FillerAdv,DPx,clashx,Clara thought it was for sure her meal plan not Jaylen's that was refunded by the cafeteria clerk.
+53,B,x,FillerAdv,DPx,lapsex,Clara thought it was surely her meal plan not Jaylen's that was refunded by the cafeteria clerk.
+53,C,x,FillerAdv,NPx,clashx,Clara thought it was for sure her meal plan not housing that was refunded by the cafeteria clerk.
+53,D,x,FillerAdv,NPx,lapsex,Clara thought it was surely her meal plan not housing that was refunded by the cafeteria clerk.
+54,F,x,FillerAdv,DPx,clashx,Rylee knew it was for sure her garden not Kadence's that was vandalized by the group of teens.
+54,G,x,FillerAdv,DPx,lapsex,Rylee knew it was surely her garden not Kadence's that was vandalized by the group of teens.
+54,H,x,FillerAdv,NPx,clashx,Rylee knew it was for sure her garden not porch that was vandalized by the group of teens.
+54,A,x,FillerAdv,NPx,lapsex,Rylee knew it was surely her garden not porch that was vandalized by the group of teens.
+54,B,x,FillerAdv,DPx,clashx,Kai surmised it was for sure his homework not Ashleigh's that was being graded by the strict teacher.
+54,C,x,FillerAdv,DPx,lapsex,Kai surmised it was surely his homework not Ashleigh's that was being graded by the strict teacher.
+54,D,x,FillerAdv,NPx,clashx,Kai surmised it was for sure his homework not midterm that was being graded by the strict teacher.
+54,E,x,FillerAdv,NPx,lapsex,Kai surmised it was surely his homework not midterm that was being graded by the strict teacher.
+55,G,x,FillerAdv,DPx,clashx,Leonardo maintained it was for sure his idea not Macy's that was used in the paper which was submitted to the conference.
+55,H,x,FillerAdv,DPx,lapsex,Leonardo maintained it was surely his idea not Macy's that was used in the paper which was submitted to the conference.
+55,A,x,FillerAdv,NPx,clashx,Leonardo maintained it was for sure his idea not code that was used in the paper which was submitted to the conference.
+55,B,x,FillerAdv,NPx,lapsex,Leonardo maintained it was surely his idea not code that was used in the paper which was submitted to the conference.
+55,C,x,FillerAdv,DPx,clashx,Katie said it was for sure her present not Quinton's that was opened on Christmas Eve.
+55,D,x,FillerAdv,DPx,lapsex,Katie said it was surely her present not Quinton's that was opened on Christmas Eve.
+55,E,x,FillerAdv,NPx,clashx,Katie said it was for sure her present not letter that was opened on Christmas Eve.
+55,F,x,FillerAdv,NPx,lapsex,Katie said it was surely her present not letter that was opened on Christmas Eve.
+56,H,x,FillerAdv,DPx,clashx,Marisol believed it was for sure her candle not Roger's that was knocked over at the party.
+56,A,x,FillerAdv,DPx,lapsex,Marisol believed it was surely her candle not Roger's that was knocked over at the party.
+56,B,x,FillerAdv,NPx,clashx,Marisol believed it was for sure her candle not water that was knocked over at the party.
+56,C,x,FillerAdv,NPx,lapsex,Marisol believed it was surely her candle not water that was knocked over at the party.
+56,D,x,FillerAdv,DPx,clashx,Chad thought it was for sure his printer not Danny's that wasn't working in the morning.
+56,E,x,FillerAdv,DPx,lapsex,Chad thought it was surely his printer not Danny's that wasn't working in the morning.
+56,F,x,FillerAdv,NPx,clashx,Chad thought it was for sure his printer not Bluetooth that wasn't working in the morning.
+56,G,x,FillerAdv,NPx,lapsex,Chad thought it was surely his printer not Bluetooth that wasn't working in the morning.
+57,A,x,FillerAdv,DPx,clashx,George maintained it was for sure his website not Lana's that needed to be overhauled before the deadline.
+57,B,x,FillerAdv,DPx,lapsex,George maintained it was surely his website not Lana's that needed to be overhauled before the deadline.
+57,C,x,FillerAdv,NPx,clashx,George maintained it was for sure his website not product that needed to be overhauled before the deadline.
+57,D,x,FillerAdv,NPx,lapsex,George maintained it was surely his website not product that needed to be overhauled before the deadline.
+57,E,x,FillerAdv,DPx,clashx,Elisabeth said it was for sure her notebook not Camille's that fell out of her bag at the county fair.
+57,F,x,FillerAdv,DPx,lapsex,Elisabeth said it was surely her notebook not Camille's that fell out of her bag at the county fair.
+57,G,x,FillerAdv,NPx,clashx,Elisabeth said it was for sure her notebook not folder that fell out of her bag at the county fair.
+57,H,x,FillerAdv,NPx,lapsex,Elisabeth said it was surely her notebook not folder that fell out of her bag at the county fair.
+58,B,x,FillerAdv,DPx,clashx,Cheyenne believed it was for sure her taxes not Noel's that were being audited after the financial scandal.
+58,C,x,FillerAdv,DPx,lapsex,Cheyenne believed it was surely her taxes not Noel's that were being audited after the financial scandal.
+58,D,x,FillerAdv,NPx,clashx,Cheyenne believed it was for sure her taxes not business that were being audited after the financial scandal.
+58,E,x,FillerAdv,NPx,lapsex,Cheyenne believed it was surely her taxes not business that were being audited after the financial scandal.
+58,F,x,FillerAdv,DPx,clashx,Kyleigh argued it was for sure her talent not Cooper's that the employer found impressive but I don't agree.
+58,G,x,FillerAdv,DPx,lapsex,Kyleigh argued it was surely her talent not Cooper's that the employer found impressive but I don't agree.
+58,H,x,FillerAdv,NPx,clashx,Kyleigh argued it was for sure her talent not resume that the employer found impressive but I don't agree.
+58,A,x,FillerAdv,NPx,lapsex,Kyleigh argued it was surely her talent not resume that the employer found impressive but I don't agree.
+59,C,x,FillerAdv,DPx,clashx,Kaitlynn said it was for sure her apple not Ali's that was eaten by the preescholer she was babysitting.
+59,D,x,FillerAdv,DPx,lapsex,Kaitlynn said it was surely her apple not Ali's that was eaten by the preescholer she was babysitting.
+59,E,x,FillerAdv,NPx,clashx,Kaitlynn said it was for sure her apple not pear that was eaten by the preescholer she was babysitting.
+59,F,x,FillerAdv,NPx,lapsex,Kaitlynn said it was surely her apple not pear that was eaten by the preescholer she was babysitting.
+59,G,x,FillerAdv,DPx,clashx,Emmanuel believed it was for sure his pie not Stephen's that was ready to be taken out of the oven.
+59,H,x,FillerAdv,DPx,lapsex,Emmanuel believed it was surely his pie not Stephen's that was ready to be taken out of the oven.
+59,A,x,FillerAdv,NPx,clashx,Emmanuel believed it was for sure his pie not cake that was ready to be taken out of the oven.
+59,B,x,FillerAdv,NPx,lapsex,Emmanuel believed it was surely his pie not cake that was ready to be taken out of the oven.
+60,D,x,FillerAdv,DPx,clashx,Eden thought it was for sure her parrot not Max's that needed to be fed before the end of the day.
+60,E,x,FillerAdv,DPx,lapsex,Eden thought it was surely her parrot not Max's that needed to be fed before the end of the day.
+60,F,x,FillerAdv,NPx,clashx,Eden thought it was for sure her parrot not macaw that needed to be fed before the end of the day.
+60,G,x,FillerAdv,NPx,lapsex,Eden thought it was surely her parrot not macaw that needed to be fed before the end of the day.
+60,H,x,FillerAdv,DPx,clashx,Roy knew it was for sure his bat not Dakota's that was left at the field at Baseball practice yesterday.
+60,A,x,FillerAdv,DPx,lapsex,Roy knew it was surely his bat not Dakota's that was left at the field at Baseball practice yesterday.
+60,B,x,FillerAdv,NPx,clashx,Roy knew it was for sure his bat not glove that was left at the field at Baseball practice yesterday.
+60,C,x,FillerAdv,NPx,lapsex,Roy knew it was surely his bat not glove that was left at the field at Baseball practice yesterday.
+61,E,x,FillerAdj,DPx,clashx,I thought that Rylie stole Elise's red pen not blue pen before the harrowing final exam.
+61,F,x,FillerAdj,DPx,lapsex,I thought that Rylie stole Allan's red pen not blue pen before the harrowing final exam.
+61,G,x,FillerAdj,NPx,clashx,I thought that Rylie stole Elise's red pen not marker before the harrowing final exam.
+61,H,x,FillerAdj,NPx,lapsex,I thought that Rylie stole Allan's red pen not marker before the harrowing final exam.
+61,A,x,FillerAdj,DPx,clashx,I thought that Kenny invited Solange's first cousins not second cousins to the costume party.
+61,B,x,FillerAdj,DPx,lapsex,I thought that Kenny invited Hari's first cousins not second cousins to the costume party.
+61,C,x,FillerAdj,NPx,clashx,I thought that Kenny invited Solange's first cousins not friends to the costume party.
+61,D,x,FillerAdj,NPx,lapsex,I thought that Kenny invited Hari's first cousins not friends to the costume party.
+62,F,x,FillerAdj,DPx,clashx,I mentioned that Eli fed Giselle's black cat not white cat before he went to school.
+62,G,x,FillerAdj,DPx,lapsex,I mentioned that Eli fed Tony's black cat not white white cat before he went to school.
+62,H,x,FillerAdj,NPx,clashx,I mentioned that Eli fed Giselle's black cat not dog before he went to school.
+62,A,x,FillerAdj,NPx,lapsex,I mentioned that Eli fed Tony's black cat not dog before he went to school.
+62,B,x,FillerAdj,DPx,clashx,I mentioned that Braden picked up Khalil's green shirt not black shirt after he got home from work on Tuesday.
+62,C,x,FillerAdj,DPx,lapsex,I mentioned that Braden picked up Allan's green shirt not black shirt after he got home from work on Tuesday.
+62,D,x,FillerAdj,NPx,clashx,I mentioned that Braden picked up Khalil's green shirt not black shirt after he got home from work on Tuesday.
+62,E,x,FillerAdj,NPx,lapsex,I mentioned that Braden picked up Allan's green shirt not black shirt after he got home from work on Tuesday.
+63,G,x,FillerAdj,DPx,clashx,I said that Payton repaired Celeste's old bike not new bike so that she could go on the bike camping trip.
+63,H,x,FillerAdj,DPx,lapsex,I said that Payton repaired Ellie's old bike not new bike so that she could go on the bike camping trip.
+63,A,x,FillerAdj,NPx,clashx,I said that Payton repaired Celeste's old bike not car so that she could go on the bike camping trip.
+63,B,x,FillerAdj,NPx,lapsex,I said that Payton repaired Ellie's old bike not car so that she could go on the bike camping trip.
+63,C,x,FillerAdj,DPx,clashx,I said that Yesenia found Brielle's suede wallet not vinyl wallet which was left out in the rain.
+63,D,x,FillerAdj,DPx,lapsex,I said that Yesenia found Nolan's suede wallet not vinyl wallet was left out in the rain.
+63,E,x,FillerAdj,NPx,clashx,I said that Yesenia found Brielle's suede wallet not shoes were left out in the rain.
+63,F,x,FillerAdj,NPx,lapsex,I said that Yesenia found Nolan's suede wallet not shoes were left out in the rain.
+64,H,x,FillerAdj,DPx,clashx,I heard that Jamie stole Jaquan's pink pants not white pants at the sleepover last night
+64,A,x,FillerAdj,DPx,lapsex,I heard that Jamie stole Jaden's pink pants not white pants at the sleepover last night
+64,B,x,FillerAdj,NPx,clashx,I heard that Jamie stole Jaquan's pink pants not jacket at the sleepover last night
+64,C,x,FillerAdj,NPx,lapsex,I heard that Jamie stole Jaden's pink pants not jacket at the sleepover last night
+64,D,x,FillerAdj,DPx,clashx,I heard that Angelo complimented Denise's bronze sculptures not steel sculptures at the art gallery.
+64,E,x,FillerAdj,DPx,lapsex,I heard that Angelo complimented Daisy's bronze sculptures not steel sculptures at the art gallery.
+64,F,x,FillerAdj,NPx,clashx,I heard that Angelo complimented Denise's bronze sculptures not figurine at the art gallery.
+64,G,x,FillerAdj,NPx,lapsex,I heard that Angelo complimented Daisy's bronze sculptures not figurine at the art gallery.
+65,A,x,FillerAdj,DPx,clashx,I believed that Marlene met Amir's tall son not short son at the first day of school picnic.
+65,B,x,FillerAdj,DPx,lapsex,I believed that Marlene met Sophie's tall son not short son at the first day of school picnic.
+65,C,x,FillerAdj,NPx,clashx,I believed that Marlene met Amir's tall son not daughter at the first day of school picnic.
+65,D,x,FillerAdj,NPx,lapsex,I believed that Marlene met Sophie's tall son not daughter at the first day of school picnic.
+65,E,x,FillerAdj,DPx,clashx,I believed that Kylee trained Monique's big lion not small lion for the opening act at the circus.
+65,F,x,FillerAdj,DPx,lapsex,I believed that Kylee trained Andre's big lion not small lion for the opening act at the circus.
+65,G,x,FillerAdj,NPx,clashx,I believed that Kylee trained Monique's big lion not tiger for the opening act at the circus.
+65,H,x,FillerAdj,NPx,lapsex,I believed that Kylee trained Andre's big lion not tiger for the opening act at the circus.
+66,B,x,FillerAdj,DPx,clashx,I surmised that Wesley replaced the TV's bad charger not good charger with his new soldering iron.
+66,C,x,FillerAdj,DPx,lapsex,I surmised that Wesley replaced the cellphone's bad charger not good charger with his new soldering iron.
+66,D,x,FillerAdj,NPx,clashx,I surmised that Wesley replaced the TV's bad charger not screen with his new soldering iron.
+66,E,x,FillerAdj,NPx,lapsex,I surmised that Wesley replaced the cellphone's bad charger not screen with his new soldering iron.
+66,F,x,FillerAdj,DPx,clashx,I surmised that Rodolfo cleaned the giraffe's front teeth not back teeth with his old brush.
+66,G,x,FillerAdj,DPx,lapsex,I surmised that Rodolfo cleaned the donkey's front teeth not back teeth with his old brush.
+66,H,x,FillerAdj,NPx,clashx,I surmised that Rodolfo cleaned the giraffe's front teeth not hooves with his old brush.
+66,A,x,FillerAdj,NPx,lapsex,I surmised that Rodolfo cleaned the donkey's front teeth not hooves with his old brush.
+67,C,x,FillerAdj,DPx,clashx,He thought that Cierra serviced the support's worn bearings not new bearings because they were in need of repair.
+67,D,x,FillerAdj,DPx,lapsex,He thought that Cierra serviced the fixture's worn bearings not new bearings because they were in need of repair.
+67,E,x,FillerAdj,NPx,clashx,He thought that Cierra serviced the support's worn bearings not bolts because they were in need of repair.
+67,F,x,FillerAdj,NPx,lapsex,He thought that Cierra serviced the fixture's worn bearings not bolts because they were in need of repair.
+67,G,x,FillerAdj,DPx,clashx,He thought that Weston criticized the debate's main points not side points but he wasn't sure.
+67,H,x,FillerAdj,DPx,lapsex,He thought that Weston criticized the debate's main points not side points but he wasn't sure.
+67,A,x,FillerAdj,NPx,clashx,He thought that Weston criticized the debate's main points not goals but he wasn't sure.
+67,B,x,FillerAdj,NPx,lapsex,He thought that Weston criticized the debate's main points not goals but he wasn't sure.
+68,D,x,FillerAdj,DPx,clashx,He mentioned that Helen replaced the sedan's rear tires not front tires to the disgruntled mechanic.
+68,E,x,FillerAdj,DPx,lapsex,He mentioned that Helen replaced the pickup's rear tires not front tires to the disgruntled mechanic.
+68,F,x,FillerAdj,NPx,clashx,He mentioned that Helen replaced the sedan's rear tires not wheels to the disgruntled mechanic.
+68,G,x,FillerAdj,NPx,lapsex,He mentioned that Helen replaced the pickup's rear tires not wheels to the disgruntled mechanic.
+68,H,x,FillerAdj,DPx,clashx,He mentioned that Guillermo removed the guitar's first string not second string to the cheerful luthier.
+68,A,x,FillerAdj,DPx,lapsex,He mentioned that Guillermo removed the cello's first string not second string to the cheerful luthier.
+68,B,x,FillerAdj,NPx,clashx,He mentioned that Guillermo removed the guitar's first string not neck to the cheerful luthier.
+68,C,x,FillerAdj,NPx,lapsex,He mentioned that Guillermo removed the cello's first string not neck to the cheerful luthier.
+69,E,x,FillerAdj,DPx,clashx,He mentioned that Bailey edited the review's last line not first line to the overworked editor.
+69,F,x,FillerAdj,DPx,lapsex,He mentioned that Bailey edited the paper's last line not first line to the overworked editor.
+69,G,x,FillerAdj,NPx,clashx,He mentioned that Bailey edited the review's last line not hook to the overworked editor.
+69,H,x,FillerAdj,NPx,lapsex,He mentioned that Bailey edited the paper's last line not hook to the overworked editor.
+69,A,x,FillerAdj,DPx,clashx,He mentioned that Hector praised the CD's best track not worst track to the curious reviewer.
+69,B,x,FillerAdj,DPx,lapsex,He mentioned that Hector praised the record's best track not worst track to the curious reviewer.
+69,C,x,FillerAdj,NPx,clashx,He mentioned that Hector praised the CD's best track not artwork to the curious reviewer.
+69,D,x,FillerAdj,NPx,lapsex,He mentioned that Hector praised the record's best track not artwork to the curious reviewer.
+70,F,x,FillerAdj,DPx,clashx,She said that Jenny reviewed the EP's lead single not bonus single in her weekly column.
+70,G,x,FillerAdj,DPx,lapsex,She said that Jenny reviewed the album's lead single not bonus single in her weekly column.
+70,H,x,FillerAdj,NPx,clashx,She said that Jenny reviewed the EP's lead single not B-side in her weekly column.
+70,A,x,FillerAdj,NPx,lapsex,She said that Jenny reviewed the album's lead single not B-side in her weekly column.
+70,B,x,FillerAdj,DPx,clashx,She said that Alana practiced the exam's easy problems not hard ones in preperation for the upcoming midterm exam.
+70,C,x,FillerAdj,DPx,lapsex,She said that Alana practiced the homework's easy problems not hard ones in preperation for the upcoming midterm exam.
+70,D,x,FillerAdj,NPx,clashx,She said that Alana practiced the exam's easy problems not content in preperation for the upcoming midterm exam.
+70,E,x,FillerAdj,NPx,lapsex,She said that Alana practiced the homework's easy problems not content in preperation for the upcoming midterm exam.
+71,G,x,FillerAdj,DPx,clashx,She heard that Joselyn booked the resort's big suite not small suite for her friend's honeymoon.
+71,H,x,FillerAdj,DPx,lapsex,She heard that Joselyn booked the resort's big suite not small suite for her friend's honeymoon.
+71,A,x,FillerAdj,NPx,clashx,She heard that Joselyn booked the resort's big suite not single for her friend's honeymoon.
+71,B,x,FillerAdj,NPx,lapsex,She heard that Joselyn booked the resort's big suite not single for her friend's honeymoon.
+71,C,x,FillerAdj,DPx,clashx,She heard that Breanna disliked the dessert's sour flavor not sweet flavor from her youngest cousin.
+71,D,x,FillerAdj,DPx,lapsex,She heard that Breanna disliked the entrée's sour flavor not sweet flavor from her youngest cousin.
+71,E,x,FillerAdj,NPx,clashx,She heard that Breanna disliked the dessert's sour flavor not texture from her youngest cousin.
+71,F,x,FillerAdj,NPx,lapsex,She heard that Breanna disliked the entrée's sour flavor not texture from her youngest cousin.
+72,H,x,FillerAdj,DPx,clashx,She believed that Omar learned the event's bad news not good news but she wasn't sure.
+72,A,x,FillerAdj,DPx,lapsex,She believed that Omar learned the meeting's bad news not good news but she wasn't sure.
+72,B,x,FillerAdj,NPx,clashx,She believed that Omar learned the event's bad news not cause but she wasn't sure.
+72,C,x,FillerAdj,NPx,lapsex,She believed that Omar learned meeting's bad news not cause but she wasn't sure.
+72,D,x,FillerAdj,DPx,clashx,She believed that Marvin renovated estate's steal beams not iron beams as was mandated by the state inspector.
+72,E,x,FillerAdj,DPx,lapsex,She believed that Marvin renovated manor's steal beams not iron beams as was mandated by the state inspector.
+72,F,x,FillerAdj,NPx,clashx,She believed that Marvin renovated the estate's steal beams not fence as was mandated by the state inspector.
+72,G,x,FillerAdj,NPx,lapsex,She believed that Marvin renovated manor's steal beams not fence as was mandated by the state inspector.
+73,A,x,FillerFG,shortx,NPx,The supervisor was worried that the pillars which the crew hastily erected the steel girders for after finishing the foundation would support the new auditorium.
+73,B,x,FillerFG,shortx,PPx,The supervisor was worried that the pillars for which the crew hastily erected the steel girders after finishing the foundation would support the new auditorium.
+73,C,x,FillerFG,PPx,NPx,The pillars which the crew from the local construction company hastily erected the steel girders for after finishing the foundation will support the new auditorium.
+73,D,x,FillerFG,PPx,PPx,The pillars for which the crew from the local construction company hastily erected the steel girders after finishing the foundation will support the new auditorium.
+73,E,x,FillerFG,CPx,NPx,The pillars which the construction supervisor figured that the crew hastily erected the steel girders for after finishing the foundation will support the new auditorium.
+73,F,x,FillerFG,CPx,PPx,The pillars for which the construction supervisor figured that the crew hastily erected the steel girders after finishing the foundation will support the new auditorium.
+73,G,x,FillerFG,shortx,NPx,The critic was comforted that the orchestra which the composer skillfully conducted the new composition for during the festival was renowned for its skill.
+73,H,x,FillerFG,shortx,PPx,The critic was comforted that the orchestra for which the composer skillfully conducted the new composition during the festival was renowned for its skill.
+74,B,x,FillerFG,PPx,NPx,The orchestra which the composer of several highly acclaimed symphonies skillfully conducted the new composition for during the festival was renowned for its skill.
+74,C,x,FillerFG,PPx,PPx,The orchestra for which the composer of several highly acclaimed symphonies skillfully conducted the new composition during the festival was renowned for its skill.
+74,D,x,FillerFG,CPx,NPx,The orchestra which the music critic remarked that the composer skillfully conducted the new composition for during the festival was renowned for its skill.
+74,E,x,FillerFG,CPx,PPx,The orchestra for which the music critic remarked that the composer skillfully conducted the new composition during the festival was renowned for its skill.
+74,F,x,FillerFG,shortx,NPx,The host was upset that the cocktails which the bartender expertly mixed the expensive liquor for before adding the olives were barely touched.
+74,G,x,FillerFG,shortx,PPx,The host was upset that the cocktails for which the bartender expertly mixed the expensive liquor before adding the olives were barely touched.
+74,H,x,FillerFG,PPx,NPx,The cocktails which the bartender at the swanky private club expertly mixed the expensive liquor for before adding the olives were barely touched.
+74,A,x,FillerFG,PPx,PPx,The cocktails for which the bartender at the swanky private club expertly mixed the expensive liquor before adding the olives were barely touched.
+75,C,x,FillerFG,CPx,NPx,The cocktails which the party host assumed that the bartender expertly mixed the expensive liquor for before adding the olives were barely touched.
+75,D,x,FillerFG,CPx,PPx,The cocktails for which the party host assumed that the bartender expertly mixed the expensive liquor before adding the olives were barely touched.
+75,E,x,FillerFG,shortx,NPx,The biologist was distressed that the chemicals which the technician carefully prepared the clean tubes for while wearing a mask could still become contaminated.
+75,F,x,FillerFG,shortx,PPx,The biologist was distressed that the chemicals for which the technician carefully prepared the clean tubes while wearing a mask could still become contaminated.
+75,G,x,FillerFG,PPx,NPx,The chemicals which the technician at the medical research facility carefully prepared the clean tubes for while wearing a mask might still become contaminated.
+75,H,x,FillerFG,PPx,PPx,The chemicals for which the technician at the medical research facility carefully prepared the clean tubes while wearing a mask might still become contaminated.
+75,A,x,FillerFG,CPx,NPx,The chemicals which the young biologist said that the technician carefully prepared the clean tubes for while wearing a mask might still become contaminated.
+75,B,x,FillerFG,CPx,PPx,The chemicals for which the young biologist said that the technician carefully prepared the clean tubes while wearing a mask might still become contaminated.
+76,D,x,FillerFG,shortx,NPx,The visitor was surprised that the gate which the handyman carefully repaired the broken latch for before oiling the hinges was installed two centuries ago.
+76,E,x,FillerFG,shortx,PPx,The visitor was surprised that the gate for which the handyman carefully repaired the broken latch before oiling the hinges was installed two centuries ago.
+76,F,x,FillerFG,PPx,NPx,The gate which the handyman at the old Southern plantation carefully repaired the broken latch for before oiling the hinges was installed two centuries ago.
+76,G,x,FillerFG,PPx,PPx,The gate for which the handyman at the old Southern plantation carefully repaired the broken latch before oiling the hinges was installed two centuries ago.
+76,H,x,FillerFG,CPx,NPx,The gate which the maintenance superintendent assumed that the handyman carefully repaired the broken latch for before oiling the hinges was installed two centuries ago.
+76,A,x,FillerFG,CPx,PPx,The gate for which the maintenance superintendent assumed that the handyman carefully repaired the broken latch before oiling the hinges was installed two centuries ago.
+76,B,x,FillerFG,shortx,NPx,The manager was worried that the watch which the jeweler adeptly adjusted the intricate springs for after removing the casing might be a family heirloom.
+76,C,x,FillerFG,shortx,PPx,The manager was worried that the watch for which the jeweler adeptly adjusted the intricate springs after removing the casing might be a family heirloom.
+77,E,x,FillerFG,PPx,NPx,The watch which the jeweler at the elegant Swiss shop adeptly adjusted the intricate springs for after removing the casing was a family heirloom.
+77,F,x,FillerFG,PPx,PPx,The watch for which the jeweler at the elegant Swiss shop adeptly adjusted the intricate springs after removing the casing was a family heirloom.
+77,G,x,FillerFG,CPx,NPx,The watch which the experienced auctioneer supposed that the jeweler adeptly adjusted the intricate springs for after removing the casing was a family heirloom.
+77,H,x,FillerFG,CPx,PPx,The watch for which the experienced auctioneer supposed that the jeweler adeptly adjusted the intricate springs after removing the casing was a family heirloom.
+77,A,x,FillerFG,shortx,NPx,The customer was angry that the coffee which the waitress unhurriedly fetched the insulated lid for during the morning rush spilled on his pants.
+77,B,x,FillerFG,shortx,PPx,The customer was angry that the coffee for which the waitress unhurriedly fetched the insulated lid during the morning rush spilled on his pants.
+77,C,x,FillerFG,PPx,NPx,The coffee which the waitress at the small organic cafe unhurriedly fetched the insulated lid for during the morning rush spilled on the customer's pants.
+77,D,x,FillerFG,PPx,PPx,The coffee for which the waitress at the small organic cafe unhurriedly fetched the insulated lid during the morning rush spilled on the customer's pants.
+78,F,x,FillerFG,CPx,NPx,The coffee which the angry customer remarked that the waitress unhurriedly fetched the insulated lid for during the morning rush spilled on his pants.
+78,G,x,FillerFG,CPx,PPx,The coffee for which the angry customer remarked that the waitress unhurriedly fetched the insulated lid during the morning rush spilled on his pants.
+78,H,x,FillerFG,shortx,NPx,The owner was pleased that the pies which the chef personally prepared the rich filling for before baking the crusts were the restaurant's best-selling dish.
+78,A,x,FillerFG,shortx,PPx,The owner was pleased that the pies for which the chef personally prepared the rich filling before baking the crusts were the restaurant's best-selling dish.
+78,B,x,FillerFG,PPx,NPx,The pies which the chef at the upscale dessert cafe personally prepared the rich filling for before baking the crusts were the restaurant's best-selling dish.
+78,C,x,FillerFG,PPx,PPx,The pies for which the chef at the upscale dessert cafe personally prepared the rich filling before baking the crusts were the restaurant's best-selling dish.
+78,D,x,FillerFG,CPx,NPx,The pies which the cafe owner determined that the chef personally prepared the rich filling for before baking the crusts were the restaurant's best-selling dish.
+78,E,x,FillerFG,CPx,PPx,The pies for which the cafe owner determined that the chef personally prepared the rich filling before baking the crusts were the restaurant's best-selling dish.
+79,G,x,FillerFG,shortx,NPx,The fans were excited that the album which the rapper reportedly recorded the new tracks for while touring the country was sure to go platinum.
+79,H,x,FillerFG,shortx,PPx,The fans were excited that the album for which the rapper reported recorded the new tracks while touring the country was sure to go platinum.
+79,A,x,FillerFG,PPx,NPx,The album which the rapper from the popular hip-hop group reportedly recorded the new tracks for while touring the country was sure to go platinum.
+79,B,x,FillerFG,PPx,PPx,The album for which the rapper from the popular hip-hop group reportedly recorded the new tracks while touring the country was sure to go platinum.
+79,C,x,FillerFG,CPx,NPx,The album which the excited fans said that the rapper reportedly recorded the new tracks for while touring the country was sure to go platinum.
+79,D,x,FillerFG,CPx,PPx,The album for which the excited fans said that the rapper reportedly recorded the new tracks while touring the country was sure to go platinum.
+79,E,x,FillerFG,shortx,NPx,The repairman was annoyed that the camera which the photographer recently bought the faulty lens for after breaking the original had been recalled.
+79,F,x,FillerFG,shortx,PPx,The repairman was annoyed that the camera for which the photographer recently bought the faulty lens after breaking the original had been recalled.
+80,H,x,FillerFG,PPx,NPx,The camera which the photographer at the local portrait studio recently bought the faulty lens for after breaking the original had been recalled.
+80,A,x,FillerFG,PPx,PPx,The camera for which the photographer at the local portrait studio recently bought the faulty lens after breaking the original had been recalled.
+80,B,x,FillerFG,CPx,NPx,The camera which the skilled repairman supposed that the photographer recently bought the faulty lens for after breaking the original had been recalled.
+80,C,x,FillerFG,CPx,PPx,The camera for which the skilled repairman supposed that the photographer recently bought the faulty lens after breaking the original had been recalled.
+80,D,x,FillerFG,shortx,NPx,The instructor was proud that the software which the teenager masterfully programmed the complex code for while chatting online had broken records for efficiency.
+80,E,x,FillerFG,shortx,PPx,The instructor was proud that the software for which the teenager masterfully programmed the complex code while chatting online had broken records for efficiency.
+80,F,x,FillerFG,PPx,NPx,The software which the teenager from the disadvantaged high school masterfully programmed the complex code for while chatting online had broken records for efficiency.
+80,G,x,FillerFG,PPx,PPx,The software for which the teenager from the disadvantaged high school masterfully programmed the complex code while chatting online had broken records for efficiency.
+81,A,x,FillerFG,CPx,NPx,The software which the proud instructor speculated that the teenager masterfully programmed the complex code for while chatting online had broken records for efficiency.
+81,B,x,FillerFG,CPx,PPx,The software for which the proud instructor speculated that the teenager masterfully programmed the complex code while chatting online had broken records for efficiency.
+81,C,x,FillerFG,shortx,NPx,The guest was surprised that the broccoli which the lady slowly prepared the buttery sauce for before adding garlic tasted delicious.
+81,D,x,FillerFG,shortx,PPx,The guest was surprised that the broccoli for which the lady slowly prepared the buttery sauce before adding garlic tasted delicious.
+81,E,x,FillerFG,PPx,NPx,The broccoli which the lady in the assisted living facility slowly prepared the buttery sauce for before adding garlic tasted delicious.
+81,F,x,FillerFG,PPx,PPx,The broccoli for which the lady in the assisted living facility slowly prepared the buttery sauce before adding garlic tasted delicious.
+81,G,x,FillerFG,CPx,NPx,The broccoli which the house guest thought that the lady slowly prepared the buttery sauce for before adding garlic tasted delicious.
+81,H,x,FillerFG,CPx,PPx,The broccoli for which the house guest thought that the lady slowly prepared the buttery sauce before adding garlic tasted delicious.
+82,B,x,FillerFG,shortx,NPx,The contractor was annoyed that the shutters which the store widely advertised the special hardware for during the storm preparations quickly ran out of stock.
+82,C,x,FillerFG,shortx,PPx,The contractor was annoyed that the shutters for which the store widely advertised the special hardware during the storm preparations quickly ran out of stock.
+82,D,x,FillerFG,PPx,NPx,The shutters which the store in the small beach town widely advertised the special hardware for during the storm preparations quickly ran out of stock.
+82,E,x,FillerFG,PPx,PPx,The shutters for which the store in the small beach town widely advertised the special hardware during the storm preparations quickly ran out of stock.
+82,F,x,FillerFG,CPx,NPx,The shutters which the local contractor complained that the store widely advertised the special hardware for during the storm preparations quickly ran out of stock.
+82,G,x,FillerFG,CPx,PPx,The shutters for which local contractor complained that the store widely advertised the special hardware during the storm preparations quickly ran out of stock.
+82,H,x,FillerFG,shortx,NPx,The archaeologist was concerned that the equipment which the assistant carefully tidied the excavation site for before starting the generator might malfunction in the heat.
+82,A,x,FillerFG,shortx,PPx,The archaeologist was concerned that the equipment for which the assistant carefully tidied the excavation site before starting the generator might malfunction in the heat.
+83,C,x,FillerFG,PPx,NPx,The equipment which the assistant to the distinguished Egyptian archaeologist carefully tidied the excavation site for before starting the generator sometimes malfunctioned in the heat.
+83,D,x,FillerFG,PPx,PPx,The equipment for which the assistant to the distinguished Egyptian archaeologist carefully tidied the excavation site before starting the generator sometimes malfunctioned in the heat.
+83,E,x,FillerFG,CPx,NPx,The equipment which the distinguished archaeologist thought that the assistant carefully tidied the excavation site for before starting the generator sometimes malfunctioned in the heat.
+83,F,x,FillerFG,CPx,PPx,The equipment for which the distinguished archaeologist thought that the assistant carefully tidied the excavation site before starting the generator sometimes malfunctioned in the heat.
+83,G,x,FillerFG,shortx,NPx,The apprentice was inspired that the toys which the carpenter secretly carved the wooden chests for in his spare time were distributed to the orphans.
+83,H,x,FillerFG,shortx,PPx,The apprentice was inspired that the toys for which the carpenter secretly carved the wooden chests in his spare time were distributed to the orphans.
+83,A,x,FillerFG,PPx,NPx,The toys which the carpenter in the remote Appalachian village secretly carved the wooden chests for in his spare time were distributed to the orphans.
+83,B,x,FillerFG,PPx,PPx,The toys for which the carpenter in the remote Appalachian village secretly carved the wooden chests in his spare time were distributed to the orphans.
+84,D,x,FillerFG,CPx,NPx,The toys which the astonished apprentice concluded that the carpenter secretly carved the wooden chests for in his spare time were distributed to the orphans.
+84,E,x,FillerFG,CPx,PPx,The toys for which the astonished apprentice concluded that the carpenter secretly carved the wooden chests in his spare time were distributed to the orphans.
+84,F,x,FillerFG,shortx,NPx,The traveler was worried that the expedition which the guide capably organized the orientation session for before collecting release forms crossed dangerous terrain.
+84,G,x,FillerFG,shortx,PPx,The traveler was worried that the expedition for which the guide capably organized the orientation session before collecting release forms crossed dangerous terrain.
+84,H,x,FillerFG,PPx,NPx,The expedition which the guide from the remote alpine village capably organized the orientation session for before collecting release forms crossed dangerous terrain.
+84,A,x,FillerFG,PPx,PPx,The expedition for which the guide from the remote alpine village capably organized the orientation session before collecting release forms crossed dangerous terrain.
+84,B,x,FillerFG,CPx,NPx,The expedition which the adventurous traveler thought that the guide capably organized the orientation session for before collecting release forms crossed dangerous terrain.
+84,C,x,FillerFG,CPx,PPx,The expedition for which the adventurous traveler thought that the guide capably organized the orientation session before collecting release forms crossed dangerous terrain.
+85,E,x,FillerFG,shortx,NPx,The CEO was worried that the website which the blogger recently designed the flashy graphics for after user demand grew would soon be obsolete.
+85,F,x,FillerFG,shortx,PPx,The CEO was worried that the website for which the blogger recently designed the flashy graphics after user demand grew would soon be obsolete.
+85,G,x,FillerFG,PPx,NPx,The website which the blogger from the local art school recently designed the flashy graphics for after user demand grew would soon be obsolete.
+85,H,x,FillerFG,PPx,PPx,The website for which the blogger from the local art school recently designed the flashy graphics after user demand grew would soon be obsolete.
+85,A,x,FillerFG,CPx,NPx,The website which the company CEO said that the blogger recently designed the flashy graphics for after user demand grew would soon be obsolete.
+85,B,x,FillerFG,CPx,PPx,The website for which the company CEO said that the blogger recently designed the flashy graphics after user demand grew would soon be obsolete.
+85,C,x,FillerFG,shortx,NPx,The boy was excited that the milkshake which the server generously blended the candy toppings for before drizzling the fudge was filled with M&Ms.
+85,D,x,FillerFG,shortx,PPx,The boy was excited that the milkshake for which the server generously blended the candy toppings before drizzling the fudge was filled with M&Ms.
+86,F,x,FillerFG,PPx,NPx,The milkshake which the server at the mall food court generously blended the candy toppings for before drizzling the fudge was filled with M&Ms.
+86,G,x,FillerFG,PPx,PPx,The milkshake for which the server at the mall food court generously blended the candy toppings before drizzling the fudge was filled with M&Ms.
+86,H,x,FillerFG,CPx,NPx,The milkshake which the hungry boy figured that the server generously blended the candy toppings for before drizzling the fudge was filled with M&Ms.
+86,A,x,FillerFG,CPx,PPx,The milkshake for which the hungry boy figured that the server generously blended the candy toppings before drizzling the fudge was filled with M&Ms.
+86,B,x,FillerFG,shortx,NPx,The technician was relieved that the computer which the student completely updated the configuration files for before reconnecting to the network finally loaded successfully.
+86,C,x,FillerFG,shortx,PPx,The technician was relieved that the computer for which the student completely updated the configuration files before reconnecting to the network finally loaded successfully.
+86,D,x,FillerFG,PPx,NPx,The computer which the student in the deserted physics lab completely updated the configuration files for before reconnecting to the network finally loaded successfully.
+86,E,x,FillerFG,PPx,PPx,The computer for which the student in the deserted physics lab completely updated the configuration files before reconnecting to the network finally loaded successfully.
+87,G,x,FillerFG,CPx,NPx,The computer which the support technician speculated that the student completely updated the configuration files for before reconnecting to the network finally loaded successfully.
+87,H,x,FillerFG,CPx,PPx,The computer for which the support technician speculated that the student completely updated the configuration files before reconnecting to the network finally loaded successfully.
+87,A,x,FillerFG,shortx,NPx,The principal was pleased that the classes which the teacher strongly recommended the honors students for at the faculty meeting would likely prove challenging.
+87,B,x,FillerFG,shortx,PPx,The principal was pleased that the classes for which the teacher strongly recommended the honors students at the faculty meeting would likely prove challenging.
+87,C,x,FillerFG,PPx,NPx,The classes which the teacher at the exclusive prep school strongly recommended the honors students for at the faculty meeting will likely prove challenging.
+87,D,x,FillerFG,PPx,PPx,The classes for which the teacher at the exclusive prep school strongly recommended the honors students at the faculty meeting will likely prove challenging.
+87,E,x,FillerFG,CPx,NPx,The classes which the school principal said that the teacher strongly recommended the honors students for at the faculty meeting will likely prove challenging.
+87,F,x,FillerFG,CPx,PPx,The classes for which the school principal said that the teacher strongly recommended the honors students at the faculty meeting will likely prove challenging.
+88,H,x,FillerFG,shortx,NPx,The secretary was distressed that the packages which the courier recently brought the shipping invoices for while completing his route required additional freight costs.
+88,A,x,FillerFG,shortx,PPx,The secretary was distressed that the packages for which the courier recently brought the shipping invoices while completing his route required additional freight costs.
+88,B,x,FillerFG,PPx,NPx,The packages which the courier in the hectic business district recently brought the shipping invoices for while completing his route required additional freight costs.
+88,C,x,FillerFG,PPx,PPx,The packages for which the courier in the hectic business district recently brought the shipping invoices while completing his route required additional freight costs.
+88,D,x,FillerFG,CPx,NPx,The packages which the observant secretary thought that the courier recently brought the shipping invoices for while completing his route required additional freight costs.
+88,E,x,FillerFG,CPx,PPx,The packages for which the observant secretary thought that the courier recently brought the shipping invoices while completing his route required additional freight costs.
+88,F,x,FillerFG,shortx,NPx,The teacher was impressed that the lunches which the volunteers happily assembled the tasty sandwiches for before the buses left were devoured by the hungry children.
+88,G,x,FillerFG,shortx,PPx,The teacher was impressed that the lunches for which the volunteers happily assembled the tasty sandwiches before the buses left were devoured by the hungry children.
+89,A,x,FillerFG,PPx,NPx,The lunches which the volunteers for the school field trip happily assembled the tasty sandwiches for before the buses left were devoured by the hungry children.
+89,B,x,FillerFG,PPx,PPx,The lunches for which the volunteers for the school field trip happily assembled the tasty sandwiches before the buses left were devoured by the hungry children.
+89,C,x,FillerFG,CPx,NPx,The lunches which the kindergarten teacher said that the volunteers happily assembled the tasty sandwiches for before the buses left were devoured by the hungry children.
+89,D,x,FillerFG,CPx,PPx,The lunches for which the kindergarten teacher said that the volunteers happily assembled the tasty sandwiches before the buses left were devoured by the hungry children.
+89,E,x,FillerFG,shortx,NPx,The sergeant was satisfied that the rifles which the cadet thoroughly cleaned the new barrels for during his free time were oiled and polished.
+89,F,x,FillerFG,shortx,PPx,The sergeant was satisfied that the rifles for which the cadet thoroughly cleaned the new barrels during his free time were oiled and polished.
+89,G,x,FillerFG,PPx,NPx,The rifles which the cadet at the prestigious military academy thoroughly cleaned the new barrels for during his free time were oiled and polished.
+89,H,x,FillerFG,PPx,PPx,The rifles for which the cadet at the prestigious military academy thoroughly cleaned the new barrels during his free time were oiled and polished.
+90,B,x,FillerFG,CPx,NPx,The rifles which the strict sergeant determined that the cadet thoroughly cleaned the new barrels for during his free time were oiled and polished.
+90,C,x,FillerFG,CPx,PPx,The rifles for which the strict sergeant determined that the cadet thoroughly cleaned the new barrels during his free time were oiled and polished.
+90,D,x,FillerFG,shortx,NPx,The neighbor was upset that the fountain which the millionaire hastily built the ugly pavilion for during the summer months violated the neighborhood council's rules.
+90,E,x,FillerFG,shortx,PPx,The neighbor was upset that the fountain for which the millionaire hastily built the ugly pavilion during the summer months violated the neighborhood council's rules.
+90,F,x,FillerFG,PPx,NPx,The fountain which the millionaire in the stuffy conservative neighborhood hastily built the ugly pavilion for during the summer months violated the neighborhood council's rules.
+90,G,x,FillerFG,PPx,PPx,The fountain for which the millionaire in the stuffy conservative neighborhood hastily built the ugly pavilion during the summer months violated the neighborhood council's rules.
+90,H,x,FillerFG,CPx,NPx,The fountain which the uptight neighbor complained that the millionaire hastily built the ugly pavilion for during the summer months violated the neighborhood council's rules.
+90,A,x,FillerFG,CPx,PPx,The fountain for which the uptight neighbor complained that the millionaire hastily built the ugly pavilion during the summer months violated the neighborhood council's rules.
+91,C,x,FillerSub,longx,matchx,The courier to whom the secretary recently entrusted the confidential business correspondence after some hesitation unfortunately wrecked his bike in traffic.
+91,D,x,Filler,longx,matchx,The courier from whom the secretary recently entrusted the confidential business correspondence after some hesitation unfortunately wrecked his bike in traffic.
+91,E,x,Filler,shortx,mismatchx,The courier to whom the secretary for the high-powered defense attorney recently entrusted the confidential business correspondence after some hesitation unfortunately wrecked his bike in traffic.
+91,F,x,Filler,shortx,matchx,The courier from whom the secretary for the high-powered defense attorney recently entrusted the confidential business correspondence after some hesitation unfortunately wrecked his bike in traffic.
+91,G,x,Filler,longx,matchx,The banker to whom the heiress quietly entrusted her elegant diamond tiara while discussing possible investments had managed the family's accounts for years.
+91,H,x,Filler,longx,matchx,The banker from whom the heiress quietly entrusted her elegant diamond tiara while discussing possible investments had managed the family's accounts for years.
+91,A,x,Filler,shortx,mismatchx,The banker to whom the heiress from the old aristocratic family quietly entrusted her elegant diamond tiara while discussing possible investments had managed the family's accounts for years.
+91,B,x,Filler,shortx,matchx,The banker from whom the heiress from the old aristocratic family quietly entrusted her elegant diamond tiara while discussing possible investments had managed the family's accounts for years.
+92,D,x,Filler,longx,matchx,The sailor to whom the captain begrudgingly issued a small uncomfortable cot before crossing the ocean was disgruntled at his stinginess.
+92,E,x,Filler,longx,matchx,The sailor from whom the captain begrudgingly issued a small uncomfortable cot before crossing the ocean was disgruntled at his stinginess.
+92,F,x,Filler,shortx,mismatchx,The sailor to whom the captain of the notorious pirate ship begrudgingly issued a small uncomfortable cot before crossing the ocean was disgruntled at his stinginess.
+92,G,x,Filler,shortx,matchx,The sailor from whom the captain of the notorious pirate ship begrudgingly issued a small uncomfortable cot before crossing the ocean was disgruntled at his stinginess.
+92,H,x,Filler,longx,matchx,The soldier to whom the sergeant mechanically issued two pairs of boots after taking his measurements meticulously shined the new shoes.
+92,A,x,Filler,longx,matchx,The soldier from whom the sergeant mechanically issued two pairs of boots after taking his measurements meticulously shined the new shoes.
+92,B,x,Filler,shortx,mismatchx,The soldier to whom the sergeant in charge of new recruits mechanically issued two pairs of boots after taking his measurements meticulously shined the new shoes.
+92,C,x,Filler,shortx,matchx,The soldier from whom the sergeant in charge of new recruits mechanically issued two pairs of boots after taking his measurements meticulously shined the new shoes.
+93,E,x,Filler,longx,matchx,The official to whom the vacationers cheerfully presented their expired tourist visas at the checkpoint returned the documents with a grunt.
+93,F,x,Filler,longx,matchx,The official from whom the vacationers cheerfully presented their expired tourist visas at the checkpoint returned the documents with a grunt.
+93,G,x,Filler,shortx,mismatchx,The official to whom the vacationers on the guided alpine tour cheerfully presented their expired tourist visas at the checkpoint returned the documents with a grunt.
+93,H,x,Filler,shortx,matchx,The official from whom the vacationers on the guided alpine tour cheerfully presented their expired tourist visas at the checkpoint returned the documents with a grunt.
+93,A,x,Filler,longx,matchx,The clerk to whom the shopper optimistically presented a recently expired coupon while checking out would not apply a discount.
+93,B,x,Filler,longx,matchx,The clerk from whom the shopper optimistically presented a recently expired coupon while checking out would not apply a discount.
+93,C,x,Filler,shortx,mismatchx,The clerk to whom the shopper at the enormous retail chain optimistically presented a recently expired coupon while checking out refused to apply a discount.
+93,D,x,Filler,shortx,matchx,The clerk from whom the shopper at the enormous retail chain optimistically presented a recently expired coupon while checking out refused to apply a discount.
+94,F,x,Filler,longx,matchx,The spy to whom the diplomat discreetly provided some important government secrets in a deserted hallway would shortly be discovered and arrested.
+94,G,x,Filler,longx,matchx,The spy from whom the diplomat discreetly provided some important government secrets in a deserted hallway would shortly be discovered and arrested.
+94,H,x,Filler,shortx,mismatchx,The spy to whom the diplomat at the fancy masked ball discreetly provided some important government secrets in a deserted hallway would shortly be discovered and arrested.
+94,A,x,Filler,shortx,matchx,The spy from whom the diplomat at the fancy masked ball discreetly provided some important government secrets in a deserted hallway would shortly be discovered and arrested.
+94,B,x,Filler,longx,matchx,The patient to whom the nurse kindly provided a warm woolen blanket before administering a shot suffered from severe insomnia.
+94,C,x,Filler,longx,matchx,The patient from whom the nurse kindly provided a warm woolen blanket before administering a shot suffered from severe insomnia.
+94,D,x,Filler,shortx,mismatchx,The patient to whom the nurse on the early night shift kindly provided a warm woolen blanket before administering a shot suffered from severe insomnia.
+94,E,x,Filler,shortx,matchx,The patient from whom the nurse on the early night shift kindly provided a warm woolen blanket before administering a shot suffered from severe insomnia.
+95,G,x,Filler,longx,matchx,The doctor to whom the laboratory reliably supplied high quality testing kits at the beginning of each week used the most recent techniques.
+95,H,x,Filler,longx,matchx,The doctor from whom the laboratory reliably supplied high quality testing kits at the beginning of each week used the most recent techniques.
+95,A,x,Filler,shortx,mismatchx,The doctor to whom the laboratory in the new children's hospital reliably supplied high quality testing kits at the beginning of each week used the most recent techniques.
+95,B,x,Filler,shortx,matchx,The doctor from whom the laboratory in the new children's hospital reliably supplied high quality testing kits at the beginning of each week used the most recent techniques.
+95,C,x,Filler,longx,matchx,The chef to whom the baker often supplied rich and creamy pastries for the pricey restaurant usually put aside a few for himself.
+95,D,x,Filler,longx,matchx,The chef from whom the baker often supplied rich and creamy pastries for the pricey restaurant usually put aside a few for himself.
+95,E,x,Filler,shortx,mismatchx,The chef to whom the baker in the upscale shopping center often supplied rich and creamy pastries for the pricey restaurant usually put aside a few for himself.
+95,F,x,Filler,shortx,matchx,The chef from whom the baker in the upscale shopping center often supplied rich and creamy pastries for the pricey restaurant usually put aside a few for himself.
+96,H,x,Filler,longx,matchx,The diner to whom the waiter expertly served the excellent red wine after uncorking the bottle praised him for a good choice.
+96,A,x,Filler,longx,matchx,The diner from whom the waiter expertly served the excellent red wine after uncorking the bottle praised him for a good choice.
+96,B,x,Filler,shortx,mismatchx,The diner to whom the waiter with several years of training expertly served the excellent red wine after uncorking the bottle praised him for a good choice.
+96,C,x,Filler,shortx,matchx,The diner from whom the waiter with several years of training expertly served the excellent red wine after uncorking the bottle praised him for a good choice.
+96,D,x,Filler,longx,matchx,The passenger to whom the stewardess deftly served a pre-flight champagne cocktail while taking dinner orders actually fell asleep before takeoff.
+96,E,x,Filler,longx,matchx,The passenger from whom the stewardess deftly served a pre-flight champagne cocktail while taking dinner orders actually fell asleep before takeoff.
+96,F,x,Filler,shortx,mismatchx,The passenger to whom the stewardess in charge of the cabin deftly served a pre-flight champagne cocktail while taking dinner orders actually fell asleep before takeoff.
+96,G,x,Filler,shortx,matchx,The passenger from whom the stewardess in charge of the cabin deftly served a pre-flight champagne cocktail while taking dinner orders actually fell asleep before takeoff.
