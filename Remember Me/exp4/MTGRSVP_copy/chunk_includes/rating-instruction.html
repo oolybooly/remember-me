@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <style>
+    form{
+      width: 50em;
+      margin-left: auto;
+      margin-right: auto;
+      border: 1px solid #cacfd2;
+      padding: 0% 2% 2% 2%;
+      box-shadow: 4px 4px 2px #cacfd2;
+      border-radius: 1em;
+	  font-family: arial, sans-serif;
+    }
+    #responseTypes{
+      text-align: center;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    #responseTypes td{
+      padding-left: 0.5em;
+      padding-right: 0.5em;
+    }
+    p{
+      clear: both;
+    }
+    #header{
+      margin: 2em;
+      overflow: auto;
+    }
+	label{
+		font-weight:normal
+	}
+  </style>
+
+</head>
+
+<form>
+ 
+ <h1>How to Respond</h1>
+ <p>
+ 	At the end of each sentence, you'll be asked to judge the acceptability of the sentence, by clicking either <i>Acceptable</i> or <i>Unacceptable</i>. Please remember that our idea of acceptability is based on the kinds of sentences native English speakers would naturally produce and understand, rather than an English teacher's standard of 'grammaticality.' <br><br>
+
+<center><img style="width: 85%;" src="ratings.png"></center>
+
+<b>To respond, you can either:</b><br><br>
+
+&emsp;&emsp;press the <tt>f</tt> key on your keyboard to respond <i>Acceptable</i> <br> &emsp;&emsp;press the <tt>j</tt> key on your keyboard to respond <i>Unacceptable</i>, or <br><br> &emsp;&emsp;click the corresponding button on the screen using your cursor
+
+<br><br><b>We would like you to respond as quickly as you can</b>, so <u>go with your gut instinct</u> about the sentence. Don't overthink your response!
+
+<br><br>To help you go with your first impulse, we're giving you a limit of <u>3 seconds to respond</u>. Using your hands on the keyboard will allow you to be faster in judging the sentence, so we recommend that.<br><br> You should feel free to use both of the acceptability ratings over the course of the experiment. It's natural for your responses to vary a lot. Your intuitions won't always be very clear, and that's OK. Plus, we're asking you to give your acceptability response very quickly. <br><br> 
+	
+	<center><table>
+		<td>
+		<h3>Confirm your understanding</h3>
+		<p> <b>4. What acceptability judgment corresponds to the most acceptable sentences?</b><br>
+			<input type="radio" id="one" name = "q4" class="obligatory" value="no" onchange="checkAnswer()">
+			<label for="automatic"><span style="font-size:18px"><tt>Unacceptable</tt></span></label><br>
+			<input type="radio" id="six" name = "q4" class="obligatory" value="yes" onchange="checkAnswer()">
+			<label for="space-bar"><span style="font-size:18px"><tt>Acceptable</tt></span></label><br>
+			<p id="demo4"></p>
+			<label class="error" for="q4"></label>
+		</p>
+		<p> <b>5. How do you select a response?</b><br>
+			<input type="radio" id="type" name = "q5" class="obligatory" value = "no" onchange="checkAnswer()">
+			<label for="automatic2">Typing out my thoughts on the sentence</label><br>
+			<input type="radio" id="keypress" name = "q5" class="obligatory" value = "yes" onchange="checkAnswer()">
+			<label for="space-bar2">By pressing either <tt>f</tt> or <tt>j</tt> on my keyboard, or clicking a button on the screen</label><br>
+			<p id="demo5"></p>
+			<label class="error" for="q5"></label>
+		</p>
+		<p> <b>6. How should you respond?</b><br>
+			<input type="radio" id="fast" name = "q6" class="obligatory" value="yes" onchange="checkAnswer()">
+			<label for="automatic2">Offer my first impression, use my gut instinct</label><br>
+			<input type="radio" id="slow" name = "q6" class="obligatory" value="no" onchange="checkAnswer()">
+			<label for="space-bar2">Respond only after careful thinking and deliberation</label><br>
+			<p id="demo6"></p>
+			<label class="error" for="q6"></label>
+		</p>
+	</td>
+	</table></center>
+ </p>
+ 
+  <script>
+	 
+ 	 function checkAnswer() {
+
+ 		 var q4 = document.querySelector("input[name='q4']:checked").value;
+ 		 if (q4 == "yes"){
+ 		 	document.getElementById("demo4").innerText="Correct";
+ 		 }
+ 		 if (q4 == "no"){
+ 		 	document.getElementById("demo4").innerText="Incorrect. Please review your answer.";
+ 			var answers = document.getElementsByName("q4");
+ 			for(var i=0;i<answers.length;i++)
+ 			    answers[i].checked = false;
+ 		 }
+ 		 var q5 = document.querySelector("input[name='q5']:checked").value;
+ 		 if (q5 == "yes"){
+ 		 	document.getElementById("demo5").innerText="Correct";
+ 		 }
+ 		 if (q5 == "no"){
+ 		 	document.getElementById("demo5").innerText="Incorrect. Please review your answer.";
+ 			var answers = document.getElementsByName("q5");
+ 			for(var i=0;i<answers.length;i++)
+ 			    answers[i].checked = false;
+ 		 }
+ 		 var q6 = document.querySelector("input[name='q6']:checked").value;
+ 		 if (q6 == "yes"){
+ 		 	document.getElementById("demo6").innerText="Correct";
+ 		 }
+ 		 if (q6 == "no"){
+ 		 	document.getElementById("demo6").innerText="Incorrect. Please review your answer.";
+ 			var answers = document.getElementsByName("q6");
+ 			for(var i=0;i<answers.length;i++)
+ 			    answers[i].checked = false;
+ 		 }
+
+	 	
+ 	 }
+	 
+ </script>
+ 
+</form>
+
+</html>

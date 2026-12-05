@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <style>
+    form{
+      width: 50em;
+      margin-left: auto;
+      margin-right: auto;
+      border: 1px solid #cacfd2;
+      padding: 0% 2% 2% 2%;
+      box-shadow: 4px 4px 2px #cacfd2;
+      border-radius: 1em;
+	  font-family: arial, sans-serif;
+    }
+    #responseTypes{
+      text-align: center;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    #responseTypes td{
+      padding-left: 0.5em;
+      padding-right: 0.5em;
+    }
+    p{
+      clear: both;
+    }
+    #header{
+      margin: 2em;
+      overflow: auto;
+    }
+	label{
+		font-weight:normal
+	}
+  </style>
+
+</head>
+
+<form>
+ 
+ <h2>How to Read (in this experiment)</h2>
+ <p>
+ 	In this experiment, you'll be reading English sentences and determining whether or not each sentence seems like acceptable English (i.e. natural and 'grammatical'). <br><br> The sentences you read will be presented to you automatically, word by word, at a steady pace. It'll seem a bit fast at first, but you'll get used to it quickly. It's about as fast as people normally read words. <br><br> Before each sentence, you will see a cross (<span style="font-size:22px"><tt>+</tt></span>) to indicate that a sentence will begin. When you see the cross, get ready to read a sentence. It will disappear in one second, and the sentence will begin automatically when it disappears. After each sentence, you will rate the acceptability of the sentence.
+	
+	<center><table>
+		<td>
+		<h3>Confirm your understanding</h3>
+		<p> <b>1. When will new words appear?</b><br>
+			<input type="radio" id="automatic" name = "q1" value="yes" class="obligatory" onchange="checkAnswer()">
+			<label for="automatic">One by one, automatically</label><br>
+			<input type="radio" id="space-bar" name = "q1" value="no" class="obligatory" onchange="checkAnswer()">
+			<label for="space-bar">After I press the space bar</label><br>
+			<p id="demo1"></p>
+			<label class="error" for="q1"></label>
+		</p>
+		<p> <b>2. How do you start a sentence?</b><br>
+			<input type="radio" id="automatic2" name = "q2" value = "yes" class="obligatory" onchange="checkAnswer()">
+			<label for="automatic2">It will start automatically</label><br>
+			<input type="radio" id="space-bar2" name = "q2" value = "no" class="obligatory" onchange="checkAnswer()">
+			<label for="space-bar2">Press the space bar</label><br>
+			<p id="demo2"></p>
+			<label class="error" for="q2"></label>
+		</p>
+	</td>
+	</table></center>
+ </p>
+ 
+  <script>
+	 
+ 	 function checkAnswer() {
+
+ 		 var q1 = document.querySelector("input[name='q1']:checked").value;
+ 		 if (q1 == "yes"){
+ 		 	document.getElementById("demo1").innerText="Correct";
+ 		 }
+ 		 if (q1 == "no"){
+ 		 	document.getElementById("demo1").innerText="Incorrect. Please review your answer.";
+ 			var answers = document.getElementsByName("q1");
+ 			for(var i=0;i<answers.length;i++)
+ 			    answers[i].checked = false;
+ 		 }
+ 		 var q2 = document.querySelector("input[name='q2']:checked").value;
+ 		 if (q2 == "yes"){
+ 		 	document.getElementById("demo2").innerText="Correct";
+ 		 }
+ 		 if (q2 == "no"){
+ 		 	document.getElementById("demo2").innerText="Incorrect. Please review your answer.";
+ 			var answers = document.getElementsByName("q2");
+ 			for(var i=0;i<answers.length;i++)
+ 			    answers[i].checked = false;
+ 		 }
+
+	 	
+ 	 }
+	 
+ </script>
+ 
+</form>
+
+</html>
